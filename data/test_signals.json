@@ -11891,7 +11891,7 @@
   "sd": 0.95,
   "n": 20,
   "first": "2026-11-26T10:16+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "9°C",
   "labels": [
@@ -11907,7 +11907,9 @@
   "edge": -0.269,
   "level": "light",
   "key": "milan|2026-11-28",
-  "tier": "test"
+  "tier": "test",
+  "win": "9°C",
+  "hit": true
  },
  {
   "city": "lucknow",
