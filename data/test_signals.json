@@ -11763,7 +11763,7 @@
   "sd": 0.96,
   "n": 17,
   "first": "2026-11-26T09:31+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "72–73°F",
   "labels": [
@@ -11779,7 +11779,9 @@
   "edge": -0.198,
   "level": "light",
   "key": "miami|2026-11-28",
-  "tier": "test"
+  "tier": "test",
+  "win": "72–73°F",
+  "hit": true
  },
  {
   "city": "busan",
@@ -11953,7 +11955,7 @@
   "sd": 1.34,
   "n": 19,
   "first": "2026-11-26T11:29+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "60–61°F",
   "labels": [
@@ -11969,7 +11971,9 @@
   "edge": -0.41,
   "level": "light",
   "key": "atlanta|2026-11-28",
-  "tier": "test"
+  "tier": "test",
+  "win": "62–63°F",
+  "hit": true
  },
  {
   "city": "la",
@@ -13775,6 +13779,32 @@
   "edge": -0.257,
   "level": "light",
   "key": "sf|2026-11-30",
+  "tier": "test"
+ },
+ {
+  "city": "moscow",
+  "date": "2026-11-30",
+  "mu": -4.66,
+  "sigma": 1.2,
+  "sd": 1.11,
+  "n": 17,
+  "first": "2026-11-28T19:55+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "-5°C",
+  "labels": [
+   "-6°C",
+   "-5°C",
+   "-4°C"
+  ],
+  "lo": -6.5,
+  "hi": -3.5,
+  "price": 1.12,
+  "pm": 0.818,
+  "pm_model": 0.773,
+  "edge": -0.302,
+  "level": "light",
+  "key": "moscow|2026-11-30",
   "tier": "test"
  }
 ]

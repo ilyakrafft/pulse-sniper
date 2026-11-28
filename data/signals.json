@@ -6670,13 +6670,13 @@
   "key": "chicago|2026-11-28",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chicago-on-november-28-2026",
   "live": {
-   "t": "2026-11-28T18:51+00:00",
-   "pm": 0.304,
-   "val": 0.007,
+   "t": "2026-11-28T19:55+00:00",
+   "pm": 0.297,
+   "val": 0.003,
    "state": "weak",
    "temp": 12.2,
    "max": 12.2,
-   "hour": 12.8
+   "hour": 13.9
   },
   "alerts": {
    "weak": "2026-11-28T18:51+00:00"
@@ -6750,7 +6750,7 @@
    }
   ],
   "first": "2026-11-27T16:03+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-11-28T21:00+00:00",
   "kind": "corr",
   "label": "58–59°F",
@@ -6786,17 +6786,19 @@
   "key": "atlanta|2026-11-28",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-atlanta-on-november-28-2026",
   "live": {
-   "t": "2026-11-28T18:51+00:00",
-   "pm": 0.273,
-   "val": 0.152,
+   "t": "2026-11-28T19:55+00:00",
+   "pm": 0.271,
+   "val": 0.003,
    "state": "weak",
    "temp": 16.7,
    "max": 16.7,
-   "hour": 13.8
+   "hour": 14.9
   },
   "alerts": {
    "weak": "2026-11-28T18:51+00:00"
-  }
+  },
+  "win": "62–63°F",
+  "hit": false
  },
  {
   "city": "amsterdam",
@@ -7228,13 +7230,13 @@
   "key": "wuhan|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-wuhan-on-november-29-2026",
   "live": {
-   "t": "2026-11-28T18:51+00:00",
+   "t": "2026-11-28T19:55+00:00",
    "pm": 0.798,
-   "val": 0.621,
+   "val": 0.591,
    "state": "hold",
-   "temp": 6,
+   "temp": 9,
    "max": 10,
-   "hour": 2.9
+   "hour": 3.9
   },
   "alerts": {}
  },
@@ -7549,5 +7551,109 @@
   "level": "light",
   "key": "warsaw|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-november-29-2026"
+ },
+ {
+  "city": "chongqing",
+  "date": "2026-11-30",
+  "mu": 20.16,
+  "sigma": 1.24,
+  "sd": 1.0,
+  "n": 17,
+  "st": "ZUCK",
+  "liq": 9988.09,
+  "v24": 4389.73,
+  "dist": [
+   {
+    "l": "15°C и ниже",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "16°C",
+    "m": 0.002,
+    "p": 0.022
+   },
+   {
+    "l": "17°C",
+    "m": 0.015,
+    "p": 0.075
+   },
+   {
+    "l": "18°C",
+    "m": 0.075,
+    "p": 0.175
+   },
+   {
+    "l": "19°C",
+    "m": 0.207,
+    "p": 0.32
+   },
+   {
+    "l": "20°C",
+    "m": 0.31,
+    "p": 0.24
+   },
+   {
+    "l": "21°C",
+    "m": 0.251,
+    "p": 0.11
+   },
+   {
+    "l": "22°C",
+    "m": 0.111,
+    "p": 0.035
+   },
+   {
+    "l": "23°C",
+    "m": 0.026,
+    "p": 0.015
+   },
+   {
+    "l": "24°C",
+    "m": 0.003,
+    "p": 0.007
+   },
+   {
+    "l": "25°C и выше",
+    "m": 0.0,
+    "p": 0.001
+   }
+  ],
+  "first": "2026-11-28T19:55+00:00",
+  "status": "open",
+  "until": "2026-11-30T08:00+00:00",
+  "kind": "corr",
+  "label": "20°C",
+  "labels": [
+   "19°C",
+   "20°C",
+   "21°C"
+  ],
+  "lo": 18.5,
+  "hi": 21.5,
+  "legs": [
+   {
+    "l": "19°C",
+    "price": 0.33,
+    "pm": 0.207
+   },
+   {
+    "l": "20°C",
+    "price": 0.26,
+    "pm": 0.31
+   },
+   {
+    "l": "21°C",
+    "price": 0.12,
+    "pm": 0.251
+   }
+  ],
+  "price": 0.71,
+  "pm": 0.729,
+  "pm_model": 0.768,
+  "edge": 0.019,
+  "level": "light",
+  "key": "chongqing|2026-11-30",
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chongqing-on-november-30-2026"
  }
 ]

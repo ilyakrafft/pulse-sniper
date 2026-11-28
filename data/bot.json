@@ -1620,7 +1620,9 @@
    ],
    "alerts": {
     "weak": "2026-11-28T18:51+00:00"
-   }
+   },
+   "done": true,
+   "hit": false
   },
   "amsterdam|2026-11-28": {
    "city": "amsterdam",
@@ -1738,6 +1740,22 @@
     "-2°C",
     "-1°C",
     "0°C"
+   ]
+  },
+  "chongqing|2026-11-30": {
+   "city": "chongqing",
+   "date": "2026-11-30",
+   "label": "20°C",
+   "pm": 0.729,
+   "price": 0.71,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "19°C",
+    "20°C",
+    "21°C"
    ]
   }
  },
@@ -2270,6 +2288,12 @@
    "week": "2026-W48",
    "hit": true,
    "price": 0.703
+  },
+  {
+   "date": "2026-11-28",
+   "week": "2026-W48",
+   "hit": false,
+   "price": 0.704
   }
  ],
  "last_summary": "2026-W47",
