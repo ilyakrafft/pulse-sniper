@@ -14768,5 +14768,34 @@
    "dmi_harmonie_arome_europe": -2.3,
    "ens": -2.14
   }
+ },
+ {
+  "date": "2026-11-28",
+  "city": "madrid",
+  "k": 10,
+  "p": 0.667,
+  "actual": 8,
+  "hit": false,
+  "v": {
+   "ecmwf_ifs025": 8.7,
+   "ecmwf_aifs025_single": 10.8,
+   "icon_seamless": 10.6,
+   "gfs_seamless": 13.2,
+   "ukmo_seamless": 8.1,
+   "meteofrance_seamless": 8.3,
+   "gem_seamless": 10.7,
+   "jma_seamless": 11.6,
+   "cma_grapes_global": 12.1,
+   "ecmwf_ifs": 9.2,
+   "icon_global": 10.9,
+   "gfs_global": 13.2,
+   "gem_global": 10.7,
+   "ukmo_global_deterministic_10km": 8.1,
+   "meteofrance_arpege_world": 10.8,
+   "jma_gsm": 11.6,
+   "icon_eu": 10.6,
+   "meteofrance_arpege_europe": 10.7,
+   "ens": 10.73
+  }
  }
 ]

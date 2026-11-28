@@ -6670,13 +6670,13 @@
   "key": "chicago|2026-11-28",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chicago-on-november-28-2026",
   "live": {
-   "t": "2026-11-28T15:49+00:00",
-   "pm": 0.637,
-   "val": 0.248,
+   "t": "2026-11-28T16:51+00:00",
+   "pm": 0.604,
+   "val": 0.246,
    "state": "hold",
-   "temp": 5.6,
-   "max": 5.6,
-   "hour": 9.8
+   "temp": 9.4,
+   "max": 9.4,
+   "hour": 10.8
   },
   "alerts": {}
  },
@@ -6784,13 +6784,13 @@
   "key": "atlanta|2026-11-28",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-atlanta-on-november-28-2026",
   "live": {
-   "t": "2026-11-28T15:49+00:00",
-   "pm": 0.801,
-   "val": 0.469,
+   "t": "2026-11-28T16:51+00:00",
+   "pm": 0.906,
+   "val": 0.36,
    "state": "hold",
-   "temp": 9.4,
-   "max": 9.4,
-   "hour": 10.8
+   "temp": 12.2,
+   "max": 12.2,
+   "hour": 11.8
   },
   "alerts": {}
  },
@@ -6898,13 +6898,13 @@
   "key": "amsterdam|2026-11-28",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-amsterdam-on-november-28-2026",
   "live": {
-   "t": "2026-11-28T15:49+00:00",
-   "pm": 0.862,
-   "val": 0.859,
+   "t": "2026-11-28T16:51+00:00",
+   "pm": 0.865,
+   "val": 0.94,
    "state": "sell",
    "temp": 2,
    "max": 2,
-   "hour": 16.8
+   "hour": 17.9
   },
   "alerts": {
    "sell": "2026-11-28T14:51+00:00"
@@ -7220,7 +7220,17 @@
   "edge": 0.011,
   "level": "light",
   "key": "wuhan|2026-11-29",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-wuhan-on-november-29-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-wuhan-on-november-29-2026",
+  "live": {
+   "t": "2026-11-28T16:51+00:00",
+   "pm": 0.841,
+   "val": 0.587,
+   "state": "hold",
+   "temp": 10,
+   "max": 10,
+   "hour": 0.8
+  },
+  "alerts": {}
  },
  {
   "city": "telaviv",

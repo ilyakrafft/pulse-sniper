@@ -11485,7 +11485,7 @@
   "sd": 1.45,
   "n": 19,
   "first": "2026-11-26T06:29+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "11°C",
   "labels": [
@@ -11501,7 +11501,9 @@
   "edge": -0.391,
   "level": "light",
   "key": "madrid|2026-11-28",
-  "tier": "test"
+  "tier": "test",
+  "win": "8°C",
+  "hit": false
  },
  {
   "city": "tokyo",
