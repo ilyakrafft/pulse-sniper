@@ -12665,7 +12665,7 @@
   "sd": 1.92,
   "n": 19,
   "first": "2026-11-27T10:32+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "54–55°F",
   "labels": [
@@ -12681,7 +12681,9 @@
   "edge": -0.237,
   "level": "light",
   "key": "denver|2026-11-28",
-  "tier": "test"
+  "tier": "test",
+  "win": "60°F и выше",
+  "hit": false
  },
  {
   "city": "atlanta",
