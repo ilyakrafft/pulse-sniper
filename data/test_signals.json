@@ -11431,7 +11431,7 @@
   "sd": 1.62,
   "n": 19,
   "first": "2026-11-26T06:29+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "12°C",
   "labels": [
@@ -11447,7 +11447,9 @@
   "edge": -0.258,
   "level": "light",
   "key": "london|2026-11-28",
-  "tier": "test"
+  "tier": "test",
+  "win": "12°C",
+  "hit": true
  },
  {
   "city": "paris",
@@ -11653,7 +11655,7 @@
   "sd": 0.98,
   "n": 17,
   "first": "2026-11-26T09:31+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "70–71°F",
   "labels": [
@@ -11669,7 +11671,9 @@
   "edge": -0.219,
   "level": "light",
   "key": "dallas|2026-11-28",
-  "tier": "test"
+  "tier": "test",
+  "win": "70–71°F",
+  "hit": true
  },
  {
   "city": "amsterdam",
@@ -11987,7 +11991,7 @@
   "sd": 1.38,
   "n": 19,
   "first": "2026-11-26T12:38+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "74–75°F",
   "labels": [
@@ -12003,7 +12007,9 @@
   "edge": -0.313,
   "level": "light",
   "key": "la|2026-11-28",
-  "tier": "test"
+  "tier": "test",
+  "win": "74–75°F",
+  "hit": true
  },
  {
   "city": "warsaw",
