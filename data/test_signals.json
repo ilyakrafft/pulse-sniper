@@ -11847,7 +11847,7 @@
   "sd": 1.16,
   "n": 17,
   "first": "2026-11-26T09:31+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "52–53°F",
   "labels": [
@@ -11863,7 +11863,9 @@
   "edge": -0.211,
   "level": "light",
   "key": "chicago|2026-11-28",
-  "tier": "test"
+  "tier": "test",
+  "win": "54–55°F",
+  "hit": true
  },
  {
   "city": "helsinki",

@@ -1601,7 +1601,9 @@
    ],
    "alerts": {
     "weak": "2026-11-28T18:51+00:00"
-   }
+   },
+   "done": true,
+   "hit": false
   },
   "atlanta|2026-11-28": {
    "city": "atlanta",
@@ -2294,6 +2296,12 @@
    "week": "2026-W48",
    "hit": false,
    "price": 0.704
+  },
+  {
+   "date": "2026-11-28",
+   "week": "2026-W48",
+   "hit": false,
+   "price": 0.825
   }
  ],
  "last_summary": "2026-W47",

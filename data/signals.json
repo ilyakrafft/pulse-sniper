@@ -6634,7 +6634,7 @@
    }
   ],
   "first": "2026-11-27T12:34+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-11-28T22:00+00:00",
   "kind": "corr",
   "label": "50–51°F",
@@ -6670,17 +6670,19 @@
   "key": "chicago|2026-11-28",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chicago-on-november-28-2026",
   "live": {
-   "t": "2026-11-28T19:55+00:00",
-   "pm": 0.297,
+   "t": "2026-11-28T20:49+00:00",
+   "pm": 0.279,
    "val": 0.003,
    "state": "weak",
    "temp": 12.2,
    "max": 12.2,
-   "hour": 13.9
+   "hour": 14.8
   },
   "alerts": {
    "weak": "2026-11-28T18:51+00:00"
-  }
+  },
+  "win": "54–55°F",
+  "hit": false
  },
  {
   "city": "atlanta",
@@ -7230,13 +7232,13 @@
   "key": "wuhan|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-wuhan-on-november-29-2026",
   "live": {
-   "t": "2026-11-28T19:55+00:00",
-   "pm": 0.798,
-   "val": 0.591,
+   "t": "2026-11-28T20:49+00:00",
+   "pm": 0.779,
+   "val": 0.552,
    "state": "hold",
    "temp": 9,
    "max": 10,
-   "hour": 3.9
+   "hour": 4.8
   },
   "alerts": {}
  },
