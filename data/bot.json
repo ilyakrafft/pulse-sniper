@@ -1635,7 +1635,9 @@
    ],
    "alerts": {
     "sell": "2026-11-28T14:51+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
   },
   "nyc|2026-11-29": {
    "city": "nyc",
@@ -2258,6 +2260,12 @@
    "week": "2026-W48",
    "hit": false,
    "price": 0.717
+  },
+  {
+   "date": "2026-11-28",
+   "week": "2026-W48",
+   "hit": true,
+   "price": 0.703
   }
  ],
  "last_summary": "2026-W47",

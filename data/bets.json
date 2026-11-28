@@ -1025,5 +1025,22 @@
    "18°C",
    "19°C"
   ]
+ },
+ {
+  "date": "2026-11-28",
+  "city": "amsterdam",
+  "label": "1°C",
+  "win": "2°C",
+  "hit": true,
+  "price": 0.703,
+  "pm": 0.736,
+  "edge": 0.033,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "0°C",
+   "1°C",
+   "2°C"
+  ]
  }
 ]
