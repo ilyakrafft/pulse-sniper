@@ -3633,24 +3633,6 @@
  ],
  "paris": [
   {
-   "d": "2026-09-29",
-   "mu": 27.4,
-   "sd": 0.92,
-   "a": 28.0,
-   "m": {
-    "ecmwf_ifs025": 26.8,
-    "ecmwf_aifs025_single": 26.3,
-    "icon_seamless": 28.2,
-    "gfs_seamless": 28.8,
-    "ukmo_seamless": 27.8,
-    "gem_seamless": 27.3,
-    "jma_seamless": 25.4,
-    "cma_grapes_global": 26.1,
-    "ecmwf_ifs": 26.8
-   },
-   "bf": 1
-  },
-  {
    "d": "2026-09-30",
    "mu": 23.12,
    "sd": 1.0,
@@ -4859,6 +4841,38 @@
     "meteofrance_arome_france": 4.5,
     "meteofrance_arome_france_hd": 4.6,
     "ens": 2.6
+   }
+  },
+  {
+   "d": "2026-11-28",
+   "mu": 4.08,
+   "sd": 0.72,
+   "a": 6.0,
+   "m": {
+    "ecmwf_ifs025": 4.0,
+    "ecmwf_aifs025_single": 3.5,
+    "icon_seamless": 4.1,
+    "gfs_seamless": 5.8,
+    "ukmo_seamless": 4.6,
+    "meteofrance_seamless": 4.5,
+    "gem_seamless": 2.6,
+    "jma_seamless": 3.8,
+    "cma_grapes_global": 4.5,
+    "ecmwf_ifs": 4.1,
+    "icon_global": 3.0,
+    "gfs_global": 5.8,
+    "gem_global": 2.4,
+    "ukmo_global_deterministic_10km": 4.0,
+    "meteofrance_arpege_world": 3.4,
+    "jma_gsm": 3.8,
+    "icon_d2": 4.1,
+    "knmi_harmonie_arome_europe": 4.6,
+    "icon_eu": 3.1,
+    "meteofrance_arpege_europe": 3.3,
+    "dmi_harmonie_arome_europe": 4.5,
+    "meteofrance_arome_france": 4.4,
+    "meteofrance_arome_france_hd": 4.5,
+    "ens": 3.6
    }
   }
  ],
