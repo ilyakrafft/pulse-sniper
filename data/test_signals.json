@@ -12353,7 +12353,7 @@
   "sd": 0.9,
   "n": 17,
   "first": "2026-11-27T06:32+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "19°C",
   "labels": [
@@ -12369,7 +12369,9 @@
   "edge": -0.366,
   "level": "light",
   "key": "chengdu|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "20°C",
+  "hit": true
  },
  {
   "city": "amsterdam",
@@ -12431,7 +12433,7 @@
   "sd": 1.83,
   "n": 17,
   "first": "2026-11-27T07:58+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "31°C",
   "labels": [
@@ -12447,7 +12449,9 @@
   "edge": -0.285,
   "level": "light",
   "key": "singapore|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "30°C",
+  "hit": true
  },
  {
   "city": "busan",
@@ -12485,7 +12489,7 @@
   "sd": 1.13,
   "n": 17,
   "first": "2026-11-27T07:58+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "20°C",
   "labels": [
@@ -12501,7 +12505,9 @@
   "edge": -0.245,
   "level": "light",
   "key": "wuhan|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "22°C",
+  "hit": false
  },
  {
   "city": "lucknow",
@@ -12903,7 +12909,7 @@
   "sd": 0.77,
   "n": 15,
   "first": "2026-11-27T14:57+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "24°C",
   "labels": [
@@ -12919,7 +12925,9 @@
   "edge": -0.159,
   "level": "light",
   "key": "shenzhen|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "26°C",
+  "hit": false
  },
  {
   "city": "moscow",
@@ -13959,6 +13967,58 @@
   "edge": -0.185,
   "level": "light",
   "key": "tokyo|2026-12-01",
+  "tier": "test"
+ },
+ {
+  "city": "munich",
+  "date": "2026-12-01",
+  "mu": 1.33,
+  "sigma": 1.39,
+  "sd": 1.41,
+  "n": 19,
+  "first": "2026-11-29T07:12+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "1°C",
+  "labels": [
+   "0°C",
+   "1°C",
+   "2°C"
+  ],
+  "lo": -0.5,
+  "hi": 2.5,
+  "price": 0.91,
+  "pm": 0.745,
+  "pm_model": 0.708,
+  "edge": -0.165,
+  "level": "light",
+  "key": "munich|2026-12-01",
+  "tier": "test"
+ },
+ {
+  "city": "singapore",
+  "date": "2026-12-01",
+  "mu": 31.89,
+  "sigma": 1.65,
+  "sd": 1.79,
+  "n": 17,
+  "first": "2026-11-29T07:12+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "32°C",
+  "labels": [
+   "31°C",
+   "32°C",
+   "33°C"
+  ],
+  "lo": 30.5,
+  "hi": 33.5,
+  "price": 1.03,
+  "pm": 0.707,
+  "pm_model": 0.635,
+  "edge": -0.323,
+  "level": "light",
+  "key": "singapore|2026-12-01",
   "tier": "test"
  }
 ]

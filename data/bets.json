@@ -1076,5 +1076,22 @@
    "50–51°F",
    "52–53°F"
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "city": "wuhan",
+  "label": "20°C",
+  "win": "22°C",
+  "hit": false,
+  "price": 0.76,
+  "pm": 0.771,
+  "edge": 0.011,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "19°C",
+   "20°C",
+   "21°C"
+  ]
  }
 ]
