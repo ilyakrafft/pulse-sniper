@@ -7128,15 +7128,17 @@
   "key": "telaviv|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-november-29-2026",
   "live": {
-   "t": "2026-11-28T23:43+00:00",
-   "pm": 0.925,
-   "val": 0.861,
-   "state": "hold",
+   "t": "2026-11-29T01:09+00:00",
+   "pm": 0.913,
+   "val": 0.865,
+   "state": "sell",
    "temp": 20,
    "max": 20,
-   "hour": 1.7
+   "hour": 3.1
   },
-  "alerts": {}
+  "alerts": {
+   "sell": "2026-11-29T01:09+00:00"
+  }
  },
  {
   "city": "wuhan",
@@ -7242,13 +7244,13 @@
   "key": "wuhan|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-wuhan-on-november-29-2026",
   "live": {
-   "t": "2026-11-28T23:43+00:00",
-   "pm": 0.782,
-   "val": 0.583,
+   "t": "2026-11-29T01:09+00:00",
+   "pm": 0.766,
+   "val": 0.489,
    "state": "hold",
-   "temp": 10,
-   "max": 10,
-   "hour": 7.7
+   "temp": 14,
+   "max": 14,
+   "hour": 9.2
   },
   "alerts": {}
  },
@@ -7564,13 +7566,13 @@
   "key": "warsaw|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-november-29-2026",
   "live": {
-   "t": "2026-11-28T23:43+00:00",
-   "pm": 0.885,
-   "val": 0.564,
+   "t": "2026-11-29T01:09+00:00",
+   "pm": 0.89,
+   "val": 0.549,
    "state": "hold",
    "temp": -5,
    "max": -5,
-   "hour": 0.7
+   "hour": 2.1
   },
   "alerts": {}
  },
