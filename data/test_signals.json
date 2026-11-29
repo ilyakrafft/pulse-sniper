@@ -13081,7 +13081,7 @@
   "sd": 1.05,
   "n": 21,
   "first": "2026-11-27T23:27+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "-1°C",
   "labels": [
@@ -13097,7 +13097,9 @@
   "edge": -0.243,
   "level": "light",
   "key": "warsaw|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "-1°C",
+  "hit": true
  },
  {
   "city": "london",
@@ -14449,6 +14451,58 @@
   "edge": -0.322,
   "level": "light",
   "key": "seattle|2026-12-01",
+  "tier": "test"
+ },
+ {
+  "city": "sf",
+  "date": "2026-12-01",
+  "mu": 16.74,
+  "sigma": 1.14,
+  "sd": 0.84,
+  "n": 19,
+  "first": "2026-11-29T13:42+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "62–63°F",
+  "labels": [
+   "60–61°F",
+   "62–63°F",
+   "64–65°F"
+  ],
+  "lo": 15.278,
+  "hi": 18.611,
+  "price": 1.09,
+  "pm": 0.863,
+  "pm_model": 0.848,
+  "edge": -0.227,
+  "level": "light",
+  "key": "sf|2026-12-01",
+  "tier": "test"
+ },
+ {
+  "city": "madrid",
+  "date": "2026-12-01",
+  "mu": 12.12,
+  "sigma": 1.54,
+  "sd": 1.54,
+  "n": 19,
+  "first": "2026-11-29T13:42+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "12°C",
+  "labels": [
+   "11°C",
+   "12°C",
+   "13°C"
+  ],
+  "lo": 10.5,
+  "hi": 13.5,
+  "price": 1.05,
+  "pm": 0.735,
+  "pm_model": 0.668,
+  "edge": -0.315,
+  "level": "light",
+  "key": "madrid|2026-12-01",
   "tier": "test"
  }
 ]

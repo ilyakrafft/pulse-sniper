@@ -15584,5 +15584,36 @@
    "jma_gsm": 21.6,
    "ens": 21.31
   }
+ },
+ {
+  "date": "2026-11-29",
+  "city": "warsaw",
+  "k": -2,
+  "p": 0.773,
+  "actual": -1,
+  "hit": true,
+  "v": {
+   "ecmwf_ifs025": -1.4,
+   "ecmwf_aifs025_single": -2.9,
+   "icon_seamless": -1.5,
+   "gfs_seamless": -0.8,
+   "ukmo_seamless": -1.6,
+   "meteofrance_seamless": -3.5,
+   "gem_seamless": -4.2,
+   "jma_seamless": -1.2,
+   "cma_grapes_global": -2.0,
+   "ecmwf_ifs": -1.6,
+   "icon_global": -1.6,
+   "gfs_global": -0.8,
+   "gem_global": -5.1,
+   "ukmo_global_deterministic_10km": -1.6,
+   "meteofrance_arpege_world": -3.4,
+   "jma_gsm": -1.2,
+   "knmi_harmonie_arome_europe": -2.3,
+   "icon_eu": -1.5,
+   "meteofrance_arpege_europe": -3.5,
+   "dmi_harmonie_arome_europe": -2.0,
+   "ens": -1.77
+  }
  }
 ]

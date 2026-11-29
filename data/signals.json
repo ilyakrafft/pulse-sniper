@@ -7024,13 +7024,13 @@
   "key": "nyc|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-nyc-on-november-29-2026",
   "live": {
-   "t": "2026-11-29T12:26+00:00",
-   "pm": 0.838,
-   "val": 0.875,
+   "t": "2026-11-29T13:42+00:00",
+   "pm": 0.837,
+   "val": 0.901,
    "state": "sell",
-   "temp": 7.8,
+   "temp": 8.3,
    "max": 9.4,
-   "hour": 7.4
+   "hour": 8.7
   },
   "alerts": {
    "sell": "2026-11-29T08:30+00:00"
@@ -7548,7 +7548,7 @@
    }
   ],
   "first": "2026-11-28T12:25+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-11-29T15:00+00:00",
   "kind": "corr",
   "label": "-1°C",
@@ -7584,17 +7584,19 @@
   "key": "warsaw|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-november-29-2026",
   "live": {
-   "t": "2026-11-29T12:26+00:00",
-   "pm": 0.994,
-   "val": 1.173,
+   "t": "2026-11-29T13:42+00:00",
+   "pm": 0.999,
+   "val": 1.008,
    "state": "sell",
    "temp": -1,
    "max": -1,
-   "hour": 13.4
+   "hour": 14.7
   },
   "alerts": {
    "sell": "2026-11-29T08:30+00:00"
-  }
+  },
+  "win": "-1°C",
+  "hit": true
  },
  {
   "city": "chongqing",
