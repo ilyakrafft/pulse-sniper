@@ -6988,7 +6988,7 @@
    }
   ],
   "first": "2026-11-28T05:59+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-11-29T21:00+00:00",
   "kind": "corr",
   "label": "54–55°F",
@@ -7024,17 +7024,19 @@
   "key": "nyc|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-nyc-on-november-29-2026",
   "live": {
-   "t": "2026-11-29T19:56+00:00",
+   "t": "2026-11-29T20:51+00:00",
    "pm": 0.557,
-   "val": 0.947,
+   "val": 0.998,
    "state": "sell",
    "temp": 12.8,
    "max": 13.9,
-   "hour": 14.9
+   "hour": 15.8
   },
   "alerts": {
    "sell": "2026-11-29T08:30+00:00"
-  }
+  },
+  "win": "56–57°F",
+  "hit": true
  },
  {
   "city": "telaviv",
@@ -7702,13 +7704,13 @@
   "key": "chongqing|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chongqing-on-november-30-2026",
   "live": {
-   "t": "2026-11-29T19:56+00:00",
-   "pm": 0.841,
-   "val": 0.91,
+   "t": "2026-11-29T20:51+00:00",
+   "pm": 0.825,
+   "val": 0.905,
    "state": "sell",
    "temp": 11,
    "max": 13,
-   "hour": 3.9
+   "hour": 4.8
   },
   "alerts": {
    "sell": "2026-11-29T16:50+00:00"

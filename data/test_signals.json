@@ -12383,7 +12383,7 @@
   "sd": 1.66,
   "n": 19,
   "first": "2026-11-27T07:58+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "5°C",
   "labels": [
@@ -12399,7 +12399,9 @@
   "edge": -0.318,
   "level": "light",
   "key": "amsterdam|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "4°C",
+  "hit": true
  },
  {
   "city": "chongqing",
@@ -12605,7 +12607,7 @@
   "sd": 1.31,
   "n": 19,
   "first": "2026-11-27T09:07+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "54–55°F",
   "labels": [
@@ -12621,7 +12623,9 @@
   "edge": -0.415,
   "level": "light",
   "key": "nyc|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "56–57°F",
+  "hit": true
  },
  {
   "city": "miami",
@@ -12631,7 +12635,7 @@
   "sd": 1.04,
   "n": 19,
   "first": "2026-11-27T09:07+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "78–79°F",
   "labels": [
@@ -12647,7 +12651,9 @@
   "edge": -0.236,
   "level": "light",
   "key": "miami|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "80–81°F",
+  "hit": true
  },
  {
   "city": "houston",
@@ -14621,6 +14627,32 @@
   "edge": -0.243,
   "level": "light",
   "key": "la|2026-12-01",
+  "tier": "test"
+ },
+ {
+  "city": "warsaw",
+  "date": "2026-12-01",
+  "mu": 0.64,
+  "sigma": 1.05,
+  "sd": 0.87,
+  "n": 21,
+  "first": "2026-11-29T20:51+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "1°C",
+  "labels": [
+   "0°C",
+   "1°C",
+   "2°C"
+  ],
+  "lo": -0.5,
+  "hi": 2.5,
+  "price": 1.11,
+  "pm": 0.87,
+  "pm_model": 0.824,
+  "edge": -0.24,
+  "level": "light",
+  "key": "warsaw|2026-12-01",
   "tier": "test"
  }
 ]
