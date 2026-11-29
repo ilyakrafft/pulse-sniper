@@ -12813,7 +12813,7 @@
   "sd": 1.37,
   "n": 17,
   "first": "2026-11-27T12:34+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "34°C",
   "labels": [
@@ -12829,7 +12829,9 @@
   "edge": -0.289,
   "level": "light",
   "key": "jeddah|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "34°C",
+  "hit": true
  },
  {
   "city": "telaviv",
@@ -12945,7 +12947,7 @@
   "sd": 0.86,
   "n": 15,
   "first": "2026-11-27T14:57+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "-3°C",
   "labels": [
@@ -12961,7 +12963,9 @@
   "edge": -0.211,
   "level": "light",
   "key": "moscow|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "-3°C",
+  "hit": true
  },
  {
   "city": "madrid",

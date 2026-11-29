@@ -7024,13 +7024,13 @@
   "key": "nyc|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-nyc-on-november-29-2026",
   "live": {
-   "t": "2026-11-29T10:29+00:00",
+   "t": "2026-11-29T11:27+00:00",
    "pm": 0.839,
-   "val": 0.841,
-   "state": "hold",
-   "temp": 8.3,
+   "val": 0.885,
+   "state": "sell",
+   "temp": 7.8,
    "max": 9.4,
-   "hour": 5.5
+   "hour": 6.5
   },
   "alerts": {
    "sell": "2026-11-29T08:30+00:00"
@@ -7140,13 +7140,13 @@
   "key": "telaviv|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-november-29-2026",
   "live": {
-   "t": "2026-11-29T10:29+00:00",
-   "pm": 0.725,
-   "val": 0.802,
-   "state": "hold",
+   "t": "2026-11-29T11:27+00:00",
+   "pm": 0.764,
+   "val": 0.951,
+   "state": "sell",
    "temp": 23,
    "max": 23,
-   "hour": 12.5
+   "hour": 13.4
   },
   "alerts": {
    "sell": "2026-11-29T01:09+00:00"
@@ -7582,13 +7582,13 @@
   "key": "warsaw|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-november-29-2026",
   "live": {
-   "t": "2026-11-29T10:29+00:00",
-   "pm": 0.946,
-   "val": 1.12,
+   "t": "2026-11-29T11:27+00:00",
+   "pm": 0.984,
+   "val": 1.007,
    "state": "sell",
-   "temp": -2,
-   "max": -2,
-   "hour": 11.5
+   "temp": -1,
+   "max": -1,
+   "hour": 12.4
   },
   "alerts": {
    "sell": "2026-11-29T08:30+00:00"
