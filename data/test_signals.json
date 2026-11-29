@@ -12653,7 +12653,7 @@
   "sd": 1.22,
   "n": 19,
   "first": "2026-11-27T09:07+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "70–71°F",
   "labels": [
@@ -12669,7 +12669,9 @@
   "edge": -0.3,
   "level": "light",
   "key": "houston|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "70–71°F",
+  "hit": true
  },
  {
   "city": "chicago",
@@ -12787,7 +12789,7 @@
   "sd": 1.31,
   "n": 20,
   "first": "2026-11-27T11:26+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "8°C",
   "labels": [
@@ -12803,7 +12805,9 @@
   "edge": -0.299,
   "level": "light",
   "key": "milan|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "9°C",
+  "hit": true
  },
  {
   "city": "jeddah",
@@ -12869,7 +12873,7 @@
   "sd": 0.84,
   "n": 19,
   "first": "2026-11-27T13:55+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "2°C",
   "labels": [
@@ -12885,7 +12889,9 @@
   "edge": -0.26,
   "level": "light",
   "key": "helsinki|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "2°C",
+  "hit": true
  },
  {
   "city": "seattle",
@@ -14503,6 +14509,58 @@
   "edge": -0.315,
   "level": "light",
   "key": "madrid|2026-12-01",
+  "tier": "test"
+ },
+ {
+  "city": "jeddah",
+  "date": "2026-12-01",
+  "mu": 29.92,
+  "sigma": 1.21,
+  "sd": 1.11,
+  "n": 17,
+  "first": "2026-11-29T14:52+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "30°C",
+  "labels": [
+   "29°C",
+   "30°C",
+   "31°C"
+  ],
+  "lo": 28.5,
+  "hi": 31.5,
+  "price": 1.15,
+  "pm": 0.8,
+  "pm_model": 0.784,
+  "edge": -0.35,
+  "level": "light",
+  "key": "jeddah|2026-12-01",
+  "tier": "test"
+ },
+ {
+  "city": "moscow",
+  "date": "2026-12-01",
+  "mu": -4.39,
+  "sigma": 1.4,
+  "sd": 1.45,
+  "n": 17,
+  "first": "2026-11-29T14:52+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "-4°C",
+  "labels": [
+   "-5°C",
+   "-4°C",
+   "-3°C"
+  ],
+  "lo": -5.5,
+  "hi": -2.5,
+  "price": 1.13,
+  "pm": 0.775,
+  "pm_model": 0.698,
+  "edge": -0.355,
+  "level": "light",
+  "key": "moscow|2026-12-01",
   "tier": "test"
  }
 ]
