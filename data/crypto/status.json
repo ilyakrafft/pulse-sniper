@@ -1,29 +1,29 @@
 {
- "updated": "2026-11-29T16:54+00:00",
+ "updated": "2026-11-29T17:52+00:00",
  "assets": {
   "BTC": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 60092.9,
-   "sigma_day_pct": 2.97
+   "spot": 60037.3,
+   "sigma_day_pct": 2.96
   },
   "ETH": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 1664.97,
-   "sigma_day_pct": 3.43
+   "spot": 1657.87,
+   "sigma_day_pct": 3.42
   },
   "SOL": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 72.18,
-   "sigma_day_pct": 3.65
+   "spot": 72.01,
+   "sigma_day_pct": 3.64
   },
   "XRP": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 0.9483,
-   "sigma_day_pct": 3.4
+   "spot": 0.9452,
+   "sigma_day_pct": 3.38
   }
  },
  "rules": {
@@ -59,28 +59,28 @@
  "dropped": 0,
  "errors": [],
  "found_events": 40,
- "pending": 88,
- "resolved": 176,
+ "pending": 44,
+ "resolved": 220,
  "scores": {
   "24": {
-   "n": 132,
-   "events": 12,
-   "brier_model": 0.0156,
-   "brier_market": 0.0163,
-   "bets": 2,
-   "roi": 0.241
-  },
-  "6": {
    "n": 176,
    "events": 16,
-   "brier_model": 0.0136,
-   "brier_market": 0.0138,
+   "brier_model": 0.0159,
+   "brier_market": 0.0168,
+   "bets": 3,
+   "roi": 1.062
+  },
+  "6": {
+   "n": 220,
+   "events": 20,
+   "brier_model": 0.0153,
+   "brier_market": 0.0153,
    "bets": 9,
    "roi": 0.035
   }
  },
  "verdict": "learning",
- "verdict_text": "Нужно 100 закрытых рынков (сейчас 132) и 40 событий (сейчас 12).",
+ "verdict_text": "Нужно 100 закрытых рынков (сейчас 176) и 40 событий (сейчас 16).",
  "need": {
   "markets": 100,
   "events": 40
