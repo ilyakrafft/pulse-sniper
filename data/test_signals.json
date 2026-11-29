@@ -12299,7 +12299,7 @@
   "sd": 1.88,
   "n": 19,
   "first": "2026-11-27T06:32+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "8°C",
   "labels": [
@@ -12315,7 +12315,9 @@
   "edge": -0.132,
   "level": "light",
   "key": "paris|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "9°C и выше",
+  "hit": true
  },
  {
   "city": "tokyo",
@@ -12575,7 +12577,7 @@
   "sd": 1.6,
   "n": 19,
   "first": "2026-11-27T09:07+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "0°C",
   "labels": [
@@ -12591,7 +12593,9 @@
   "edge": -0.185,
   "level": "light",
   "key": "munich|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "-2°C",
+  "hit": false
  },
  {
   "city": "nyc",
