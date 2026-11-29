@@ -1825,6 +1825,22 @@
     "19°C",
     "20°C"
    ]
+  },
+  "hongkong|2026-12-01": {
+   "city": "hongkong",
+   "date": "2026-12-01",
+   "label": "24°C",
+   "pm": 0.798,
+   "price": 0.796,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "23°C",
+    "24°C",
+    "25°C"
+   ]
   }
  },
  "free_week": {},
@@ -2388,7 +2404,7 @@
    "price": 0.781
   }
  ],
- "last_summary": "2026-W47",
+ "last_summary": "2026-W48",
  "offset": 418675145,
  "members": [
   "12b3338af259"
