@@ -7024,13 +7024,13 @@
   "key": "nyc|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-nyc-on-november-29-2026",
   "live": {
-   "t": "2026-11-29T11:27+00:00",
-   "pm": 0.839,
-   "val": 0.885,
+   "t": "2026-11-29T12:26+00:00",
+   "pm": 0.838,
+   "val": 0.875,
    "state": "sell",
    "temp": 7.8,
    "max": 9.4,
-   "hour": 6.5
+   "hour": 7.4
   },
   "alerts": {
    "sell": "2026-11-29T08:30+00:00"
@@ -7104,7 +7104,7 @@
    }
   ],
   "first": "2026-11-28T10:27+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-11-29T14:00+00:00",
   "kind": "corr",
   "label": "22°C",
@@ -7140,17 +7140,19 @@
   "key": "telaviv|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-november-29-2026",
   "live": {
-   "t": "2026-11-29T11:27+00:00",
-   "pm": 0.764,
-   "val": 0.951,
+   "t": "2026-11-29T12:26+00:00",
+   "pm": 0.747,
+   "val": 0.998,
    "state": "sell",
-   "temp": 23,
+   "temp": 22,
    "max": 23,
-   "hour": 13.4
+   "hour": 14.4
   },
   "alerts": {
    "sell": "2026-11-29T01:09+00:00"
-  }
+  },
+  "win": "23°C",
+  "hit": true
  },
  {
   "city": "wuhan",
@@ -7582,13 +7584,13 @@
   "key": "warsaw|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-november-29-2026",
   "live": {
-   "t": "2026-11-29T11:27+00:00",
-   "pm": 0.984,
-   "val": 1.007,
+   "t": "2026-11-29T12:26+00:00",
+   "pm": 0.994,
+   "val": 1.173,
    "state": "sell",
    "temp": -1,
    "max": -1,
-   "hour": 12.4
+   "hour": 13.4
   },
   "alerts": {
    "sell": "2026-11-29T08:30+00:00"

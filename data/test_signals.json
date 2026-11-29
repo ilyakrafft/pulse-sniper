@@ -12841,7 +12841,7 @@
   "sd": 1.19,
   "n": 17,
   "first": "2026-11-27T12:34+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "23°C",
   "labels": [
@@ -12857,7 +12857,9 @@
   "edge": -0.282,
   "level": "light",
   "key": "telaviv|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "23°C",
+  "hit": true
  },
  {
   "city": "helsinki",
@@ -14395,6 +14397,58 @@
   "edge": -0.295,
   "level": "light",
   "key": "denver|2026-12-01",
+  "tier": "test"
+ },
+ {
+  "city": "houston",
+  "date": "2026-12-01",
+  "mu": 22.88,
+  "sigma": 1.4,
+  "sd": 0.98,
+  "n": 19,
+  "first": "2026-11-29T12:26+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "72–73°F",
+  "labels": [
+   "70–71°F",
+   "72–73°F",
+   "74–75°F"
+  ],
+  "lo": 20.833,
+  "hi": 24.167,
+  "price": 1.13,
+  "pm": 0.84,
+  "pm_model": 0.75,
+  "edge": -0.29,
+  "level": "light",
+  "key": "houston|2026-12-01",
+  "tier": "test"
+ },
+ {
+  "city": "seattle",
+  "date": "2026-12-01",
+  "mu": 9.83,
+  "sigma": 1.39,
+  "sd": 0.71,
+  "n": 19,
+  "first": "2026-11-29T12:26+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "50–51°F",
+  "labels": [
+   "48–49°F",
+   "50–51°F",
+   "52–53°F"
+  ],
+  "lo": 8.611,
+  "hi": 11.944,
+  "price": 1.15,
+  "pm": 0.828,
+  "pm_model": 0.747,
+  "edge": -0.322,
+  "level": "light",
+  "key": "seattle|2026-12-01",
   "tier": "test"
  }
 ]
