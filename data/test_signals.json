@@ -12685,7 +12685,7 @@
   "sd": 1.06,
   "n": 19,
   "first": "2026-11-27T09:07+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "44–45°F",
   "labels": [
@@ -12701,7 +12701,9 @@
   "edge": -0.227,
   "level": "light",
   "key": "chicago|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "46–47°F",
+  "hit": true
  },
  {
   "city": "denver",

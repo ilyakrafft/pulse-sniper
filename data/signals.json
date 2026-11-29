@@ -7024,13 +7024,13 @@
   "key": "nyc|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-nyc-on-november-29-2026",
   "live": {
-   "t": "2026-11-29T17:48+00:00",
-   "pm": 0.954,
-   "val": 0.856,
-   "state": "sell",
-   "temp": 12.2,
-   "max": 12.2,
-   "hour": 12.8
+   "t": "2026-11-29T18:53+00:00",
+   "pm": 0.62,
+   "val": 0.472,
+   "state": "hold",
+   "temp": 13.9,
+   "max": 13.9,
+   "hour": 13.9
   },
   "alerts": {
    "sell": "2026-11-29T08:30+00:00"
@@ -7702,13 +7702,13 @@
   "key": "chongqing|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chongqing-on-november-30-2026",
   "live": {
-   "t": "2026-11-29T17:48+00:00",
-   "pm": 0.831,
+   "t": "2026-11-29T18:53+00:00",
+   "pm": 0.841,
    "val": 0.895,
    "state": "sell",
-   "temp": 12,
+   "temp": 11,
    "max": 13,
-   "hour": 1.8
+   "hour": 2.9
   },
   "alerts": {
    "sell": "2026-11-29T16:50+00:00"
@@ -8129,5 +8129,109 @@
   "level": "light",
   "key": "hongkong|2026-12-01",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-hong-kong-on-december-1-2026"
+ },
+ {
+  "city": "telaviv",
+  "date": "2026-12-01",
+  "mu": 21.42,
+  "sigma": 1.1,
+  "sd": 0.96,
+  "n": 17,
+  "st": "LLBG",
+  "liq": 6620.29,
+  "v24": 8023.19,
+  "dist": [
+   {
+    "l": "16°C и ниже",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "17°C",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "18°C",
+    "m": 0.004,
+    "p": 0.001
+   },
+   {
+    "l": "19°C",
+    "m": 0.036,
+    "p": 0.003
+   },
+   {
+    "l": "20°C",
+    "m": 0.161,
+    "p": 0.007
+   },
+   {
+    "l": "21°C",
+    "m": 0.327,
+    "p": 0.21
+   },
+   {
+    "l": "22°C",
+    "m": 0.308,
+    "p": 0.465
+   },
+   {
+    "l": "23°C",
+    "m": 0.134,
+    "p": 0.295
+   },
+   {
+    "l": "24°C",
+    "m": 0.027,
+    "p": 0.05
+   },
+   {
+    "l": "25°C",
+    "m": 0.002,
+    "p": 0.001
+   },
+   {
+    "l": "26°C и выше",
+    "m": 0.0,
+    "p": 0.001
+   }
+  ],
+  "first": "2026-11-29T18:53+00:00",
+  "status": "open",
+  "until": "2026-12-01T14:00+00:00",
+  "kind": "corr",
+  "label": "21°C",
+  "labels": [
+   "20°C",
+   "21°C",
+   "22°C"
+  ],
+  "lo": 19.5,
+  "hi": 22.5,
+  "legs": [
+   {
+    "l": "20°C",
+    "price": 0.011,
+    "pm": 0.161
+   },
+   {
+    "l": "21°C",
+    "price": 0.25,
+    "pm": 0.327
+   },
+   {
+    "l": "22°C",
+    "price": 0.48,
+    "pm": 0.308
+   }
+  ],
+  "price": 0.741,
+  "pm": 0.751,
+  "pm_model": 0.796,
+  "edge": 0.01,
+  "level": "light",
+  "key": "telaviv|2026-12-01",
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-december-1-2026"
  }
 ]
