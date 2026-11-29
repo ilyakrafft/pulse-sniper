@@ -14260,5 +14260,83 @@
   "level": "light",
   "key": "lucknow|2026-12-01",
   "tier": "test"
+ },
+ {
+  "city": "nyc",
+  "date": "2026-12-01",
+  "mu": 9.2,
+  "sigma": 1.19,
+  "sd": 0.87,
+  "n": 19,
+  "first": "2026-11-29T09:27+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "48–49°F",
+  "labels": [
+   "46–47°F",
+   "48–49°F",
+   "50–51°F"
+  ],
+  "lo": 7.5,
+  "hi": 10.833,
+  "price": 1.089,
+  "pm": 0.861,
+  "pm_model": 0.838,
+  "edge": -0.228,
+  "level": "light",
+  "key": "nyc|2026-12-01",
+  "tier": "test"
+ },
+ {
+  "city": "wuhan",
+  "date": "2026-12-01",
+  "mu": 23.61,
+  "sigma": 1.18,
+  "sd": 0.94,
+  "n": 17,
+  "first": "2026-11-29T09:27+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "24°C",
+  "labels": [
+   "23°C",
+   "24°C",
+   "25°C"
+  ],
+  "lo": 22.5,
+  "hi": 25.5,
+  "price": 1.15,
+  "pm": 0.822,
+  "pm_model": 0.771,
+  "edge": -0.328,
+  "level": "light",
+  "key": "wuhan|2026-12-01",
+  "tier": "test"
+ },
+ {
+  "city": "atlanta",
+  "date": "2026-12-01",
+  "mu": 15.48,
+  "sigma": 1.28,
+  "sd": 0.82,
+  "n": 19,
+  "first": "2026-11-29T09:27+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "60–61°F",
+  "labels": [
+   "58–59°F",
+   "60–61°F",
+   "62–63°F"
+  ],
+  "lo": 14.167,
+  "hi": 17.5,
+  "price": 1.12,
+  "pm": 0.804,
+  "pm_model": 0.791,
+  "edge": -0.316,
+  "level": "light",
+  "key": "atlanta|2026-12-01",
+  "tier": "test"
  }
 ]
