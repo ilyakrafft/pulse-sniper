@@ -12519,7 +12519,7 @@
   "sd": 1.45,
   "n": 17,
   "first": "2026-11-27T07:58+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "25°C",
   "labels": [
@@ -12535,7 +12535,9 @@
   "edge": -0.257,
   "level": "light",
   "key": "lucknow|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "25°C",
+  "hit": true
  },
  {
   "city": "dallas",
@@ -14337,6 +14339,58 @@
   "edge": -0.316,
   "level": "light",
   "key": "atlanta|2026-12-01",
+  "tier": "test"
+ },
+ {
+  "city": "telaviv",
+  "date": "2026-12-01",
+  "mu": 20.86,
+  "sigma": 1.17,
+  "sd": 1.07,
+  "n": 17,
+  "first": "2026-11-29T10:29+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "21°C",
+  "labels": [
+   "20°C",
+   "21°C",
+   "22°C"
+  ],
+  "lo": 19.5,
+  "hi": 22.5,
+  "price": 1.03,
+  "pm": 0.8,
+  "pm_model": 0.796,
+  "edge": -0.23,
+  "level": "light",
+  "key": "telaviv|2026-12-01",
+  "tier": "test"
+ },
+ {
+  "city": "denver",
+  "date": "2026-12-01",
+  "mu": 13.84,
+  "sigma": 1.77,
+  "sd": 1.71,
+  "n": 19,
+  "first": "2026-11-29T10:29+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "56–57°F",
+  "labels": [
+   "54–55°F",
+   "56–57°F",
+   "58–59°F"
+  ],
+  "lo": 11.944,
+  "hi": 15.278,
+  "price": 0.89,
+  "pm": 0.595,
+  "pm_model": 0.651,
+  "edge": -0.295,
+  "level": "light",
+  "key": "denver|2026-12-01",
   "tier": "test"
  }
 ]
