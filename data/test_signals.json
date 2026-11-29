@@ -13025,7 +13025,7 @@
   "sd": 1.36,
   "n": 17,
   "first": "2026-11-27T14:57+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "72–73°F",
   "labels": [
@@ -13041,7 +13041,9 @@
   "edge": -0.186,
   "level": "light",
   "key": "la|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "70–71°F",
+  "hit": true
  },
  {
   "city": "sf",
