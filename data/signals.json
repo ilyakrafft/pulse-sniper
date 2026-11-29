@@ -7024,13 +7024,13 @@
   "key": "nyc|2026-11-29",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-nyc-on-november-29-2026",
   "live": {
-   "t": "2026-11-29T15:47+00:00",
-   "pm": 0.859,
-   "val": 0.84,
+   "t": "2026-11-29T16:50+00:00",
+   "pm": 0.925,
+   "val": 0.745,
    "state": "hold",
-   "temp": 10,
-   "max": 10,
-   "hour": 10.8
+   "temp": 11.1,
+   "max": 11.1,
+   "hour": 11.8
   },
   "alerts": {
    "sell": "2026-11-29T08:30+00:00"
@@ -7700,7 +7700,19 @@
   "edge": 0.019,
   "level": "light",
   "key": "chongqing|2026-11-30",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chongqing-on-november-30-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chongqing-on-november-30-2026",
+  "live": {
+   "t": "2026-11-29T16:50+00:00",
+   "pm": 0.834,
+   "val": 0.905,
+   "state": "sell",
+   "temp": 13,
+   "max": 13,
+   "hour": 0.8
+  },
+  "alerts": {
+   "sell": "2026-11-29T16:50+00:00"
+  }
  },
  {
   "city": "la",
@@ -7805,5 +7817,213 @@
   "level": "light",
   "key": "la|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-los-angeles-on-november-30-2026"
+ },
+ {
+  "city": "shenzhen",
+  "date": "2026-12-01",
+  "mu": 26.74,
+  "sigma": 1.13,
+  "sd": 0.95,
+  "n": 17,
+  "st": "ZGSZ",
+  "liq": 35470.77,
+  "v24": 1216.49,
+  "dist": [
+   {
+    "l": "21°C и ниже",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "22°C",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "23°C",
+    "m": 0.002,
+    "p": 0.007
+   },
+   {
+    "l": "24°C",
+    "m": 0.022,
+    "p": 0.053
+   },
+   {
+    "l": "25°C",
+    "m": 0.113,
+    "p": 0.27
+   },
+   {
+    "l": "26°C",
+    "m": 0.279,
+    "p": 0.435
+   },
+   {
+    "l": "27°C",
+    "m": 0.333,
+    "p": 0.195
+   },
+   {
+    "l": "28°C",
+    "m": 0.191,
+    "p": 0.04
+   },
+   {
+    "l": "29°C",
+    "m": 0.053,
+    "p": 0.029
+   },
+   {
+    "l": "30°C",
+    "m": 0.007,
+    "p": 0.024
+   },
+   {
+    "l": "31°C и выше",
+    "m": 0.0,
+    "p": 0.006
+   }
+  ],
+  "first": "2026-11-29T16:50+00:00",
+  "status": "open",
+  "until": "2026-12-01T08:00+00:00",
+  "kind": "corr",
+  "label": "27°C",
+  "labels": [
+   "26°C",
+   "27°C",
+   "28°C"
+  ],
+  "lo": 25.5,
+  "hi": 28.5,
+  "legs": [
+   {
+    "l": "26°C",
+    "price": 0.46,
+    "pm": 0.279
+   },
+   {
+    "l": "27°C",
+    "price": 0.22,
+    "pm": 0.333
+   },
+   {
+    "l": "28°C",
+    "price": 0.058,
+    "pm": 0.191
+   }
+  ],
+  "price": 0.738,
+  "pm": 0.75,
+  "pm_model": 0.803,
+  "edge": 0.012,
+  "level": "light",
+  "key": "shenzhen|2026-12-01",
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-shenzhen-on-december-1-2026"
+ },
+ {
+  "city": "chengdu",
+  "date": "2026-12-01",
+  "mu": 19.15,
+  "sigma": 1.33,
+  "sd": 0.94,
+  "n": 17,
+  "st": "ZUUU",
+  "liq": 6051.18,
+  "v24": 192.43,
+  "dist": [
+   {
+    "l": "14°C и ниже",
+    "m": 0.0,
+    "p": 0.04
+   },
+   {
+    "l": "15°C",
+    "m": 0.003,
+    "p": 0.035
+   },
+   {
+    "l": "16°C",
+    "m": 0.02,
+    "p": 0.055
+   },
+   {
+    "l": "17°C",
+    "m": 0.084,
+    "p": 0.2
+   },
+   {
+    "l": "18°C",
+    "m": 0.206,
+    "p": 0.29
+   },
+   {
+    "l": "19°C",
+    "m": 0.292,
+    "p": 0.26
+   },
+   {
+    "l": "20°C",
+    "m": 0.241,
+    "p": 0.095
+   },
+   {
+    "l": "21°C",
+    "m": 0.116,
+    "p": 0.097
+   },
+   {
+    "l": "22°C",
+    "m": 0.032,
+    "p": 0.08
+   },
+   {
+    "l": "23°C",
+    "m": 0.005,
+    "p": 0.02
+   },
+   {
+    "l": "24°C и выше",
+    "m": 0.001,
+    "p": 0.001
+   }
+  ],
+  "first": "2026-11-29T16:50+00:00",
+  "status": "open",
+  "until": "2026-12-01T08:00+00:00",
+  "kind": "corr",
+  "label": "19°C",
+  "labels": [
+   "18°C",
+   "19°C",
+   "20°C"
+  ],
+  "lo": 17.5,
+  "hi": 20.5,
+  "legs": [
+   {
+    "l": "18°C",
+    "price": 0.32,
+    "pm": 0.206
+   },
+   {
+    "l": "19°C",
+    "price": 0.27,
+    "pm": 0.292
+   },
+   {
+    "l": "20°C",
+    "price": 0.11,
+    "pm": 0.241
+   }
+  ],
+  "price": 0.7,
+  "pm": 0.701,
+  "pm_model": 0.738,
+  "edge": 0.001,
+  "level": "light",
+  "key": "chengdu|2026-12-01",
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chengdu-on-december-1-2026"
  }
 ]
