@@ -7460,7 +7460,7 @@
    }
   ],
   "first": "2026-11-28T12:25+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-11-30T15:00+00:00",
   "kind": "corr",
   "label": "3°C",
@@ -7496,17 +7496,19 @@
   "key": "munich|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-munich-on-november-30-2026",
   "live": {
-   "t": "2026-11-30T16:07+00:00",
-   "pm": 0.135,
-   "val": 0.031,
+   "t": "2026-11-30T17:35+00:00",
+   "pm": 0.253,
+   "val": 0.008,
    "state": "weak",
-   "temp": 1,
+   "temp": 0,
    "max": 1,
-   "hour": 17.1
+   "hour": 18.6
   },
   "alerts": {
    "weak": "2026-11-30T10:51+00:00"
-  }
+  },
+  "win": "1°C",
+  "hit": false
  },
  {
   "city": "warsaw",
@@ -7848,13 +7850,13 @@
   "key": "la|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-los-angeles-on-november-30-2026",
   "live": {
-   "t": "2026-11-30T16:07+00:00",
-   "pm": 0.767,
-   "val": 0.711,
+   "t": "2026-11-30T17:35+00:00",
+   "pm": 0.712,
+   "val": 0.654,
    "state": "hold",
-   "temp": 17.2,
+   "temp": 18.3,
    "max": 18.3,
-   "hour": 8.1
+   "hour": 9.6
   },
   "alerts": {}
  },
@@ -7962,13 +7964,13 @@
   "key": "shenzhen|2026-12-01",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-shenzhen-on-december-1-2026",
   "live": {
-   "t": "2026-11-30T16:07+00:00",
-   "pm": 0.836,
-   "val": 0.925,
+   "t": "2026-11-30T17:35+00:00",
+   "pm": 0.862,
+   "val": 0.905,
    "state": "sell",
    "temp": 22,
    "max": 22,
-   "hour": 0.1
+   "hour": 1.6
   },
   "alerts": {
    "sell": "2026-11-30T16:07+00:00"
@@ -8078,13 +8080,13 @@
   "key": "chengdu|2026-12-01",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chengdu-on-december-1-2026",
   "live": {
-   "t": "2026-11-30T16:07+00:00",
-   "pm": 0.771,
-   "val": 0.695,
+   "t": "2026-11-30T17:35+00:00",
+   "pm": 0.767,
+   "val": 0.76,
    "state": "hold",
-   "temp": 11,
+   "temp": 10,
    "max": 11,
-   "hour": 0.1
+   "hour": 1.6
   },
   "alerts": {}
  },
@@ -8503,5 +8505,109 @@
   "level": "light",
   "key": "hongkong|2026-12-02",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-hong-kong-on-december-2-2026"
+ },
+ {
+  "city": "shenzhen",
+  "date": "2026-12-02",
+  "mu": 27.37,
+  "sigma": 1.13,
+  "sd": 0.97,
+  "n": 17,
+  "st": "ZGSZ",
+  "liq": 49481.21,
+  "v24": 2098.56,
+  "dist": [
+   {
+    "l": "21°C и ниже",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "22°C",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "23°C",
+    "m": 0.0,
+    "p": 0.013
+   },
+   {
+    "l": "24°C",
+    "m": 0.005,
+    "p": 0.017
+   },
+   {
+    "l": "25°C",
+    "m": 0.044,
+    "p": 0.06
+   },
+   {
+    "l": "26°C",
+    "m": 0.171,
+    "p": 0.25
+   },
+   {
+    "l": "27°C",
+    "m": 0.324,
+    "p": 0.4
+   },
+   {
+    "l": "28°C",
+    "m": 0.295,
+    "p": 0.22
+   },
+   {
+    "l": "29°C",
+    "m": 0.13,
+    "p": 0.045
+   },
+   {
+    "l": "30°C",
+    "m": 0.027,
+    "p": 0.015
+   },
+   {
+    "l": "31°C и выше",
+    "m": 0.003,
+    "p": 0.003
+   }
+  ],
+  "first": "2026-11-30T17:35+00:00",
+  "status": "open",
+  "until": "2026-12-02T08:00+00:00",
+  "kind": "corr",
+  "label": "28°C",
+  "labels": [
+   "27°C",
+   "28°C",
+   "29°C"
+  ],
+  "lo": 26.5,
+  "hi": 29.5,
+  "legs": [
+   {
+    "l": "27°C",
+    "price": 0.42,
+    "pm": 0.324
+   },
+   {
+    "l": "28°C",
+    "price": 0.23,
+    "pm": 0.295
+   },
+   {
+    "l": "29°C",
+    "price": 0.06,
+    "pm": 0.13
+   }
+  ],
+  "price": 0.71,
+  "pm": 0.715,
+  "pm_model": 0.749,
+  "edge": 0.005,
+  "level": "light",
+  "key": "shenzhen|2026-12-02",
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-shenzhen-on-december-2-2026"
  }
 ]

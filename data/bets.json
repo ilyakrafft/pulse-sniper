@@ -1178,5 +1178,22 @@
    "25°C",
    "26°C"
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "city": "munich",
+  "label": "3°C",
+  "win": "1°C",
+  "hit": false,
+  "price": 0.711,
+  "pm": 0.737,
+  "edge": 0.026,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "2°C",
+   "3°C",
+   "4°C"
+  ]
  }
 ]
