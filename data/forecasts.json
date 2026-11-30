@@ -244,25 +244,6 @@
   "gem_regional": 15.6,
   "ens": 15.07
  },
- "hongkong|2026-11-30": {
-  "ecmwf_ifs025": 23.6,
-  "ecmwf_aifs025_single": 23.7,
-  "icon_seamless": 21.9,
-  "gfs_seamless": 21.7,
-  "ukmo_seamless": 22.3,
-  "meteofrance_seamless": 23.1,
-  "gem_seamless": 23.3,
-  "jma_seamless": 23.5,
-  "cma_grapes_global": 22.2,
-  "ecmwf_ifs": 23.2,
-  "icon_global": 21.9,
-  "gfs_global": 21.7,
-  "gem_global": 23.3,
-  "ukmo_global_deterministic_10km": 22.3,
-  "meteofrance_arpege_world": 23.1,
-  "jma_gsm": 23.5,
-  "ens": 22.71
- },
  "milan|2026-11-30": {
   "ecmwf_ifs025": 7.0,
   "ecmwf_aifs025_single": 6.9,
@@ -477,25 +458,6 @@
   "dmi_harmonie_arome_europe": -1.5,
   "ens": -1.46
  },
- "busan|2026-11-30": {
-  "ecmwf_ifs025": 17.5,
-  "ecmwf_aifs025_single": 17.4,
-  "icon_seamless": 17.2,
-  "gfs_seamless": 16.0,
-  "ukmo_seamless": 16.6,
-  "meteofrance_seamless": 17.8,
-  "gem_seamless": 18.0,
-  "jma_seamless": 17.2,
-  "cma_grapes_global": 16.1,
-  "ecmwf_ifs": 17.0,
-  "icon_global": 17.2,
-  "gfs_global": 16.0,
-  "gem_global": 18.0,
-  "ukmo_global_deterministic_10km": 16.6,
-  "meteofrance_arpege_world": 17.8,
-  "jma_gsm": 17.7,
-  "ens": 16.73
- },
  "chengdu|2026-11-30": {
   "ecmwf_ifs025": 17.7,
   "ecmwf_aifs025_single": 17.8,
@@ -660,7 +622,7 @@
   "jma_gsm": 16.7,
   "ncep_nbm_conus": 21.2,
   "gem_regional": 21.1,
-  "ens": 19.92
+  "ens": 20.03
  },
  "shenzhen|2026-12-01": {
   "ecmwf_ifs025": 26.1,
@@ -679,7 +641,7 @@
   "ukmo_global_deterministic_10km": 25.6,
   "meteofrance_arpege_world": 26.1,
   "jma_gsm": 25.1,
-  "ens": 26.47
+  "ens": 26.3
  },
  "jeddah|2026-12-01": {
   "ecmwf_ifs025": 28.0,
@@ -698,7 +660,7 @@
   "ukmo_global_deterministic_10km": 30.7,
   "meteofrance_arpege_world": 29.7,
   "jma_gsm": 28.7,
-  "ens": 29.37
+  "ens": 29.38
  },
  "london|2026-12-01": {
   "ecmwf_ifs025": 13.0,
@@ -723,7 +685,7 @@
   "meteofrance_arpege_europe": 12.5,
   "dmi_harmonie_arome_europe": 13.1,
   "ukmo_uk_deterministic_2km": 12.8,
-  "ens": 13.1
+  "ens": 13.03
  },
  "paris|2026-12-01": {
   "ecmwf_ifs025": 7.0,
@@ -749,7 +711,7 @@
   "dmi_harmonie_arome_europe": 6.8,
   "meteofrance_arome_france": 6.5,
   "meteofrance_arome_france_hd": 6.6,
-  "ens": 6.68
+  "ens": 6.45
  },
  "telaviv|2026-12-01": {
   "ecmwf_ifs025": 21.1,
@@ -768,7 +730,7 @@
   "ukmo_global_deterministic_10km": 20.6,
   "meteofrance_arpege_world": 21.8,
   "jma_gsm": 20.3,
-  "ens": 20.83
+  "ens": 20.76
  },
  "helsinki|2026-12-01": {
   "ecmwf_ifs025": 5.7,
@@ -792,7 +754,7 @@
   "meteofrance_arpege_europe": 5.8,
   "dmi_harmonie_arome_europe": 6.6,
   "metno_nordic": 6.6,
-  "ens": 5.85
+  "ens": 5.65
  },
  "amsterdam|2026-12-01": {
   "ecmwf_ifs025": 7.3,
@@ -817,7 +779,7 @@
   "meteofrance_arpege_europe": 3.8,
   "dmi_harmonie_arome_europe": 7.1,
   "knmi_harmonie_arome_netherlands": 6.0,
-  "ens": 6.6
+  "ens": 6.62
  },
  "munich|2026-12-01": {
   "ecmwf_ifs025": 1.4,
@@ -860,7 +822,7 @@
   "ukmo_global_deterministic_10km": 17.2,
   "meteofrance_arpege_world": 18.9,
   "jma_gsm": 18.4,
-  "ens": 18.11
+  "ens": 17.89
  },
  "nyc|2026-12-01": {
   "ecmwf_ifs025": 8.2,
@@ -881,7 +843,7 @@
   "jma_gsm": 6.9,
   "ncep_nbm_conus": 8.1,
   "gem_regional": 8.3,
-  "ens": 8.5
+  "ens": 8.53
  },
  "hongkong|2026-12-01": {
   "ecmwf_ifs025": 24.7,
@@ -900,7 +862,7 @@
   "ukmo_global_deterministic_10km": 23.0,
   "meteofrance_arpege_world": 23.6,
   "jma_gsm": 24.9,
-  "ens": 24.35
+  "ens": 24.1
  },
  "milan|2026-12-01": {
   "ecmwf_ifs025": 6.1,
@@ -943,7 +905,7 @@
   "ukmo_global_deterministic_10km": -4.2,
   "meteofrance_arpege_world": -5.3,
   "jma_gsm": -4.2,
-  "ens": -4.74
+  "ens": -4.63
  },
  "sf|2026-12-01": {
   "ecmwf_ifs025": 17.2,
@@ -964,7 +926,7 @@
   "jma_gsm": 15.4,
   "ncep_nbm_conus": 16.0,
   "gem_regional": 15.5,
-  "ens": 16.27
+  "ens": 16.25
  },
  "miami|2026-12-01": {
   "ecmwf_ifs025": 27.6,
@@ -985,7 +947,7 @@
   "jma_gsm": 27.0,
   "ncep_nbm_conus": 27.9,
   "gem_regional": 28.4,
-  "ens": 27.46
+  "ens": 27.55
  },
  "madrid|2026-12-01": {
   "ecmwf_ifs025": 11.8,
@@ -1006,7 +968,7 @@
   "jma_gsm": 10.8,
   "icon_eu": 12.3,
   "meteofrance_arpege_europe": 11.5,
-  "ens": 11.08
+  "ens": 11.01
  },
  "la|2026-12-01": {
   "ecmwf_ifs025": 16.9,
@@ -1027,7 +989,7 @@
   "jma_gsm": 18.0,
   "ncep_nbm_conus": 18.8,
   "gem_regional": 16.7,
-  "ens": 17.55
+  "ens": 17.68
  },
  "houston|2026-12-01": {
   "ecmwf_ifs025": 22.0,
@@ -1048,7 +1010,7 @@
   "jma_gsm": 20.4,
   "ncep_nbm_conus": 22.9,
   "gem_regional": 23.6,
-  "ens": 21.88
+  "ens": 21.85
  },
  "singapore|2026-12-01": {
   "ecmwf_ifs025": 29.6,
@@ -1067,7 +1029,7 @@
   "ukmo_global_deterministic_10km": 30.6,
   "meteofrance_arpege_world": 30.8,
   "jma_gsm": 28.9,
-  "ens": 30.15
+  "ens": 29.71
  },
  "tokyo|2026-12-01": {
   "ecmwf_ifs025": 17.7,
@@ -1087,7 +1049,7 @@
   "meteofrance_arpege_world": 16.5,
   "jma_gsm": 19.2,
   "jma_msm": 20.8,
-  "ens": 18.9
+  "ens": 18.99
  },
  "warsaw|2026-12-01": {
   "ecmwf_ifs025": 0.4,
@@ -1110,7 +1072,7 @@
   "icon_eu": -0.4,
   "meteofrance_arpege_europe": -1.0,
   "dmi_harmonie_arome_europe": 0.5,
-  "ens": 0.04
+  "ens": -0.07
  },
  "busan|2026-12-01": {
   "ecmwf_ifs025": 17.4,
@@ -1129,7 +1091,7 @@
   "ukmo_global_deterministic_10km": 16.9,
   "meteofrance_arpege_world": 18.0,
   "jma_gsm": 17.5,
-  "ens": 18.69
+  "ens": 18.71
  },
  "chengdu|2026-12-01": {
   "ecmwf_ifs025": 18.1,
@@ -1148,7 +1110,7 @@
   "ukmo_global_deterministic_10km": 16.8,
   "meteofrance_arpege_world": 18.6,
   "jma_gsm": 19.1,
-  "ens": 18.17
+  "ens": 17.97
  },
  "wuhan|2026-12-01": {
   "ecmwf_ifs025": 23.5,
@@ -1167,7 +1129,7 @@
   "ukmo_global_deterministic_10km": 21.4,
   "meteofrance_arpege_world": 23.4,
   "jma_gsm": 24.9,
-  "ens": 22.94
+  "ens": 22.96
  },
  "denver|2026-12-01": {
   "ecmwf_ifs025": 12.5,
@@ -1188,7 +1150,7 @@
   "jma_gsm": 12.0,
   "ncep_nbm_conus": 14.3,
   "gem_regional": 13.1,
-  "ens": 13.39
+  "ens": 13.22
  },
  "chicago|2026-12-01": {
   "ecmwf_ifs025": 6.9,
@@ -1209,7 +1171,7 @@
   "jma_gsm": 8.1,
   "ncep_nbm_conus": 7.3,
   "gem_regional": 6.5,
-  "ens": 5.89
+  "ens": 6.1
  },
  "lucknow|2026-12-01": {
   "ecmwf_ifs025": 23.7,
@@ -1228,7 +1190,7 @@
   "ukmo_global_deterministic_10km": 22.9,
   "meteofrance_arpege_world": 23.8,
   "jma_gsm": 24.9,
-  "ens": 24.14
+  "ens": 23.99
  },
  "atlanta|2026-12-01": {
   "ecmwf_ifs025": 14.9,
@@ -1249,7 +1211,7 @@
   "jma_gsm": 15.0,
   "ncep_nbm_conus": 14.2,
   "gem_regional": 12.9,
-  "ens": 14.82
+  "ens": 14.72
  },
  "seattle|2026-12-01": {
   "ecmwf_ifs025": 10.3,
@@ -1270,7 +1232,7 @@
   "jma_gsm": 9.4,
   "ncep_nbm_conus": 9.4,
   "gem_regional": 8.9,
-  "ens": 9.55
+  "ens": 9.67
  },
  "dallas|2026-12-02": {
   "ecmwf_ifs025": 21.8,
@@ -1291,7 +1253,7 @@
   "jma_gsm": 19.6,
   "ncep_nbm_conus": 22.6,
   "gem_regional": 23.8,
-  "ens": 20.57
+  "ens": 20.84
  },
  "shenzhen|2026-12-02": {
   "ecmwf_ifs025": 26.7,
@@ -1310,7 +1272,7 @@
   "ukmo_global_deterministic_10km": 26.8,
   "meteofrance_arpege_world": 27.9,
   "jma_gsm": 25.4,
-  "ens": 26.52
+  "ens": 26.65
  },
  "jeddah|2026-12-02": {
   "ecmwf_ifs025": 26.8,
@@ -1329,7 +1291,7 @@
   "ukmo_global_deterministic_10km": 28.0,
   "meteofrance_arpege_world": 26.4,
   "jma_gsm": 27.5,
-  "ens": 27.76
+  "ens": 27.61
  },
  "london|2026-12-02": {
   "ecmwf_ifs025": 13.2,
@@ -1350,7 +1312,7 @@
   "jma_gsm": 14.2,
   "icon_eu": 13.6,
   "meteofrance_arpege_europe": 12.9,
-  "ens": 13.47
+  "ens": 13.36
  },
  "paris|2026-12-02": {
   "ecmwf_ifs025": 8.3,
@@ -1371,7 +1333,7 @@
   "jma_gsm": 10.9,
   "icon_eu": 9.3,
   "meteofrance_arpege_europe": 7.7,
-  "ens": 8.9
+  "ens": 8.55
  },
  "telaviv|2026-12-02": {
   "ecmwf_ifs025": 16.6,
@@ -1390,7 +1352,7 @@
   "ukmo_global_deterministic_10km": 17.2,
   "meteofrance_arpege_world": 18.5,
   "jma_gsm": 16.9,
-  "ens": 17.28
+  "ens": 17.35
  },
  "helsinki|2026-12-02": {
   "ecmwf_ifs025": 6.5,
@@ -1411,7 +1373,7 @@
   "jma_gsm": 6.0,
   "icon_eu": 6.7,
   "meteofrance_arpege_europe": 5.8,
-  "ens": 6.65
+  "ens": 6.61
  },
  "amsterdam|2026-12-02": {
   "ecmwf_ifs025": 8.6,
@@ -1432,7 +1394,7 @@
   "jma_gsm": 11.0,
   "icon_eu": 9.8,
   "meteofrance_arpege_europe": 6.9,
-  "ens": 8.87
+  "ens": 8.74
  },
  "munich|2026-12-02": {
   "ecmwf_ifs025": 2.0,
@@ -1453,7 +1415,7 @@
   "jma_gsm": 1.2,
   "icon_eu": 0.4,
   "meteofrance_arpege_europe": -1.1,
-  "ens": 1.49
+  "ens": 1.44
  },
  "chongqing|2026-12-02": {
   "ecmwf_ifs025": 19.7,
@@ -1472,7 +1434,7 @@
   "ukmo_global_deterministic_10km": 17.6,
   "meteofrance_arpege_world": 20.1,
   "jma_gsm": 20.3,
-  "ens": 19.18
+  "ens": 19.0
  },
  "nyc|2026-12-02": {
   "ecmwf_ifs025": 8.4,
@@ -1493,7 +1455,7 @@
   "jma_gsm": 8.0,
   "ncep_nbm_conus": 9.3,
   "gem_regional": 9.6,
-  "ens": 9.17
+  "ens": 9.19
  },
  "hongkong|2026-12-02": {
   "ecmwf_ifs025": 26.2,
@@ -1512,7 +1474,7 @@
   "ukmo_global_deterministic_10km": 24.9,
   "meteofrance_arpege_world": 24.4,
   "jma_gsm": 25.2,
-  "ens": 24.97
+  "ens": 24.98
  },
  "milan|2026-12-02": {
   "ecmwf_ifs025": 7.5,
@@ -1534,7 +1496,7 @@
   "icon_eu": 5.0,
   "meteofrance_arpege_europe": 2.2,
   "italia_meteo_arpae_icon_2i": 6.4,
-  "ens": 5.84
+  "ens": 5.93
  },
  "moscow|2026-12-02": {
   "ecmwf_ifs025": -5.2,
@@ -1553,7 +1515,7 @@
   "ukmo_global_deterministic_10km": -4.4,
   "meteofrance_arpege_world": -4.5,
   "jma_gsm": -4.4,
-  "ens": -4.51
+  "ens": -4.24
  },
  "sf|2026-12-02": {
   "ecmwf_ifs025": 17.2,
@@ -1574,7 +1536,7 @@
   "jma_gsm": 15.9,
   "ncep_nbm_conus": 16.2,
   "gem_regional": 15.6,
-  "ens": 16.64
+  "ens": 16.79
  },
  "miami|2026-12-02": {
   "ecmwf_ifs025": 27.6,
@@ -1595,7 +1557,7 @@
   "jma_gsm": 27.8,
   "ncep_nbm_conus": 28.1,
   "gem_regional": 29.0,
-  "ens": 27.65
+  "ens": 27.69
  },
  "madrid|2026-12-02": {
   "ecmwf_ifs025": 10.9,
@@ -1616,7 +1578,7 @@
   "jma_gsm": 10.5,
   "icon_eu": 11.9,
   "meteofrance_arpege_europe": 11.3,
-  "ens": 10.85
+  "ens": 10.66
  },
  "la|2026-12-02": {
   "ecmwf_ifs025": 20.5,
@@ -1637,7 +1599,7 @@
   "jma_gsm": 19.7,
   "ncep_nbm_conus": 20.5,
   "gem_regional": 18.0,
-  "ens": 20.11
+  "ens": 20.2
  },
  "houston|2026-12-02": {
   "ecmwf_ifs025": 23.5,
@@ -1658,7 +1620,7 @@
   "jma_gsm": 23.1,
   "ncep_nbm_conus": 24.6,
   "gem_regional": 25.4,
-  "ens": 23.32
+  "ens": 23.41
  },
  "singapore|2026-12-02": {
   "ecmwf_ifs025": 30.7,
@@ -1677,7 +1639,7 @@
   "ukmo_global_deterministic_10km": 31.4,
   "meteofrance_arpege_world": 29.7,
   "jma_gsm": 29.2,
-  "ens": 30.76
+  "ens": 30.92
  },
  "tokyo|2026-12-02": {
   "ecmwf_ifs025": 14.4,
@@ -1697,7 +1659,7 @@
   "meteofrance_arpege_world": 15.0,
   "jma_gsm": 17.0,
   "jma_msm": 16.7,
-  "ens": 15.57
+  "ens": 15.62
  },
  "warsaw|2026-12-02": {
   "ecmwf_ifs025": 0.6,
@@ -1718,7 +1680,7 @@
   "jma_gsm": 0.5,
   "icon_eu": -0.1,
   "meteofrance_arpege_europe": -1.2,
-  "ens": -0.01
+  "ens": -0.08
  },
  "busan|2026-12-02": {
   "ecmwf_ifs025": 18.7,
@@ -1737,7 +1699,7 @@
   "ukmo_global_deterministic_10km": 16.5,
   "meteofrance_arpege_world": 19.1,
   "jma_gsm": 16.8,
-  "ens": 18.2
+  "ens": 18.15
  },
  "chengdu|2026-12-02": {
   "ecmwf_ifs025": 20.3,
@@ -1756,7 +1718,7 @@
   "ukmo_global_deterministic_10km": 18.9,
   "meteofrance_arpege_world": 21.7,
   "jma_gsm": 20.9,
-  "ens": 20.63
+  "ens": 20.57
  },
  "wuhan|2026-12-02": {
   "ecmwf_ifs025": 19.5,
@@ -1775,7 +1737,7 @@
   "ukmo_global_deterministic_10km": 17.4,
   "meteofrance_arpege_world": 18.1,
   "jma_gsm": 18.4,
-  "ens": 18.5
+  "ens": 18.48
  },
  "denver|2026-12-02": {
   "ecmwf_ifs025": 14.1,
@@ -1796,7 +1758,7 @@
   "jma_gsm": 12.2,
   "ncep_nbm_conus": 13.5,
   "gem_regional": 12.8,
-  "ens": 12.89
+  "ens": 13.25
  },
  "chicago|2026-12-02": {
   "ecmwf_ifs025": 10.5,
@@ -1817,7 +1779,7 @@
   "jma_gsm": 11.5,
   "ncep_nbm_conus": 11.6,
   "gem_regional": 11.1,
-  "ens": 9.37
+  "ens": 9.61
  },
  "lucknow|2026-12-02": {
   "ecmwf_ifs025": 23.9,
@@ -1836,7 +1798,7 @@
   "ukmo_global_deterministic_10km": 23.3,
   "meteofrance_arpege_world": 24.1,
   "jma_gsm": 25.3,
-  "ens": 23.89
+  "ens": 23.8
  },
  "atlanta|2026-12-02": {
   "ecmwf_ifs025": 16.6,
@@ -1857,7 +1819,7 @@
   "jma_gsm": 15.9,
   "ncep_nbm_conus": 16.6,
   "gem_regional": 15.0,
-  "ens": 15.63
+  "ens": 15.71
  },
  "seattle|2026-12-02": {
   "ecmwf_ifs025": 9.3,
@@ -1878,7 +1840,7 @@
   "jma_gsm": 7.9,
   "ncep_nbm_conus": 8.0,
   "gem_regional": 7.3,
-  "ens": 7.95
+  "ens": 8.05
  },
  "dallas|2026-12-03": {
   "ecmwf_ifs025": 19.9,
@@ -1898,7 +1860,7 @@
   "meteofrance_arpege_world": 18.0,
   "jma_gsm": 17.2,
   "ncep_nbm_conus": 21.3,
-  "ens": 20.39
+  "ens": 20.31
  },
  "shenzhen|2026-12-03": {
   "ecmwf_ifs025": 28.3,
@@ -1917,7 +1879,7 @@
   "ukmo_global_deterministic_10km": 27.5,
   "meteofrance_arpege_world": 28.4,
   "jma_gsm": 27.9,
-  "ens": 28.4
+  "ens": 28.45
  },
  "jeddah|2026-12-03": {
   "ecmwf_ifs025": 28.2,
@@ -1936,7 +1898,7 @@
   "ukmo_global_deterministic_10km": 27.4,
   "meteofrance_arpege_world": 28.2,
   "jma_gsm": 26.6,
-  "ens": 28.17
+  "ens": 28.12
  },
  "london|2026-12-03": {
   "ecmwf_ifs025": 10.7,
@@ -1957,7 +1919,7 @@
   "jma_gsm": 7.4,
   "icon_eu": 10.0,
   "meteofrance_arpege_europe": 10.0,
-  "ens": 8.2
+  "ens": 8.99
  },
  "paris|2026-12-03": {
   "ecmwf_ifs025": 8.6,
@@ -1978,7 +1940,7 @@
   "jma_gsm": 10.7,
   "icon_eu": 9.2,
   "meteofrance_arpege_europe": 6.0,
-  "ens": 9.03
+  "ens": 8.87
  },
  "telaviv|2026-12-03": {
   "ecmwf_ifs025": 14.8,
@@ -1997,7 +1959,7 @@
   "ukmo_global_deterministic_10km": 15.6,
   "meteofrance_arpege_world": 16.8,
   "jma_gsm": 14.6,
-  "ens": 16.11
+  "ens": 15.86
  },
  "helsinki|2026-12-03": {
   "ecmwf_ifs025": 6.6,
@@ -2018,7 +1980,7 @@
   "jma_gsm": 4.6,
   "icon_eu": 6.2,
   "meteofrance_arpege_europe": 5.3,
-  "ens": 6.37
+  "ens": 6.45
  },
  "amsterdam|2026-12-03": {
   "ecmwf_ifs025": 9.2,
@@ -2039,7 +2001,7 @@
   "jma_gsm": 8.8,
   "icon_eu": 8.8,
   "meteofrance_arpege_europe": 5.9,
-  "ens": 8.4
+  "ens": 8.3
  },
  "munich|2026-12-03": {
   "ecmwf_ifs025": 3.1,
@@ -2060,7 +2022,7 @@
   "jma_gsm": 5.2,
   "icon_eu": 1.7,
   "meteofrance_arpege_europe": 0.9,
-  "ens": 2.83
+  "ens": 2.32
  },
  "chongqing|2026-12-03": {
   "ecmwf_ifs025": 20.5,
@@ -2079,7 +2041,7 @@
   "ukmo_global_deterministic_10km": 18.1,
   "meteofrance_arpege_world": 18.8,
   "jma_gsm": 21.3,
-  "ens": 19.87
+  "ens": 19.77
  },
  "nyc|2026-12-03": {
   "ecmwf_ifs025": 11.9,
@@ -2099,7 +2061,7 @@
   "meteofrance_arpege_world": 10.4,
   "jma_gsm": 12.5,
   "ncep_nbm_conus": 13.2,
-  "ens": 12.26
+  "ens": 12.3
  },
  "hongkong|2026-12-03": {
   "ecmwf_ifs025": 27.4,
@@ -2118,7 +2080,7 @@
   "ukmo_global_deterministic_10km": 27.1,
   "meteofrance_arpege_world": 26.4,
   "jma_gsm": 27.7,
-  "ens": 26.75
+  "ens": 26.74
  },
  "milan|2026-12-03": {
   "ecmwf_ifs025": 10.0,
@@ -2139,7 +2101,7 @@
   "jma_gsm": 9.5,
   "icon_eu": 2.7,
   "meteofrance_arpege_europe": 5.8,
-  "ens": 6.75
+  "ens": 6.96
  },
  "moscow|2026-12-03": {
   "ecmwf_ifs025": -6.8,
@@ -2158,7 +2120,7 @@
   "ukmo_global_deterministic_10km": -7.5,
   "meteofrance_arpege_world": -6.4,
   "jma_gsm": -5.5,
-  "ens": -4.3
+  "ens": -4.86
  },
  "sf|2026-12-03": {
   "ecmwf_ifs025": 16.0,
@@ -2175,7 +2137,7 @@
   "ukmo_global_deterministic_10km": 15.4,
   "jma_gsm": 14.9,
   "ncep_nbm_conus": 13.4,
-  "ens": 14.73
+  "ens": 14.82
  },
  "miami|2026-12-03": {
   "ecmwf_ifs025": 28.0,
@@ -2195,7 +2157,7 @@
   "meteofrance_arpege_world": 27.0,
   "jma_gsm": 28.0,
   "ncep_nbm_conus": 28.4,
-  "ens": 27.96
+  "ens": 28.0
  },
  "madrid|2026-12-03": {
   "ecmwf_ifs025": 11.5,
@@ -2216,7 +2178,7 @@
   "jma_gsm": 12.5,
   "icon_eu": 12.7,
   "meteofrance_arpege_europe": 11.2,
-  "ens": 12.02
+  "ens": 11.56
  },
  "la|2026-12-03": {
   "ecmwf_ifs025": 20.6,
@@ -2253,7 +2215,7 @@
   "meteofrance_arpege_world": 22.2,
   "jma_gsm": 25.0,
   "ncep_nbm_conus": 26.3,
-  "ens": 25.41
+  "ens": 25.21
  },
  "singapore|2026-12-03": {
   "ecmwf_ifs025": 30.6,
@@ -2291,7 +2253,7 @@
   "ukmo_global_deterministic_10km": 19.6,
   "meteofrance_arpege_world": 18.2,
   "jma_gsm": 18.2,
-  "ens": 17.59
+  "ens": 17.79
  },
  "warsaw|2026-12-03": {
   "ecmwf_ifs025": 1.7,
@@ -2312,7 +2274,7 @@
   "jma_gsm": 2.4,
   "icon_eu": 1.8,
   "meteofrance_arpege_europe": 1.1,
-  "ens": 1.47
+  "ens": 1.54
  },
  "busan|2026-12-03": {
   "ecmwf_ifs025": 20.4,
@@ -2331,7 +2293,7 @@
   "ukmo_global_deterministic_10km": 18.2,
   "meteofrance_arpege_world": 18.5,
   "jma_gsm": 17.7,
-  "ens": 19.0
+  "ens": 19.16
  },
  "chengdu|2026-12-03": {
   "ecmwf_ifs025": 19.4,
@@ -2350,7 +2312,7 @@
   "ukmo_global_deterministic_10km": 17.2,
   "meteofrance_arpege_world": 21.1,
   "jma_gsm": 19.7,
-  "ens": 18.75
+  "ens": 18.64
  },
  "wuhan|2026-12-03": {
   "ecmwf_ifs025": 21.7,
@@ -2369,7 +2331,7 @@
   "ukmo_global_deterministic_10km": 18.1,
   "meteofrance_arpege_world": 20.0,
   "jma_gsm": 19.8,
-  "ens": 19.49
+  "ens": 19.41
  },
  "denver|2026-12-03": {
   "ecmwf_ifs025": 5.6,
@@ -2386,7 +2348,7 @@
   "ukmo_global_deterministic_10km": 2.1,
   "jma_gsm": 5.2,
   "ncep_nbm_conus": 5.0,
-  "ens": 5.5
+  "ens": 5.54
  },
  "chicago|2026-12-03": {
   "ecmwf_ifs025": 10.6,
@@ -2406,7 +2368,7 @@
   "meteofrance_arpege_world": 8.2,
   "jma_gsm": 11.9,
   "ncep_nbm_conus": 12.7,
-  "ens": 11.16
+  "ens": 11.35
  },
  "lucknow|2026-12-03": {
   "ecmwf_ifs025": 23.8,
@@ -2425,7 +2387,7 @@
   "ukmo_global_deterministic_10km": 23.4,
   "meteofrance_arpege_world": 24.4,
   "jma_gsm": 25.0,
-  "ens": 23.07
+  "ens": 23.02
  },
  "atlanta|2026-12-03": {
   "ecmwf_ifs025": 19.4,
@@ -2445,7 +2407,7 @@
   "meteofrance_arpege_world": 12.8,
   "jma_gsm": 16.5,
   "ncep_nbm_conus": 18.4,
-  "ens": 16.99
+  "ens": 16.96
  },
  "seattle|2026-12-03": {
   "ecmwf_ifs025": 8.1,
@@ -2462,7 +2424,7 @@
   "ukmo_global_deterministic_10km": 7.3,
   "jma_gsm": 8.0,
   "ncep_nbm_conus": 8.0,
-  "ens": 7.85
+  "ens": 7.74
  },
  "dallas|2026-12-04": {
   "ecmwf_ifs025": 18.7,
@@ -2479,7 +2441,7 @@
   "ukmo_global_deterministic_10km": 18.2,
   "jma_gsm": 18.6,
   "ncep_nbm_conus": 19.7,
-  "ens": 19.47
+  "ens": 19.58
  },
  "shenzhen|2026-12-04": {
   "ecmwf_ifs025": 29.0,
@@ -2495,7 +2457,7 @@
   "gem_global": 29.1,
   "ukmo_global_deterministic_10km": 26.7,
   "jma_gsm": 25.7,
-  "ens": 27.33
+  "ens": 27.14
  },
  "jeddah|2026-12-04": {
   "ecmwf_ifs025": 30.3,
@@ -2511,7 +2473,7 @@
   "gem_global": 28.1,
   "ukmo_global_deterministic_10km": 28.2,
   "jma_gsm": 27.0,
-  "ens": 29.08
+  "ens": 29.21
  },
  "london|2026-12-04": {
   "ecmwf_ifs025": 9.2,
@@ -2528,7 +2490,7 @@
   "ukmo_global_deterministic_10km": 4.3,
   "jma_gsm": 6.2,
   "icon_eu": 10.3,
-  "ens": 7.94
+  "ens": 8.26
  },
  "paris|2026-12-04": {
   "ecmwf_ifs025": 6.8,
@@ -2545,7 +2507,7 @@
   "ukmo_global_deterministic_10km": 6.4,
   "jma_gsm": 5.0,
   "icon_eu": 8.8,
-  "ens": 7.01
+  "ens": 6.89
  },
  "telaviv|2026-12-04": {
   "ecmwf_ifs025": 14.9,
@@ -2561,7 +2523,7 @@
   "gem_global": 13.6,
   "ukmo_global_deterministic_10km": 15.9,
   "jma_gsm": 15.6,
-  "ens": 15.92
+  "ens": 15.74
  },
  "helsinki|2026-12-04": {
   "ecmwf_ifs025": 1.8,
@@ -2578,7 +2540,7 @@
   "ukmo_global_deterministic_10km": 3.7,
   "jma_gsm": -0.1,
   "icon_eu": 2.5,
-  "ens": 2.95
+  "ens": 2.88
  },
  "amsterdam|2026-12-04": {
   "ecmwf_ifs025": 6.1,
@@ -2595,7 +2557,7 @@
   "ukmo_global_deterministic_10km": 2.0,
   "jma_gsm": 4.5,
   "icon_eu": 3.9,
-  "ens": 4.91
+  "ens": 5.1
  },
  "munich|2026-12-04": {
   "ecmwf_ifs025": 2.5,
@@ -2612,7 +2574,7 @@
   "ukmo_global_deterministic_10km": 1.6,
   "jma_gsm": -0.2,
   "icon_eu": 2.8,
-  "ens": 2.31
+  "ens": 2.16
  },
  "chongqing|2026-12-04": {
   "ecmwf_ifs025": 21.7,
@@ -2628,7 +2590,7 @@
   "gem_global": 14.4,
   "ukmo_global_deterministic_10km": 17.5,
   "jma_gsm": 20.6,
-  "ens": 19.96
+  "ens": 19.83
  },
  "nyc|2026-12-04": {
   "ecmwf_ifs025": 12.0,
@@ -2645,7 +2607,7 @@
   "ukmo_global_deterministic_10km": 10.5,
   "jma_gsm": 10.5,
   "ncep_nbm_conus": 12.6,
-  "ens": 12.02
+  "ens": 12.48
  },
  "hongkong|2026-12-04": {
   "ecmwf_ifs025": 25.8,
@@ -2661,7 +2623,7 @@
   "gem_global": 24.5,
   "ukmo_global_deterministic_10km": 23.8,
   "jma_gsm": 25.5,
-  "ens": 24.84
+  "ens": 24.66
  },
  "milan|2026-12-04": {
   "ecmwf_ifs025": 11.5,
@@ -2678,7 +2640,7 @@
   "ukmo_global_deterministic_10km": 9.3,
   "jma_gsm": 9.7,
   "icon_eu": 5.0,
-  "ens": 8.51
+  "ens": 8.55
  },
  "moscow|2026-12-04": {
   "ecmwf_ifs025": 0.1,
@@ -2694,7 +2656,7 @@
   "gem_global": -12.3,
   "ukmo_global_deterministic_10km": -4.3,
   "jma_gsm": -5.9,
-  "ens": -2.23
+  "ens": -2.89
  },
  "sf|2026-12-04": {
   "ecmwf_ifs025": 14.6,
@@ -2711,7 +2673,7 @@
   "ukmo_global_deterministic_10km": 13.8,
   "jma_gsm": 15.0,
   "ncep_nbm_conus": 12.6,
-  "ens": 14.51
+  "ens": 14.49
  },
  "miami|2026-12-04": {
   "ecmwf_ifs025": 27.6,
@@ -2728,7 +2690,7 @@
   "ukmo_global_deterministic_10km": 28.9,
   "jma_gsm": 29.1,
   "ncep_nbm_conus": 28.5,
-  "ens": 27.5
+  "ens": 28.09
  },
  "madrid|2026-12-04": {
   "ecmwf_ifs025": 9.1,
@@ -2745,7 +2707,7 @@
   "ukmo_global_deterministic_10km": 11.9,
   "jma_gsm": 12.5,
   "icon_eu": 12.8,
-  "ens": 11.28
+  "ens": 11.03
  },
  "la|2026-12-04": {
   "ecmwf_ifs025": 16.9,
@@ -2762,7 +2724,7 @@
   "ukmo_global_deterministic_10km": 17.4,
   "jma_gsm": 16.6,
   "ncep_nbm_conus": 18.4,
-  "ens": 17.49
+  "ens": 17.39
  },
  "houston|2026-12-04": {
   "ecmwf_ifs025": 25.1,
@@ -2779,7 +2741,7 @@
   "ukmo_global_deterministic_10km": 24.1,
   "jma_gsm": 25.4,
   "ncep_nbm_conus": 25.8,
-  "ens": 25.14
+  "ens": 25.18
  },
  "singapore|2026-12-04": {
   "ecmwf_ifs025": 30.7,
@@ -2795,7 +2757,7 @@
   "gem_global": 30.2,
   "ukmo_global_deterministic_10km": 30.5,
   "jma_gsm": 29.0,
-  "ens": 30.49
+  "ens": 30.57
  },
  "tokyo|2026-12-04": {
   "ecmwf_ifs025": 14.9,
@@ -2811,7 +2773,7 @@
   "gem_global": 15.7,
   "ukmo_global_deterministic_10km": 16.0,
   "jma_gsm": 17.3,
-  "ens": 15.44
+  "ens": 15.29
  },
  "warsaw|2026-12-04": {
   "ecmwf_ifs025": 1.7,
@@ -2828,7 +2790,7 @@
   "ukmo_global_deterministic_10km": 2.6,
   "jma_gsm": 1.8,
   "icon_eu": 1.2,
-  "ens": 2.02
+  "ens": 1.89
  },
  "busan|2026-12-04": {
   "ecmwf_ifs025": 16.5,
@@ -2844,7 +2806,7 @@
   "gem_global": 17.7,
   "ukmo_global_deterministic_10km": 16.5,
   "jma_gsm": 16.2,
-  "ens": 16.95
+  "ens": 16.35
  },
  "chengdu|2026-12-04": {
   "ecmwf_ifs025": 18.8,
@@ -2860,7 +2822,7 @@
   "gem_global": 18.4,
   "ukmo_global_deterministic_10km": 16.7,
   "jma_gsm": 19.9,
-  "ens": 18.58
+  "ens": 18.39
  },
  "wuhan|2026-12-04": {
   "ecmwf_ifs025": 22.1,
@@ -2876,7 +2838,7 @@
   "gem_global": 19.2,
   "ukmo_global_deterministic_10km": 20.1,
   "jma_gsm": 20.6,
-  "ens": 20.62
+  "ens": 20.22
  },
  "denver|2026-12-04": {
   "ecmwf_ifs025": 7.2,
@@ -2893,7 +2855,7 @@
   "ukmo_global_deterministic_10km": 7.5,
   "jma_gsm": 7.3,
   "ncep_nbm_conus": 8.5,
-  "ens": 7.46
+  "ens": 7.58
  },
  "chicago|2026-12-04": {
   "ecmwf_ifs025": 9.6,
@@ -2910,7 +2872,7 @@
   "ukmo_global_deterministic_10km": 7.9,
   "jma_gsm": 11.1,
   "ncep_nbm_conus": 12.0,
-  "ens": 10.94
+  "ens": 11.26
  },
  "lucknow|2026-12-04": {
   "ecmwf_ifs025": 23.6,
@@ -2926,7 +2888,7 @@
   "gem_global": 25.3,
   "ukmo_global_deterministic_10km": 22.6,
   "jma_gsm": 25.0,
-  "ens": 22.29
+  "ens": 22.38
  },
  "atlanta|2026-12-04": {
   "ecmwf_ifs025": 18.7,
@@ -2943,7 +2905,7 @@
   "ukmo_global_deterministic_10km": 18.7,
   "jma_gsm": 19.7,
   "ncep_nbm_conus": 19.6,
-  "ens": 18.97
+  "ens": 18.92
  },
  "seattle|2026-12-04": {
   "ecmwf_ifs025": 8.9,
@@ -2960,7 +2922,7 @@
   "ukmo_global_deterministic_10km": 8.3,
   "jma_gsm": 7.5,
   "ncep_nbm_conus": 8.3,
-  "ens": 7.78
+  "ens": 7.89
  },
  "dallas|2026-12-05": {
   "ecmwf_ifs025": 16.3,
@@ -2977,7 +2939,7 @@
   "ukmo_global_deterministic_10km": 15.4,
   "jma_gsm": 16.8,
   "ncep_nbm_conus": 18.5,
-  "ens": 18.48
+  "ens": 18.93
  },
  "shenzhen|2026-12-05": {
   "ecmwf_ifs025": 28.0,
@@ -2993,7 +2955,7 @@
   "gem_global": 29.7,
   "ukmo_global_deterministic_10km": 28.0,
   "jma_gsm": 27.2,
-  "ens": 26.87
+  "ens": 26.74
  },
  "jeddah|2026-12-05": {
   "ecmwf_ifs025": 32.5,
@@ -3009,7 +2971,7 @@
   "gem_global": 28.8,
   "ukmo_global_deterministic_10km": 29.3,
   "jma_gsm": 27.8,
-  "ens": 29.02
+  "ens": 29.54
  },
  "london|2026-12-05": {
   "ecmwf_ifs025": 8.3,
@@ -3025,7 +2987,7 @@
   "gem_global": 4.5,
   "ukmo_global_deterministic_10km": 4.0,
   "jma_gsm": 6.4,
-  "ens": 7.25
+  "ens": 7.52
  },
  "paris|2026-12-05": {
   "ecmwf_ifs025": 4.1,
@@ -3041,7 +3003,7 @@
   "gem_global": 4.6,
   "ukmo_global_deterministic_10km": 2.5,
   "jma_gsm": 2.2,
-  "ens": 5.11
+  "ens": 5.32
  },
  "telaviv|2026-12-05": {
   "ecmwf_ifs025": 16.6,
@@ -3057,7 +3019,7 @@
   "gem_global": 13.7,
   "ukmo_global_deterministic_10km": 15.9,
   "jma_gsm": 16.0,
-  "ens": 16.13
+  "ens": 16.24
  },
  "helsinki|2026-12-05": {
   "ecmwf_ifs025": 1.7,
@@ -3089,7 +3051,7 @@
   "gem_global": 2.4,
   "ukmo_global_deterministic_10km": 0.8,
   "jma_gsm": 2.8,
-  "ens": 4.16
+  "ens": 3.95
  },
  "munich|2026-12-05": {
   "ecmwf_ifs025": 1.1,
@@ -3105,7 +3067,7 @@
   "gem_global": -3.3,
   "ukmo_global_deterministic_10km": -1.9,
   "jma_gsm": -0.2,
-  "ens": 0.78
+  "ens": 0.6
  },
  "chongqing|2026-12-05": {
   "ecmwf_ifs025": 19.9,
@@ -3121,7 +3083,7 @@
   "gem_global": 15.9,
   "ukmo_global_deterministic_10km": 16.5,
   "jma_gsm": 20.1,
-  "ens": 19.11
+  "ens": 18.97
  },
  "nyc|2026-12-05": {
   "ecmwf_ifs025": 14.3,
@@ -3138,7 +3100,7 @@
   "ukmo_global_deterministic_10km": 13.2,
   "jma_gsm": 14.6,
   "ncep_nbm_conus": 13.7,
-  "ens": 13.46
+  "ens": 13.75
  },
  "hongkong|2026-12-05": {
   "ecmwf_ifs025": 26.8,
@@ -3154,7 +3116,7 @@
   "gem_global": 26.4,
   "ukmo_global_deterministic_10km": 26.1,
   "jma_gsm": 27.0,
-  "ens": 25.27
+  "ens": 25.16
  },
  "milan|2026-12-05": {
   "ecmwf_ifs025": 9.6,
@@ -3170,7 +3132,7 @@
   "gem_global": 4.2,
   "ukmo_global_deterministic_10km": 8.3,
   "jma_gsm": 7.0,
-  "ens": 7.65
+  "ens": 8.17
  },
  "moscow|2026-12-05": {
   "ecmwf_ifs025": -1.0,
@@ -3186,7 +3148,7 @@
   "gem_global": -10.0,
   "ukmo_global_deterministic_10km": -4.8,
   "jma_gsm": -7.9,
-  "ens": -2.43
+  "ens": -2.93
  },
  "sf|2026-12-05": {
   "ecmwf_ifs025": 14.0,
@@ -3203,7 +3165,7 @@
   "ukmo_global_deterministic_10km": 13.2,
   "jma_gsm": 15.3,
   "ncep_nbm_conus": 13.0,
-  "ens": 14.41
+  "ens": 14.61
  },
  "miami|2026-12-05": {
   "ecmwf_ifs025": 28.5,
@@ -3220,7 +3182,7 @@
   "ukmo_global_deterministic_10km": 29.1,
   "jma_gsm": 28.3,
   "ncep_nbm_conus": 28.3,
-  "ens": 27.42
+  "ens": 27.46
  },
  "madrid|2026-12-05": {
   "ecmwf_ifs025": 10.8,
@@ -3236,7 +3198,7 @@
   "gem_global": 10.6,
   "ukmo_global_deterministic_10km": 9.3,
   "jma_gsm": 12.2,
-  "ens": 10.17
+  "ens": 10.66
  },
  "la|2026-12-05": {
   "ecmwf_ifs025": 18.1,
@@ -3253,7 +3215,7 @@
   "ukmo_global_deterministic_10km": 17.2,
   "jma_gsm": 16.0,
   "ncep_nbm_conus": 18.9,
-  "ens": 17.41
+  "ens": 17.66
  },
  "houston|2026-12-05": {
   "ecmwf_ifs025": 21.3,
@@ -3270,7 +3232,7 @@
   "ukmo_global_deterministic_10km": 21.8,
   "jma_gsm": 22.8,
   "ncep_nbm_conus": 22.5,
-  "ens": 22.87
+  "ens": 23.35
  },
  "singapore|2026-12-05": {
   "ecmwf_ifs025": 30.0,
@@ -3286,7 +3248,7 @@
   "gem_global": 29.4,
   "ukmo_global_deterministic_10km": 31.1,
   "jma_gsm": 30.1,
-  "ens": 29.95
+  "ens": 29.74
  },
  "tokyo|2026-12-05": {
   "ecmwf_ifs025": 15.1,
@@ -3302,7 +3264,7 @@
   "gem_global": 21.7,
   "ukmo_global_deterministic_10km": 19.1,
   "jma_gsm": 17.9,
-  "ens": 16.05
+  "ens": 15.74
  },
  "warsaw|2026-12-05": {
   "ecmwf_ifs025": 1.6,
@@ -3334,7 +3296,7 @@
   "gem_global": 18.7,
   "ukmo_global_deterministic_10km": 19.9,
   "jma_gsm": 17.6,
-  "ens": 17.37
+  "ens": 17.49
  },
  "chengdu|2026-12-05": {
   "ecmwf_ifs025": 19.5,
@@ -3350,7 +3312,7 @@
   "gem_global": 18.8,
   "ukmo_global_deterministic_10km": 18.3,
   "jma_gsm": 19.8,
-  "ens": 19.03
+  "ens": 18.99
  },
  "wuhan|2026-12-05": {
   "ecmwf_ifs025": 27.9,
@@ -3366,7 +3328,7 @@
   "gem_global": 25.7,
   "ukmo_global_deterministic_10km": 27.0,
   "jma_gsm": 25.8,
-  "ens": 24.89
+  "ens": 24.92
  },
  "denver|2026-12-05": {
   "ecmwf_ifs025": 9.4,
@@ -3383,7 +3345,7 @@
   "ukmo_global_deterministic_10km": 3.8,
   "jma_gsm": 7.3,
   "ncep_nbm_conus": 7.3,
-  "ens": 4.79
+  "ens": 4.51
  },
  "chicago|2026-12-05": {
   "ecmwf_ifs025": 6.5,
@@ -3400,7 +3362,7 @@
   "ukmo_global_deterministic_10km": 6.1,
   "jma_gsm": 10.1,
   "ncep_nbm_conus": 8.3,
-  "ens": 8.57
+  "ens": 9.09
  },
  "lucknow|2026-12-05": {
   "ecmwf_ifs025": 24.1,
@@ -3416,7 +3378,7 @@
   "gem_global": 26.3,
   "ukmo_global_deterministic_10km": 22.7,
   "jma_gsm": 24.8,
-  "ens": 22.26
+  "ens": 22.06
  },
  "atlanta|2026-12-05": {
   "ecmwf_ifs025": 19.3,
@@ -3433,7 +3395,7 @@
   "ukmo_global_deterministic_10km": 18.6,
   "jma_gsm": 19.6,
   "ncep_nbm_conus": 19.9,
-  "ens": 19.78
+  "ens": 20.0
  },
  "seattle|2026-12-05": {
   "ecmwf_ifs025": 7.8,
@@ -3450,6 +3412,6 @@
   "ukmo_global_deterministic_10km": 6.8,
   "jma_gsm": 6.0,
   "ncep_nbm_conus": 7.9,
-  "ens": 7.32
+  "ens": 7.42
  }
 }
