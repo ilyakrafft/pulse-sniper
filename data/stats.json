@@ -16403,5 +16403,38 @@
    "jma_gsm": 25.2,
    "ens": 25.18
   }
+ },
+ {
+  "date": "2026-11-30",
+  "city": "amsterdam",
+  "k": 7,
+  "p": 0.77,
+  "actual": 8,
+  "hit": true,
+  "v": {
+   "ecmwf_ifs025": 6.4,
+   "ecmwf_aifs025_single": 6.8,
+   "icon_seamless": 7.4,
+   "gfs_seamless": 7.4,
+   "ukmo_seamless": 7.5,
+   "meteofrance_seamless": 6.1,
+   "gem_seamless": 7.8,
+   "jma_seamless": 7.4,
+   "cma_grapes_global": 8.5,
+   "ecmwf_ifs": 6.2,
+   "icon_global": 7.2,
+   "gfs_global": 7.4,
+   "gem_global": 7.6,
+   "ukmo_global_deterministic_10km": 7.3,
+   "meteofrance_arpege_world": 3.2,
+   "jma_gsm": 7.4,
+   "icon_d2": 7.4,
+   "knmi_harmonie_arome_europe": 6.2,
+   "icon_eu": 7.0,
+   "meteofrance_arpege_europe": 3.3,
+   "dmi_harmonie_arome_europe": 7.7,
+   "knmi_harmonie_arome_netherlands": 6.6,
+   "ens": 6.97
+  }
  }
 ]

@@ -13627,7 +13627,7 @@
   "sd": 1.28,
   "n": 19,
   "first": "2026-11-28T10:27+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "7°C",
   "labels": [
@@ -13643,7 +13643,9 @@
   "edge": -0.355,
   "level": "light",
   "key": "amsterdam|2026-11-30",
-  "tier": "test"
+  "tier": "test",
+  "win": "8°C и выше",
+  "hit": true
  },
  {
   "city": "atlanta",
@@ -15233,6 +15235,58 @@
   "edge": -0.214,
   "level": "light",
   "key": "la|2026-12-02",
+  "tier": "test"
+ },
+ {
+  "city": "jeddah",
+  "date": "2026-12-02",
+  "mu": 28.11,
+  "sigma": 1.14,
+  "sd": 1.0,
+  "n": 16,
+  "first": "2026-11-30T13:22+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "28°C",
+  "labels": [
+   "27°C",
+   "28°C",
+   "29°C"
+  ],
+  "lo": 26.5,
+  "hi": 29.5,
+  "price": 1.0,
+  "pm": 0.813,
+  "pm_model": 0.808,
+  "edge": -0.187,
+  "level": "light",
+  "key": "jeddah|2026-12-02",
+  "tier": "test"
+ },
+ {
+  "city": "moscow",
+  "date": "2026-12-02",
+  "mu": -4.02,
+  "sigma": 1.12,
+  "sd": 1.0,
+  "n": 16,
+  "first": "2026-11-30T13:22+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "-4°C",
+  "labels": [
+   "-5°C",
+   "-4°C",
+   "-3°C"
+  ],
+  "lo": -5.5,
+  "hi": -2.5,
+  "price": 0.97,
+  "pm": 0.858,
+  "pm_model": 0.82,
+  "edge": -0.112,
+  "level": "light",
+  "key": "moscow|2026-12-02",
   "tier": "test"
  }
 ]
