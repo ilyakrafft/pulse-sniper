@@ -13583,7 +13583,7 @@
   "sd": 1.17,
   "n": 19,
   "first": "2026-11-28T09:26+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "82–83°F",
   "labels": [
@@ -13599,7 +13599,9 @@
   "edge": -0.215,
   "level": "light",
   "key": "miami|2026-11-30",
-  "tier": "test"
+  "tier": "test",
+  "win": "84–85°F",
+  "hit": true
  },
  {
   "city": "lucknow",
