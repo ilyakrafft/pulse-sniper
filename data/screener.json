@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T01:23+00:00",
+ "updated": "2026-11-30T03:08+00:00",
  "cats": {
   "politics": [
    {
     "title": "Next Prime Minister of Spain?",
     "slug": "next-prime-minister-of-spain-20260625005215443",
     "end": "2026-11-30T04:59:00Z",
-    "vol24": 3472303,
+    "vol24": 3465996,
     "n": 58,
     "q": "Pedro Sánchez",
     "yes": 0.004
@@ -15,7 +15,7 @@
     "title": "Spain General Election Winner",
     "slug": "spain-general-election-winner",
     "end": "2026-11-30T04:59:00Z",
-    "vol24": 2031835,
+    "vol24": 2037480,
     "n": 33,
     "q": "PP",
     "yes": 0.999
@@ -24,7 +24,7 @@
     "title": "Next French Presidential Election",
     "slug": "next-french-presidential-election",
     "end": "2027-04-19T03:59:00Z",
-    "vol24": 841387,
+    "vol24": 838026,
     "n": 128,
     "q": "David Lisnard",
     "yes": 0.218
@@ -33,16 +33,16 @@
     "title": "Elon Musk # tweets November 24 - December 1, 2026?",
     "slug": "elon-musk-of-tweets-november-24-december-1-2026",
     "end": "2026-12-01T17:00:00Z",
-    "vol24": 656380,
+    "vol24": 710368,
     "n": 17,
     "q": "260-279",
-    "yes": 0.002
+    "yes": 0.001
    },
    {
     "title": "Democratic Presidential Nominee 2028",
     "slug": "democratic-presidential-nominee-2028",
     "end": "2028-11-08T04:59:00Z",
-    "vol24": 449044,
+    "vol24": 454546,
     "n": 128,
     "q": "Oprah Winfrey",
     "yes": 0.001
@@ -51,34 +51,34 @@
     "title": "Elon Musk # tweets November 28 - November 30, 2026?",
     "slug": "elon-musk-of-tweets-november-28-november-30-2026",
     "end": "2026-11-30T17:00:00Z",
-    "vol24": 395848,
+    "vol24": 419739,
     "n": 7,
-    "q": "140-164",
-    "yes": 0.258
+    "q": "165-189",
+    "yes": 0.042
    },
    {
     "title": "Next Prime Minister of Sweden",
     "slug": "next-prime-minister-of-sweden",
     "end": "2027-07-01T03:59:00Z",
-    "vol24": 379286,
+    "vol24": 383403,
     "n": 36,
     "q": "Magdalena Andersson",
-    "yes": 0.011
+    "yes": 0.009
    },
    {
     "title": "Prime Minister of Israel after the next election?",
     "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
     "end": "2026-10-28T03:59:00Z",
-    "vol24": 324819,
+    "vol24": 341757,
     "n": 28,
     "q": "Benjamin Netanyahu",
-    "yes": 0.08
+    "yes": 0.078
    },
    {
     "title": "Presidential Election Winner 2028",
     "slug": "presidential-election-winner-2028",
     "end": "2028-11-08T04:59:00Z",
-    "vol24": 249997,
+    "vol24": 246211,
     "n": 128,
     "q": "LeBron James",
     "yes": 0.001
@@ -87,7 +87,7 @@
     "title": "Next Israeli government formed by...?",
     "slug": "next-israeli-government-formed-by",
     "end": "2027-07-01T03:59:00Z",
-    "vol24": 193664,
+    "vol24": 203800,
     "n": 6,
     "q": "November 30, 2026",
     "yes": 0.011
@@ -98,61 +98,43 @@
     "title": "Raiders vs. Browns",
     "slug": "nfl-lv-cle-2026-11-29",
     "end": "2026-11-29T18:00:00Z",
-    "vol24": 2135512,
-    "n": 305,
+    "vol24": 3198506,
+    "n": 201,
     "q": "Raiders vs. Browns",
-    "yes": 0.275
-   },
-   {
-    "title": "Hawks vs. Knicks",
-    "slug": "nba-atl-nyk-2026-11-29",
-    "end": "2026-11-29T23:00:00Z",
-    "vol24": 1993380,
-    "n": 343,
-    "q": "Hawks vs. Knicks",
-    "yes": 1.0
-   },
-   {
-    "title": "Pelicans vs. Trail Blazers",
-    "slug": "nba-nop-por-2026-11-29",
-    "end": "2026-11-29T23:00:00Z",
-    "vol24": 1687337,
-    "n": 410,
-    "q": "Pelicans vs. Trail Blazers",
-    "yes": 0.785
-   },
-   {
-    "title": "Magic vs. Pistons",
-    "slug": "nba-orl-det-2026-11-29",
-    "end": "2026-11-29T23:00:00Z",
-    "vol24": 1432553,
-    "n": 357,
-    "q": "Magic vs. Pistons",
-    "yes": 0.69
+    "yes": 0.335
    },
    {
     "title": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
     "slug": "cs2-tl1-mibr-2026-11-30",
     "end": "2026-11-30T12:00:00Z",
-    "vol24": 908028,
+    "vol24": 940970,
     "n": 14,
     "q": "Match Winner",
     "yes": 0.475
    },
    {
-    "title": "Nuggets vs. Raptors",
-    "slug": "nba-den-tor-2026-11-29",
-    "end": "2026-11-29T23:00:00Z",
-    "vol24": 895137,
-    "n": 366,
-    "q": "Nuggets vs. Raptors",
-    "yes": 0.085
+    "title": "Clippers vs. Warriors",
+    "slug": "nba-lac-gsw-2026-11-29",
+    "end": "2026-11-30T01:30:00Z",
+    "vol24": 940761,
+    "n": 410,
+    "q": "Clippers vs. Warriors",
+    "yes": 0.565
+   },
+   {
+    "title": "Timberwolves vs. Kings",
+    "slug": "nba-min-sac-2026-11-29",
+    "end": "2026-11-30T02:00:00Z",
+    "vol24": 664350,
+    "n": 486,
+    "q": "Timberwolves vs. Kings",
+    "yes": 0.895
    },
    {
     "title": "UEFA Europa League: 2027 Champion",
     "slug": "uefa-europa-league-2027-champion-20260701202403681",
     "end": "2027-06-19T03:59:00Z",
-    "vol24": 601568,
+    "vol24": 600269,
     "n": 42,
     "q": "Sturm Graz",
     "yes": 0.002
@@ -161,28 +143,46 @@
     "title": "NBA: 2027 Champion",
     "slug": "nba-2027-champion",
     "end": "2027-07-01T03:59:00Z",
-    "vol24": 590954,
+    "vol24": 485710,
     "n": 36,
     "q": "Philadelphia 76ers",
     "yes": 0.103
    },
    {
-    "title": "Timberwolves vs. Kings",
-    "slug": "nba-min-sac-2026-11-29",
-    "end": "2026-11-30T02:00:00Z",
-    "vol24": 333491,
-    "n": 504,
-    "q": "Timberwolves vs. Kings",
-    "yes": 0.775
+    "title": "CD Guadalajara vs. CF Pachuca - More Markets",
+    "slug": "mex-gua-pac-2026-11-29-more-markets",
+    "end": "2026-11-30T01:07:00Z",
+    "vol24": 387139,
+    "n": 50,
+    "q": "O/U 4.5",
+    "yes": 0.985
    },
    {
     "title": "Counter-Strike: FlyQuest vs Eternal Fire (BO3) - PGL Major Singapore Stage 2",
     "slug": "cs2-fly-ef1-2026-11-30",
     "end": "2026-11-30T14:30:00Z",
-    "vol24": 274642,
+    "vol24": 277393,
     "n": 11,
     "q": "Match Winner",
     "yes": 0.365
+   },
+   {
+    "title": "2026 World Chess Championship: Winner",
+    "slug": "2026-world-chess-championship-winner",
+    "end": "2027-07-01T03:59:00Z",
+    "vol24": 244397,
+    "n": 13,
+    "q": "Javokhir Sindarov",
+    "yes": 0.885
+   },
+   {
+    "title": "CD Guadalajara vs. CF Pachuca",
+    "slug": "mex-gua-pac-2026-11-29",
+    "end": "2026-11-30T01:07:00Z",
+    "vol24": 195484,
+    "n": 3,
+    "q": "CD Guadalajara",
+    "yes": 1.0
    }
   ],
   "crypto": [
@@ -190,43 +190,43 @@
     "title": "What price will Bitcoin hit on November 29?",
     "slug": "what-price-will-bitcoin-hit-on-november-29-2026",
     "end": "2026-11-30T05:00:00Z",
-    "vol24": 974846,
+    "vol24": 984145,
     "n": 13,
     "q": "↓ 56,000",
-    "yes": 0.005
+    "yes": 0.003
    },
    {
     "title": "What price will Bitcoin hit November 23-29?",
     "slug": "what-price-will-bitcoin-hit-november-23-29-2026",
     "end": "2026-11-30T05:00:00Z",
-    "vol24": 702944,
+    "vol24": 713968,
     "n": 14,
     "q": "↓ 56,000",
-    "yes": 0.004
+    "yes": 0.003
    },
    {
     "title": "What price will Bitcoin hit in November?",
     "slug": "what-price-will-bitcoin-hit-in-november-2026",
     "end": "2026-12-01T05:00:00Z",
-    "vol24": 551605,
+    "vol24": 569308,
     "n": 22,
     "q": "↓ 55,000",
-    "yes": 0.043
+    "yes": 0.034
    },
    {
     "title": "What price will Bitcoin hit in 2026?",
     "slug": "what-price-will-bitcoin-hit-before-2027",
     "end": "2027-01-01T05:00:00Z",
-    "vol24": 415117,
+    "vol24": 427706,
     "n": 27,
     "q": "↓ 45,000",
-    "yes": 0.135
+    "yes": 0.131
    },
    {
     "title": "Bitcoin above ___ on November 30?",
     "slug": "bitcoin-above-on-november-30-2026",
     "end": "2026-11-30T17:00:00Z",
-    "vol24": 397117,
+    "vol24": 401715,
     "n": 11,
     "q": "52,000",
     "yes": 0.998
@@ -235,46 +235,46 @@
     "title": "What price will Ethereum hit in November?",
     "slug": "what-price-will-ethereum-hit-in-november-2026",
     "end": "2026-12-01T05:00:00Z",
-    "vol24": 187819,
+    "vol24": 179790,
     "n": 22,
     "q": "↓ 1,500",
-    "yes": 0.035
+    "yes": 0.028
    },
    {
     "title": "What price will Ethereum hit November 23-29?",
     "slug": "what-price-will-ethereum-hit-november-23-29-2026",
     "end": "2026-11-30T05:00:00Z",
-    "vol24": 114051,
+    "vol24": 126930,
     "n": 15,
     "q": "↓ 1,600",
-    "yes": 0.038
+    "yes": 0.022
    },
    {
     "title": "Bitcoin above ___ on December 1?",
     "slug": "bitcoin-above-on-december-1-2026",
     "end": "2026-12-01T17:00:00Z",
-    "vol24": 103949,
+    "vol24": 109014,
     "n": 11,
     "q": "54,000",
-    "yes": 0.974
-   },
-   {
-    "title": "What price will XRP hit in November?",
-    "slug": "what-price-will-xrp-hit-in-november-2026",
-    "end": "2026-12-01T05:00:00Z",
-    "vol24": 99252,
-    "n": 15,
-    "q": "↑ 3.00",
-    "yes": 0.001
+    "yes": 0.972
    },
    {
     "title": "What price will Ethereum hit on November 29?",
     "slug": "what-price-will-ethereum-hit-on-november-29-2026",
     "end": "2026-11-30T05:00:00Z",
-    "vol24": 95533,
+    "vol24": 95999,
     "n": 13,
     "q": "↓ 1,600",
-    "yes": 0.03
+    "yes": 0.015
+   },
+   {
+    "title": "Extended FDV above ___ one day after launch?",
+    "slug": "extended-fdv-above-one-day-after-launch",
+    "end": "2027-01-01T05:00:00Z",
+    "vol24": 87155,
+    "n": 9,
+    "q": "$300M",
+    "yes": 0.113
    }
   ],
   "economy": [
@@ -282,7 +282,7 @@
     "title": "Fed Decision in December?",
     "slug": "fed-decision-in-december-20260729232808632",
     "end": "2026-12-10T04:59:00Z",
-    "vol24": 1181797,
+    "vol24": 1176319,
     "n": 5,
     "q": "No change",
     "yes": 0.035
@@ -291,16 +291,16 @@
     "title": "Largest Company end of December 2026?",
     "slug": "largest-company-end-of-december-2026",
     "end": "2027-01-01T04:59:00Z",
-    "vol24": 84741,
+    "vol24": 90779,
     "n": 28,
     "q": "NVIDIA",
-    "yes": 0.051
+    "yes": 0.064
    },
    {
     "title": "Fed Decision in January?",
     "slug": "fed-decision-in-january-20260729233815502",
     "end": "2027-01-28T04:59:00Z",
-    "vol24": 52483,
+    "vol24": 47103,
     "n": 5,
     "q": "25 bps increase",
     "yes": 0.535
@@ -309,64 +309,64 @@
     "title": "Another Fed rate hike in 2026?",
     "slug": "another-fed-rate-hike-in-2026",
     "end": "2026-12-10T04:59:00Z",
-    "vol24": 41402,
+    "vol24": 41298,
     "n": 1,
     "q": "Another Fed rate hike in 2026?",
     "yes": 0.96
    },
    {
-    "title": "How many Fed rate cuts in 2026?",
-    "slug": "how-many-fed-rate-cuts-in-2026",
-    "end": "2027-01-01T04:59:00Z",
-    "vol24": 26423,
-    "n": 13,
-    "q": "0 (0 bps)",
-    "yes": 0.988
-   },
-   {
     "title": "Bank of England decision in December?",
     "slug": "bank-of-england-decision-in-december-2026",
     "end": "2026-12-17T23:59:00Z",
-    "vol24": 24041,
+    "vol24": 26553,
     "n": 5,
     "q": "25 bps increase",
     "yes": 0.795
    },
    {
+    "title": "How many Fed rate cuts in 2026?",
+    "slug": "how-many-fed-rate-cuts-in-2026",
+    "end": "2027-01-01T04:59:00Z",
+    "vol24": 26385,
+    "n": 13,
+    "q": "0 (0 bps)",
+    "yes": 0.988
+   },
+   {
+    "title": "Which AI companies get a credit downgrade before 2028?",
+    "slug": "which-ai-companies-get-a-credit-downgrade-before-2028",
+    "end": "2028-01-01T04:59:00Z",
+    "vol24": 24621,
+    "n": 16,
+    "q": "Amazon",
+    "yes": 0.285
+   },
+   {
     "title": "Canadian unwrought aluminum duty rate on December 31, 2027?",
     "slug": "section-232-rate-on-canadian-primary-aluminum",
     "end": "2027-12-31T05:01:00Z",
-    "vol24": 19578,
+    "vol24": 20168,
     "n": 6,
     "q": ">40-50%",
-    "yes": 0.605
-   },
-   {
-    "title": "Strait of Hormuz traffic returns to normal by December 31?",
-    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
-    "end": "2027-01-01T04:59:00Z",
-    "vol24": 19523,
-    "n": 2,
-    "q": "Strait of Hormuz traffic returns to normal by December 31?",
-    "yes": 0.022
+    "yes": 0.655
    },
    {
     "title": "What will Fed Rate hit before 2027?",
     "slug": "what-will-fed-rate-hit-before-2027",
     "end": "2026-12-31T17:59:00Z",
-    "vol24": 19233,
+    "vol24": 19234,
     "n": 20,
     "q": " ↓ 2.75%",
     "yes": 0.013
    },
    {
-    "title": "USD x Iranian rials End of November?",
-    "slug": "usd-x-iranian-rials-end-of-november",
-    "end": "2026-12-01T04:59:00Z",
-    "vol24": 17198,
-    "n": 7,
-    "q": "2.9-3.0M",
-    "yes": 0.137
+    "title": "Strait of Hormuz traffic returns to normal by December 31?",
+    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
+    "end": "2027-01-01T04:59:00Z",
+    "vol24": 18451,
+    "n": 2,
+    "q": "Strait of Hormuz traffic returns to normal by December 31?",
+    "yes": 0.022
    }
   ],
   "esports": [
@@ -374,7 +374,7 @@
     "title": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
     "slug": "cs2-tl1-mibr-2026-11-30",
     "end": "2026-11-30T12:00:00Z",
-    "vol24": 908028,
+    "vol24": 940970,
     "n": 14,
     "q": "Match Winner",
     "yes": 0.475
@@ -383,7 +383,7 @@
     "title": "Counter-Strike: FlyQuest vs Eternal Fire (BO3) - PGL Major Singapore Stage 2",
     "slug": "cs2-fly-ef1-2026-11-30",
     "end": "2026-11-30T14:30:00Z",
-    "vol24": 274642,
+    "vol24": 277393,
     "n": 11,
     "q": "Match Winner",
     "yes": 0.365
@@ -392,7 +392,7 @@
     "title": "PGL Major Singapore 2026: Winner",
     "slug": "pgl-major-singapore-2026-winner-1793811600000",
     "end": "2026-12-15T04:59:00Z",
-    "vol24": 156182,
+    "vol24": 152740,
     "n": 28,
     "q": "FURIA",
     "yes": 0.155
@@ -401,7 +401,7 @@
     "title": "Counter-Strike: Astralis vs TheMongolz (BO3) - PGL Major Singapore Stage 2",
     "slug": "cs2-ast10-mglz-2026-11-30",
     "end": "2026-11-30T14:30:00Z",
-    "vol24": 127696,
+    "vol24": 149604,
     "n": 11,
     "q": "Match Winner",
     "yes": 0.405
@@ -410,7 +410,7 @@
     "title": "Counter-Strike: THE ONE vs Nemiga (BO3) - PGL Major Singapore Stage 2",
     "slug": "cs2-one6-nemi1-2026-11-30",
     "end": "2026-11-30T12:00:00Z",
-    "vol24": 97462,
+    "vol24": 146674,
     "n": 11,
     "q": "Match Winner",
     "yes": 0.395
@@ -419,7 +419,7 @@
     "title": "Valorant: EL LEGADO vs ARG.MIX (BO3) - VCT Americas Kickoff: LATAM South - Qualifier Playoffs",
     "slug": "val-ell-argmix-2026-11-27",
     "end": "2026-11-30T01:00:00Z",
-    "vol24": 61194,
+    "vol24": 61245,
     "n": 17,
     "q": "Match Winner",
     "yes": 0.505
@@ -428,19 +428,19 @@
     "title": "Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Stage 2",
     "slug": "cs2-100t-pv-2026-11-30",
     "end": "2026-11-30T17:00:00Z",
-    "vol24": 32556,
+    "vol24": 54742,
     "n": 14,
     "q": "Match Winner",
-    "yes": 0.485
+    "yes": 0.475
    },
    {
     "title": "Valorant: Team Solid vs 2GAME Esports (BO3) - VCT Americas Kickoff: Brazil Qualifier Playoffs",
     "slug": "val-ts-2game-2026-11-29",
     "end": "2026-11-30T05:00:00Z",
-    "vol24": 21981,
-    "n": 11,
-    "q": "Match Winner",
-    "yes": 0.001
+    "vol24": 23750,
+    "n": 2,
+    "q": "Map 2 Rounds Handicap: 2GAME Esports (-2.5) vs Team Solid (+2.5)",
+    "yes": 0.545
    },
    {
     "title": "PGL Major Singapore 2026: MVP",
@@ -455,7 +455,7 @@
     "title": "PGL Major Singapore 2026: Most AWP Kills",
     "slug": "pgl-major-singapore-2026-most-awp-kills",
     "end": "2027-01-13T04:59:00Z",
-    "vol24": 13371,
+    "vol24": 13331,
     "n": 38,
     "q": "z4kr",
     "yes": 0.004
