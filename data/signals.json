@@ -7378,13 +7378,13 @@
   "key": "telaviv|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-november-30-2026",
   "live": {
-   "t": "2026-11-30T05:50+00:00",
-   "pm": 0.655,
-   "val": 0.711,
+   "t": "2026-11-30T07:37+00:00",
+   "pm": 0.593,
+   "val": 0.699,
    "state": "hold",
-   "temp": 17,
-   "max": 17,
-   "hour": 7.8
+   "temp": 21,
+   "max": 21,
+   "hour": 9.6
   },
   "alerts": {}
  },
@@ -7492,13 +7492,13 @@
   "key": "munich|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-munich-on-november-30-2026",
   "live": {
-   "t": "2026-11-30T05:50+00:00",
-   "pm": 0.527,
-   "val": 0.463,
+   "t": "2026-11-30T07:37+00:00",
+   "pm": 0.521,
+   "val": 0.505,
    "state": "hold",
-   "temp": -1,
-   "max": -1,
-   "hour": 6.8
+   "temp": 0,
+   "max": 0,
+   "hour": 8.6
   },
   "alerts": {}
  },
@@ -7688,7 +7688,7 @@
    }
   ],
   "first": "2026-11-28T19:55+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-11-30T08:00+00:00",
   "kind": "corr",
   "label": "20°C",
@@ -7724,17 +7724,19 @@
   "key": "chongqing|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chongqing-on-november-30-2026",
   "live": {
-   "t": "2026-11-30T05:50+00:00",
-   "pm": 0.772,
-   "val": 0.965,
+   "t": "2026-11-30T07:37+00:00",
+   "pm": 0.999,
+   "val": 0.992,
    "state": "sell",
-   "temp": 18,
-   "max": 18,
-   "hour": 13.8
+   "temp": 20,
+   "max": 20,
+   "hour": 15.6
   },
   "alerts": {
    "sell": "2026-11-29T16:50+00:00"
-  }
+  },
+  "win": "20°C",
+  "hit": true
  },
  {
   "city": "la",

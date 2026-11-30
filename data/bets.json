@@ -1144,5 +1144,22 @@
    "54–55°F",
    "56–57°F"
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "city": "chongqing",
+  "label": "20°C",
+  "win": "20°C",
+  "hit": true,
+  "price": 0.71,
+  "pm": 0.729,
+  "edge": 0.019,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "19°C",
+   "20°C",
+   "21°C"
+  ]
  }
 ]
