@@ -7496,13 +7496,13 @@
   "key": "munich|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-munich-on-november-30-2026",
   "live": {
-   "t": "2026-11-30T14:48+00:00",
-   "pm": 0.209,
-   "val": 0.069,
+   "t": "2026-11-30T16:07+00:00",
+   "pm": 0.135,
+   "val": 0.031,
    "state": "weak",
    "temp": 1,
    "max": 1,
-   "hour": 15.8
+   "hour": 17.1
   },
   "alerts": {
    "weak": "2026-11-30T10:51+00:00"
@@ -7848,13 +7848,13 @@
   "key": "la|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-los-angeles-on-november-30-2026",
   "live": {
-   "t": "2026-11-30T14:48+00:00",
-   "pm": 0.766,
-   "val": 0.838,
+   "t": "2026-11-30T16:07+00:00",
+   "pm": 0.767,
+   "val": 0.711,
    "state": "hold",
    "temp": 17.2,
    "max": 18.3,
-   "hour": 6.8
+   "hour": 8.1
   },
   "alerts": {}
  },
@@ -7960,7 +7960,19 @@
   "edge": 0.012,
   "level": "light",
   "key": "shenzhen|2026-12-01",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-shenzhen-on-december-1-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-shenzhen-on-december-1-2026",
+  "live": {
+   "t": "2026-11-30T16:07+00:00",
+   "pm": 0.836,
+   "val": 0.925,
+   "state": "sell",
+   "temp": 22,
+   "max": 22,
+   "hour": 0.1
+  },
+  "alerts": {
+   "sell": "2026-11-30T16:07+00:00"
+  }
  },
  {
   "city": "chengdu",
@@ -8064,7 +8076,17 @@
   "edge": 0.001,
   "level": "light",
   "key": "chengdu|2026-12-01",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chengdu-on-december-1-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chengdu-on-december-1-2026",
+  "live": {
+   "t": "2026-11-30T16:07+00:00",
+   "pm": 0.771,
+   "val": 0.695,
+   "state": "hold",
+   "temp": 11,
+   "max": 11,
+   "hour": 0.1
+  },
+  "alerts": {}
  },
  {
   "city": "hongkong",
