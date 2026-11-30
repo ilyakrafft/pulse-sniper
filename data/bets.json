@@ -1161,5 +1161,22 @@
    "20°C",
    "21°C"
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "city": "telaviv",
+  "label": "25°C",
+  "win": "25°C",
+  "hit": true,
+  "price": 0.772,
+  "pm": 0.773,
+  "edge": 0.001,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "24°C",
+   "25°C",
+   "26°C"
+  ]
  }
 ]

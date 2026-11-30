@@ -1719,7 +1719,9 @@
    ],
    "alerts": {
     "sell": "2026-11-30T09:32+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
   },
   "munich|2026-11-30": {
    "city": "munich",
@@ -2435,6 +2437,12 @@
    "week": "2026-W49",
    "hit": true,
    "price": 0.71
+  },
+  {
+   "date": "2026-11-30",
+   "week": "2026-W49",
+   "hit": true,
+   "price": 0.772
   }
  ],
  "last_summary": "2026-W48",
