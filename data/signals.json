@@ -7850,15 +7850,17 @@
   "key": "la|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-los-angeles-on-november-30-2026",
   "live": {
-   "t": "2026-11-30T20:51+00:00",
-   "pm": 0.675,
-   "val": 0.777,
-   "state": "hold",
-   "temp": 19.4,
-   "max": 19.4,
-   "hour": 12.8
+   "t": "2026-11-30T21:59+00:00",
+   "pm": 0.765,
+   "val": 0.985,
+   "state": "sell",
+   "temp": 20,
+   "max": 20,
+   "hour": 14.0
   },
-  "alerts": {}
+  "alerts": {
+   "sell": "2026-11-30T21:59+00:00"
+  }
  },
  {
   "city": "shenzhen",
@@ -7964,13 +7966,13 @@
   "key": "shenzhen|2026-12-01",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-shenzhen-on-december-1-2026",
   "live": {
-   "t": "2026-11-30T20:51+00:00",
-   "pm": 0.864,
-   "val": 0.861,
-   "state": "sell",
-   "temp": 21,
+   "t": "2026-11-30T21:59+00:00",
+   "pm": 0.827,
+   "val": 0.814,
+   "state": "hold",
+   "temp": 22,
    "max": 22,
-   "hour": 4.8
+   "hour": 6.0
   },
   "alerts": {
    "sell": "2026-11-30T16:07+00:00"
@@ -8080,13 +8082,13 @@
   "key": "chengdu|2026-12-01",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chengdu-on-december-1-2026",
   "live": {
-   "t": "2026-11-30T20:51+00:00",
+   "t": "2026-11-30T21:59+00:00",
    "pm": 0.766,
    "val": 0.81,
    "state": "hold",
-   "temp": 9,
+   "temp": 10,
    "max": 11,
-   "hour": 4.8
+   "hour": 6.0
   },
   "alerts": {}
  },
