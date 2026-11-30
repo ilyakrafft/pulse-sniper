@@ -12747,7 +12747,7 @@
   "sd": 1.66,
   "n": 19,
   "first": "2026-11-27T10:32+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "62–63°F",
   "labels": [
@@ -12763,7 +12763,9 @@
   "edge": -0.324,
   "level": "light",
   "key": "atlanta|2026-11-29",
-  "tier": "test"
+  "tier": "test",
+  "win": "60–61°F",
+  "hit": true
  },
  {
   "city": "hongkong",
