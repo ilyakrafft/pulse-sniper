@@ -1803,7 +1803,9 @@
    ],
    "alerts": {
     "sell": "2026-11-30T21:59+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
   },
   "shenzhen|2026-12-01": {
    "city": "shenzhen",
@@ -1871,7 +1873,8 @@
     "20°C",
     "21°C",
     "22°C"
-   ]
+   ],
+   "alerts": {}
   },
   "london|2026-12-02": {
    "city": "london",
@@ -2521,6 +2524,12 @@
    "week": "2026-W49",
    "hit": false,
    "price": 0.711
+  },
+  {
+   "date": "2026-11-30",
+   "week": "2026-W49",
+   "hit": true,
+   "price": 0.703
   }
  ],
  "last_summary": "2026-W48",

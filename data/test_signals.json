@@ -13699,7 +13699,7 @@
   "sd": 1.01,
   "n": 19,
   "first": "2026-11-28T12:25+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "62–63°F",
   "labels": [
@@ -13715,7 +13715,9 @@
   "edge": -0.268,
   "level": "light",
   "key": "dallas|2026-11-30",
-  "tier": "test"
+  "tier": "test",
+  "win": "60–61°F",
+  "hit": true
  },
  {
   "city": "jeddah",
@@ -13781,7 +13783,7 @@
   "sd": 1.06,
   "n": 19,
   "first": "2026-11-28T14:51+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "68–69°F",
   "labels": [
@@ -13797,7 +13799,9 @@
   "edge": -0.201,
   "level": "light",
   "key": "la|2026-11-30",
-  "tier": "test"
+  "tier": "test",
+  "win": "68–69°F",
+  "hit": true
  },
  {
   "city": "houston",
@@ -13807,7 +13811,7 @@
   "sd": 1.14,
   "n": 19,
   "first": "2026-11-28T14:51+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "62–63°F",
   "labels": [
@@ -13823,7 +13827,9 @@
   "edge": -0.291,
   "level": "light",
   "key": "houston|2026-11-30",
-  "tier": "test"
+  "tier": "test",
+  "win": "62–63°F",
+  "hit": true
  },
  {
   "city": "warsaw",
