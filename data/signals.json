@@ -7378,15 +7378,17 @@
   "key": "telaviv|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-november-30-2026",
   "live": {
-   "t": "2026-11-30T07:37+00:00",
-   "pm": 0.593,
-   "val": 0.699,
-   "state": "hold",
-   "temp": 21,
-   "max": 21,
-   "hour": 9.6
+   "t": "2026-11-30T09:32+00:00",
+   "pm": 0.746,
+   "val": 0.933,
+   "state": "sell",
+   "temp": 24,
+   "max": 24,
+   "hour": 11.5
   },
-  "alerts": {}
+  "alerts": {
+   "sell": "2026-11-30T09:32+00:00"
+  }
  },
  {
   "city": "munich",
@@ -7492,13 +7494,13 @@
   "key": "munich|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-munich-on-november-30-2026",
   "live": {
-   "t": "2026-11-30T07:37+00:00",
-   "pm": 0.521,
-   "val": 0.505,
+   "t": "2026-11-30T09:32+00:00",
+   "pm": 0.519,
+   "val": 0.409,
    "state": "hold",
    "temp": 0,
    "max": 0,
-   "hour": 8.6
+   "hour": 10.5
   },
   "alerts": {}
  },
@@ -7840,7 +7842,17 @@
   "edge": 0.017,
   "level": "light",
   "key": "la|2026-11-30",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-los-angeles-on-november-30-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-los-angeles-on-november-30-2026",
+  "live": {
+   "t": "2026-11-30T09:32+00:00",
+   "pm": 0.766,
+   "val": 0.843,
+   "state": "hold",
+   "temp": 18.3,
+   "max": 18.3,
+   "hour": 1.5
+  },
+  "alerts": {}
  },
  {
   "city": "shenzhen",

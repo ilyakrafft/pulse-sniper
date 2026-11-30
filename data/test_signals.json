@@ -13219,7 +13219,7 @@
   "sd": 1.14,
   "n": 17,
   "first": "2026-11-28T05:59+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "19°C",
   "labels": [
@@ -13235,7 +13235,9 @@
   "edge": -0.365,
   "level": "light",
   "key": "chengdu|2026-11-30",
-  "tier": "test"
+  "tier": "test",
+  "win": "17°C",
+  "hit": false
  },
  {
   "city": "munich",
@@ -13459,7 +13461,7 @@
   "sd": 1.25,
   "n": 17,
   "first": "2026-11-28T08:30+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "24°C",
   "labels": [
@@ -13475,7 +13477,9 @@
   "edge": -0.339,
   "level": "light",
   "key": "wuhan|2026-11-30",
-  "tier": "test"
+  "tier": "test",
+  "win": "24°C",
+  "hit": true
  },
  {
   "city": "chicago",
@@ -14933,6 +14937,110 @@
   "edge": -0.269,
   "level": "light",
   "key": "wuhan|2026-12-02",
+  "tier": "test"
+ },
+ {
+  "city": "miami",
+  "date": "2026-12-02",
+  "mu": 28.69,
+  "sigma": 1.08,
+  "sd": 0.81,
+  "n": 17,
+  "first": "2026-11-30T09:32+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "84–85°F",
+  "labels": [
+   "82–83°F",
+   "84–85°F",
+   "86–87°F"
+  ],
+  "lo": 27.5,
+  "hi": 30.833,
+  "price": 0.98,
+  "pm": 0.862,
+  "pm_model": 0.84,
+  "edge": -0.118,
+  "level": "light",
+  "key": "miami|2026-12-02",
+  "tier": "test"
+ },
+ {
+  "city": "chengdu",
+  "date": "2026-12-02",
+  "mu": 21.32,
+  "sigma": 1.45,
+  "sd": 1.02,
+  "n": 15,
+  "first": "2026-11-30T09:32+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "21°C",
+  "labels": [
+   "20°C",
+   "21°C",
+   "22°C"
+  ],
+  "lo": 19.5,
+  "hi": 22.5,
+  "price": 0.99,
+  "pm": 0.733,
+  "pm_model": 0.688,
+  "edge": -0.257,
+  "level": "light",
+  "key": "chengdu|2026-12-02",
+  "tier": "test"
+ },
+ {
+  "city": "chicago",
+  "date": "2026-12-02",
+  "mu": 11.1,
+  "sigma": 1.63,
+  "sd": 1.76,
+  "n": 17,
+  "first": "2026-11-30T09:32+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "52–53°F",
+  "labels": [
+   "50–51°F",
+   "52–53°F",
+   "54–55°F"
+  ],
+  "lo": 9.722,
+  "hi": 13.056,
+  "price": 1.01,
+  "pm": 0.716,
+  "pm_model": 0.686,
+  "edge": -0.294,
+  "level": "light",
+  "key": "chicago|2026-12-02",
+  "tier": "test"
+ },
+ {
+  "city": "lucknow",
+  "date": "2026-12-02",
+  "mu": 24.81,
+  "sigma": 1.55,
+  "sd": 1.65,
+  "n": 15,
+  "first": "2026-11-30T09:32+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "25°C",
+  "labels": [
+   "24°C",
+   "25°C",
+   "26°C"
+  ],
+  "lo": 23.5,
+  "hi": 26.5,
+  "price": 1.11,
+  "pm": 0.788,
+  "pm_model": 0.663,
+  "edge": -0.322,
+  "level": "light",
+  "key": "lucknow|2026-12-02",
   "tier": "test"
  }
 ]
