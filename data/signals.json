@@ -7850,13 +7850,13 @@
   "key": "la|2026-11-30",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-los-angeles-on-november-30-2026",
   "live": {
-   "t": "2026-11-30T19:43+00:00",
-   "pm": 0.728,
-   "val": 0.559,
+   "t": "2026-11-30T20:51+00:00",
+   "pm": 0.675,
+   "val": 0.777,
    "state": "hold",
    "temp": 19.4,
    "max": 19.4,
-   "hour": 11.7
+   "hour": 12.8
   },
   "alerts": {}
  },
@@ -7964,13 +7964,13 @@
   "key": "shenzhen|2026-12-01",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-shenzhen-on-december-1-2026",
   "live": {
-   "t": "2026-11-30T19:43+00:00",
+   "t": "2026-11-30T20:51+00:00",
    "pm": 0.864,
-   "val": 0.92,
+   "val": 0.861,
    "state": "sell",
-   "temp": 22,
+   "temp": 21,
    "max": 22,
-   "hour": 3.7
+   "hour": 4.8
   },
   "alerts": {
    "sell": "2026-11-30T16:07+00:00"
@@ -8080,13 +8080,13 @@
   "key": "chengdu|2026-12-01",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chengdu-on-december-1-2026",
   "live": {
-   "t": "2026-11-30T19:43+00:00",
+   "t": "2026-11-30T20:51+00:00",
    "pm": 0.766,
-   "val": 0.77,
+   "val": 0.81,
    "state": "hold",
    "temp": 9,
    "max": 11,
-   "hour": 3.7
+   "hour": 4.8
   },
   "alerts": {}
  },
@@ -8609,5 +8609,109 @@
   "level": "light",
   "key": "shenzhen|2026-12-02",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-shenzhen-on-december-2-2026"
+ },
+ {
+  "city": "jeddah",
+  "date": "2026-12-02",
+  "mu": 27.95,
+  "sigma": 1.17,
+  "sd": 1.06,
+  "n": 17,
+  "st": "OEJN",
+  "liq": 35495.75,
+  "v24": 2965.1,
+  "dist": [
+   {
+    "l": "21°C и ниже",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "22°C",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "23°C",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "24°C",
+    "m": 0.002,
+    "p": 0.001
+   },
+   {
+    "l": "25°C",
+    "m": 0.017,
+    "p": 0.052
+   },
+   {
+    "l": "26°C",
+    "m": 0.09,
+    "p": 0.015
+   },
+   {
+    "l": "27°C",
+    "m": 0.243,
+    "p": 0.043
+   },
+   {
+    "l": "28°C",
+    "m": 0.329,
+    "p": 0.175
+   },
+   {
+    "l": "29°C",
+    "m": 0.226,
+    "p": 0.43
+   },
+   {
+    "l": "30°C",
+    "m": 0.078,
+    "p": 0.32
+   },
+   {
+    "l": "31°C и выше",
+    "m": 0.015,
+    "p": 0.05
+   }
+  ],
+  "first": "2026-11-30T20:51+00:00",
+  "status": "open",
+  "until": "2026-12-02T13:00+00:00",
+  "kind": "corr",
+  "label": "28°C",
+  "labels": [
+   "27°C",
+   "28°C",
+   "29°C"
+  ],
+  "lo": 26.5,
+  "hi": 29.5,
+  "legs": [
+   {
+    "l": "27°C",
+    "price": 0.062,
+    "pm": 0.243
+   },
+   {
+    "l": "28°C",
+    "price": 0.19,
+    "pm": 0.329
+   },
+   {
+    "l": "29°C",
+    "price": 0.46,
+    "pm": 0.226
+   }
+  ],
+  "price": 0.712,
+  "pm": 0.738,
+  "pm_model": 0.798,
+  "edge": 0.026,
+  "level": "light",
+  "key": "jeddah|2026-12-02",
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-jeddah-on-december-2-2026"
  }
 ]
