@@ -1229,5 +1229,39 @@
    "24°C",
    "25°C"
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "city": "shenzhen",
+  "label": "27°C",
+  "win": "25°C",
+  "hit": false,
+  "price": 0.738,
+  "pm": 0.75,
+  "edge": 0.012,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "26°C",
+   "27°C",
+   "28°C"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "city": "chengdu",
+  "label": "19°C",
+  "win": "17°C",
+  "hit": false,
+  "price": 0.7,
+  "pm": 0.701,
+  "edge": 0.001,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "18°C",
+   "19°C",
+   "20°C"
+  ]
  }
 ]
