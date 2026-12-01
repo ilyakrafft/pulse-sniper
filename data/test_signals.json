@@ -14195,7 +14195,7 @@
   "sd": 1.46,
   "n": 19,
   "first": "2026-11-29T08:30+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "7°C",
   "labels": [
@@ -14211,7 +14211,9 @@
   "edge": -0.224,
   "level": "light",
   "key": "amsterdam|2026-12-01",
-  "tier": "test"
+  "tier": "test",
+  "win": "8°C",
+  "hit": true
  },
  {
   "city": "milan",
@@ -14221,7 +14223,7 @@
   "sd": 0.97,
   "n": 20,
   "first": "2026-11-29T08:30+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "7°C",
   "labels": [
@@ -14237,7 +14239,9 @@
   "edge": -0.244,
   "level": "light",
   "key": "milan|2026-12-01",
-  "tier": "test"
+  "tier": "test",
+  "win": "8°C",
+  "hit": true
  },
  {
   "city": "miami",
@@ -14543,7 +14547,7 @@
   "sd": 0.71,
   "n": 19,
   "first": "2026-11-29T12:26+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "50–51°F",
   "labels": [
@@ -14559,7 +14563,9 @@
   "edge": -0.322,
   "level": "light",
   "key": "seattle|2026-12-01",
-  "tier": "test"
+  "tier": "test",
+  "win": "50–51°F",
+  "hit": true
  },
  {
   "city": "sf",
@@ -14595,7 +14601,7 @@
   "sd": 1.54,
   "n": 19,
   "first": "2026-11-29T13:42+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "12°C",
   "labels": [
@@ -14611,7 +14617,9 @@
   "edge": -0.315,
   "level": "light",
   "key": "madrid|2026-12-01",
-  "tier": "test"
+  "tier": "test",
+  "win": "13°C",
+  "hit": true
  },
  {
   "city": "jeddah",
