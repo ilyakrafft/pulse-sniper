@@ -14713,7 +14713,7 @@
   "sd": 0.94,
   "n": 19,
   "first": "2026-11-29T16:50+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "64–65°F",
   "labels": [
@@ -14729,7 +14729,9 @@
   "edge": -0.243,
   "level": "light",
   "key": "la|2026-12-01",
-  "tier": "test"
+  "tier": "test",
+  "win": "64–65°F",
+  "hit": true
  },
  {
   "city": "warsaw",
