@@ -14005,7 +14005,7 @@
   "sd": 1.39,
   "n": 19,
   "first": "2026-11-29T05:59+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "8°C",
   "labels": [
@@ -14021,7 +14021,9 @@
   "edge": -0.124,
   "level": "light",
   "key": "paris|2026-12-01",
-  "tier": "test"
+  "tier": "test",
+  "win": "7°C",
+  "hit": true
  },
  {
   "city": "chongqing",
@@ -16185,6 +16187,32 @@
   "edge": -0.148,
   "level": "light",
   "key": "helsinki|2026-12-03",
+  "tier": "test"
+ },
+ {
+  "city": "sf",
+  "date": "2026-12-03",
+  "mu": 14.42,
+  "sigma": 1.17,
+  "sd": 0.92,
+  "n": 18,
+  "first": "2026-12-01T17:23+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "58–59°F",
+  "labels": [
+   "56–57°F",
+   "58–59°F",
+   "60–61°F"
+  ],
+  "lo": 13.056,
+  "hi": 16.389,
+  "price": 1.1,
+  "pm": 0.877,
+  "pm_model": 0.831,
+  "edge": -0.223,
+  "level": "light",
+  "key": "sf|2026-12-03",
   "tier": "test"
  }
 ]

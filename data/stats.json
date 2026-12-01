@@ -17445,5 +17445,39 @@
    "gem_regional": 8.7,
    "ens": 9.52
   }
+ },
+ {
+  "date": "2026-12-01",
+  "city": "paris",
+  "k": 7,
+  "p": 0.817,
+  "actual": 7,
+  "hit": true,
+  "v": {
+   "ecmwf_ifs025": 6.9,
+   "ecmwf_aifs025_single": 6.0,
+   "icon_seamless": 7.2,
+   "gfs_seamless": 7.6,
+   "ukmo_seamless": 7.8,
+   "meteofrance_seamless": 7.5,
+   "gem_seamless": 7.7,
+   "jma_seamless": 7.1,
+   "cma_grapes_global": 8.6,
+   "ecmwf_ifs": 6.8,
+   "icon_global": 6.5,
+   "gfs_global": 7.6,
+   "gem_global": 8.0,
+   "ukmo_global_deterministic_10km": 5.8,
+   "meteofrance_arpege_world": 5.1,
+   "jma_gsm": 7.1,
+   "icon_d2": 7.2,
+   "knmi_harmonie_arome_europe": 6.4,
+   "icon_eu": 6.5,
+   "meteofrance_arpege_europe": 5.0,
+   "dmi_harmonie_arome_europe": 7.1,
+   "meteofrance_arome_france": 7.4,
+   "meteofrance_arome_france_hd": 7.5,
+   "ens": 6.77
+  }
  }
 ]
