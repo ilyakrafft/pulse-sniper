@@ -14509,7 +14509,7 @@
   "sd": 1.71,
   "n": 19,
   "first": "2026-11-29T10:29+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "56–57°F",
   "labels": [
@@ -14525,7 +14525,9 @@
   "edge": -0.295,
   "level": "light",
   "key": "denver|2026-12-01",
-  "tier": "test"
+  "tier": "test",
+  "win": "58–59°F",
+  "hit": true
  },
  {
   "city": "houston",
@@ -14591,7 +14593,7 @@
   "sd": 0.84,
   "n": 19,
   "first": "2026-11-29T13:42+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "62–63°F",
   "labels": [
@@ -14607,7 +14609,9 @@
   "edge": -0.227,
   "level": "light",
   "key": "sf|2026-12-01",
-  "tier": "test"
+  "tier": "test",
+  "win": "62–63°F",
+  "hit": true
  },
  {
   "city": "madrid",
