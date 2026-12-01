@@ -1,17 +1,5 @@
 {
  "sent": {
-  "la|2026-11-09": {
-   "city": "la",
-   "date": "2026-11-09",
-   "label": "88–89°F",
-   "to": []
-  },
-  "nyc|2026-11-09": {
-   "city": "nyc",
-   "date": "2026-11-09",
-   "label": "56–57°F",
-   "to": []
-  },
   "telaviv|2026-11-10": {
    "city": "telaviv",
    "date": "2026-11-10",
@@ -19,36 +7,6 @@
    "to": [],
    "done": true,
    "hit": false
-  },
-  "miami|2026-11-09": {
-   "city": "miami",
-   "date": "2026-11-09",
-   "label": "82–83°F",
-   "to": []
-  },
-  "amsterdam|2026-11-09": {
-   "city": "amsterdam",
-   "date": "2026-11-09",
-   "label": "9°C",
-   "to": []
-  },
-  "milan|2026-11-09": {
-   "city": "milan",
-   "date": "2026-11-09",
-   "label": "9°C",
-   "to": []
-  },
-  "telaviv|2026-11-09": {
-   "city": "telaviv",
-   "date": "2026-11-09",
-   "label": "21°C",
-   "to": []
-  },
-  "helsinki|2026-11-09": {
-   "city": "helsinki",
-   "date": "2026-11-09",
-   "label": "6°C",
-   "to": []
   },
   "la|2026-11-10": {
    "city": "la",
@@ -59,14 +17,6 @@
    ],
    "done": true,
    "hit": false
-  },
-  "sf|2026-11-09": {
-   "city": "sf",
-   "date": "2026-11-09",
-   "label": "66–67°F",
-   "to": [
-    "12b3338af259"
-   ]
   },
   "sf|2026-11-10": {
    "city": "sf",
@@ -86,14 +36,6 @@
     "12b3338af259"
    ]
   },
-  "paris|2026-11-09": {
-   "city": "paris",
-   "date": "2026-11-09",
-   "label": "10°C",
-   "to": [
-    "12b3338af259"
-   ]
-  },
   "milan|2026-11-10": {
    "city": "milan",
    "date": "2026-11-10",
@@ -104,22 +46,6 @@
    "done": true,
    "hit": false
   },
-  "london|2026-11-09": {
-   "city": "london",
-   "date": "2026-11-09",
-   "label": "11°C",
-   "to": [
-    "12b3338af259"
-   ]
-  },
-  "madrid|2026-11-09": {
-   "city": "madrid",
-   "date": "2026-11-09",
-   "label": "17°C",
-   "to": [
-    "12b3338af259"
-   ]
-  },
   "miami|2026-11-10": {
    "city": "miami",
    "date": "2026-11-10",
@@ -129,22 +55,6 @@
    ],
    "done": true,
    "hit": false
-  },
-  "jeddah|2026-11-09": {
-   "city": "jeddah",
-   "date": "2026-11-09",
-   "label": "31°C",
-   "to": [
-    "12b3338af259"
-   ]
-  },
-  "houston|2026-11-09": {
-   "city": "houston",
-   "date": "2026-11-09",
-   "label": "64–65°F",
-   "to": [
-    "12b3338af259"
-   ]
   },
   "houston|2026-11-10": {
    "city": "houston",
@@ -195,22 +105,6 @@
    ],
    "done": true,
    "hit": false
-  },
-  "moscow|2026-11-09": {
-   "city": "moscow",
-   "date": "2026-11-09",
-   "label": "6°C",
-   "to": [
-    "12b3338af259"
-   ]
-  },
-  "dallas|2026-11-09": {
-   "city": "dallas",
-   "date": "2026-11-09",
-   "label": "72–73°F",
-   "to": [
-    "12b3338af259"
-   ]
   },
   "madrid|2026-11-11": {
    "city": "madrid",
