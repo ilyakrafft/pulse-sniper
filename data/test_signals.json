@@ -14265,7 +14265,7 @@
   "sd": 1.35,
   "n": 17,
   "first": "2026-11-29T08:30+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "20°C",
   "labels": [
@@ -14281,7 +14281,9 @@
   "edge": -0.242,
   "level": "light",
   "key": "busan|2026-12-01",
-  "tier": "test"
+  "tier": "test",
+  "win": "20°C",
+  "hit": true
  },
  {
   "city": "chengdu",
