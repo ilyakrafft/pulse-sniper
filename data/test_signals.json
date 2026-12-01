@@ -15426,5 +15426,57 @@
   "level": "light",
   "key": "seattle|2026-12-02",
   "tier": "test"
+ },
+ {
+  "city": "warsaw",
+  "date": "2026-12-02",
+  "mu": 0.15,
+  "sigma": 1.03,
+  "sd": 0.94,
+  "n": 21,
+  "first": "2026-12-01T02:42+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "0°C",
+  "labels": [
+   "-1°C",
+   "0°C",
+   "1°C"
+  ],
+  "lo": -1.5,
+  "hi": 1.5,
+  "price": 1.0,
+  "pm": 0.885,
+  "pm_model": 0.849,
+  "edge": -0.115,
+  "level": "light",
+  "key": "warsaw|2026-12-02",
+  "tier": "test"
+ },
+ {
+  "city": "atlanta",
+  "date": "2026-12-02",
+  "mu": 16.81,
+  "sigma": 1.41,
+  "sd": 1.13,
+  "n": 19,
+  "first": "2026-12-01T02:42+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "62–63°F",
+  "labels": [
+   "60–61°F",
+   "62–63°F",
+   "64–65°F"
+  ],
+  "lo": 15.278,
+  "hi": 18.611,
+  "price": 0.95,
+  "pm": 0.791,
+  "pm_model": 0.761,
+  "edge": -0.159,
+  "level": "light",
+  "key": "atlanta|2026-12-02",
+  "tier": "test"
  }
 ]
