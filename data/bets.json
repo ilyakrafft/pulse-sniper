@@ -1212,5 +1212,22 @@
    "70–71°F",
    "72–73°F"
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "city": "hongkong",
+  "label": "24°C",
+  "win": "25°C",
+  "hit": true,
+  "price": 0.796,
+  "pm": 0.798,
+  "edge": 0.002,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "23°C",
+   "24°C",
+   "25°C"
+  ]
  }
 ]

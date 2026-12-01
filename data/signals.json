@@ -7968,16 +7968,17 @@
   "key": "shenzhen|2026-12-01",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-shenzhen-on-december-1-2026",
   "live": {
-   "t": "2026-12-01T05:05+00:00",
-   "pm": 0.69,
-   "val": 0.327,
-   "state": "hold",
-   "temp": 24,
+   "t": "2026-12-01T07:23+00:00",
+   "pm": 0.373,
+   "val": 0.092,
+   "state": "weak",
+   "temp": 25,
    "max": 25,
-   "hour": 13.1
+   "hour": 15.4
   },
   "alerts": {
-   "sell": "2026-11-30T16:07+00:00"
+   "sell": "2026-11-30T16:07+00:00",
+   "weak": "2026-12-01T07:23+00:00"
   }
  },
  {
@@ -8084,13 +8085,13 @@
   "key": "chengdu|2026-12-01",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chengdu-on-december-1-2026",
   "live": {
-   "t": "2026-12-01T05:05+00:00",
-   "pm": 0.62,
-   "val": 0.755,
+   "t": "2026-12-01T07:23+00:00",
+   "pm": 0.491,
+   "val": 0.295,
    "state": "hold",
-   "temp": 16,
-   "max": 16,
-   "hour": 13.1
+   "temp": 17,
+   "max": 17,
+   "hour": 15.4
   },
   "alerts": {}
  },
@@ -8162,7 +8163,7 @@
    }
   ],
   "first": "2026-11-29T17:48+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-01T08:00+00:00",
   "kind": "corr",
   "label": "24°C",
@@ -8196,7 +8197,9 @@
   "edge": 0.002,
   "level": "light",
   "key": "hongkong|2026-12-01",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-hong-kong-on-december-1-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-hong-kong-on-december-1-2026",
+  "win": "25°C",
+  "hit": true
  },
  {
   "city": "telaviv",
@@ -8302,13 +8305,13 @@
   "key": "telaviv|2026-12-01",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-december-1-2026",
   "live": {
-   "t": "2026-12-01T05:05+00:00",
-   "pm": 0.785,
-   "val": 0.665,
+   "t": "2026-12-01T07:23+00:00",
+   "pm": 0.797,
+   "val": 0.677,
    "state": "hold",
-   "temp": 16,
-   "max": 18,
-   "hour": 7.1
+   "temp": 19,
+   "max": 19,
+   "hour": 9.4
   },
   "alerts": {}
  },
