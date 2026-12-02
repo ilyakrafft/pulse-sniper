@@ -1,66 +1,66 @@
 {
- "updated": "2026-12-01T23:50+00:00",
+ "updated": "2026-12-02T02:13+00:00",
  "cats": {
   "politics": [
    {
     "title": "Next French Presidential Election",
     "slug": "next-french-presidential-election",
     "end": "2027-04-19T03:59:00Z",
-    "vol24": 1722433,
+    "vol24": 1695857,
     "n": 128,
     "q": "David Lisnard",
-    "yes": 0.268
+    "yes": 0.269
    },
    {
     "title": "Prime Minister of Israel after the next election?",
     "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
     "end": "2026-10-28T03:59:00Z",
-    "vol24": 1074846,
+    "vol24": 1053586,
     "n": 28,
     "q": "Benjamin Netanyahu",
-    "yes": 0.065
+    "yes": 0.063
    },
    {
     "title": "Next Senate Majority Leader?",
     "slug": "next-senate-majority-leader-485",
     "end": "2026-11-04T04:59:00Z",
-    "vol24": 593453,
+    "vol24": 578631,
     "n": 63,
     "q": "Chuck Schumer",
-    "yes": 0.989
-   },
-   {
-    "title": "US announces end of Iranian blockade by...?",
-    "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-    "end": "2027-04-01T03:59:00Z",
-    "vol24": 356624,
-    "n": 5,
-    "q": "December 31",
-    "yes": 0.077
+    "yes": 0.988
    },
    {
     "title": "Kim Jong Un visits China by...?",
     "slug": "kim-jong-un-visits-china-by",
     "end": "2027-02-01T04:59:00Z",
-    "vol24": 330848,
+    "vol24": 363632,
     "n": 3,
     "q": "December 31",
-    "yes": 0.042
+    "yes": 0.04
    },
    {
     "title": "Republican Presidential Nominee 2028",
     "slug": "republican-presidential-nominee-2028",
     "end": "2028-11-08T04:59:00Z",
-    "vol24": 327965,
+    "vol24": 350094,
     "n": 128,
     "q": "Byron Donalds",
     "yes": 0.002
    },
    {
+    "title": "US announces end of Iranian blockade by...?",
+    "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+    "end": "2027-04-01T03:59:00Z",
+    "vol24": 281200,
+    "n": 5,
+    "q": "December 31",
+    "yes": 0.076
+   },
+   {
     "title": "Next Prime Minister of Serbia?",
     "slug": "next-prime-minister-of-serbia-20260629223938642",
     "end": "2028-07-01T03:59:00Z",
-    "vol24": 275892,
+    "vol24": 277731,
     "n": 53,
     "q": "Aleksandar Vučić",
     "yes": 0.012
@@ -69,7 +69,7 @@
     "title": "Democratic Presidential Nominee 2028",
     "slug": "democratic-presidential-nominee-2028",
     "end": "2028-11-08T04:59:00Z",
-    "vol24": 268384,
+    "vol24": 266557,
     "n": 128,
     "q": "Oprah Winfrey",
     "yes": 0.001
@@ -78,111 +78,111 @@
     "title": "Elon Musk # tweets November 30 - December 2, 2026?",
     "slug": "elon-musk-of-tweets-november-30-december-2-2026",
     "end": "2026-12-02T17:00:00Z",
-    "vol24": 204728,
-    "n": 10,
-    "q": "<40",
-    "yes": 0.001
+    "vol24": 219577,
+    "n": 9,
+    "q": "40-64",
+    "yes": 0.355
    },
    {
     "title": "Elon Musk # tweets November 27 - December 4, 2026?",
     "slug": "elon-musk-of-tweets-november-27-december-4-2026",
     "end": "2026-12-04T17:00:00Z",
-    "vol24": 176947,
+    "vol24": 178866,
     "n": 18,
-    "q": "280-299",
-    "yes": 0.037
+    "q": "260-279",
+    "yes": 0.003
    }
   ],
   "sports": [
    {
+    "title": "Pacers vs. Cavaliers",
+    "slug": "nba-ind-cle-2026-12-01",
+    "end": "2026-12-02T00:00:00Z",
+    "vol24": 4075956,
+    "n": 383,
+    "q": "Pacers vs. Cavaliers",
+    "yes": 0.935
+   },
+   {
     "title": "Pelicans vs. Kings",
     "slug": "nba-nop-sac-2026-11-30",
     "end": "2026-12-01T03:00:00Z",
-    "vol24": 2803175,
+    "vol24": 2436305,
     "n": 2,
     "q": "Emanuel Sharpe: Points O/U 4.5",
     "yes": 0.5
    },
    {
-    "title": "Celtics vs. Mavericks",
-    "slug": "nba-bos-dal-2026-11-30",
-    "end": "2026-12-01T01:00:00Z",
-    "vol24": 1619264,
-    "n": 1,
-    "q": "Derrick White: Rebounds O/U 1.5",
-    "yes": 0.976
-   },
-   {
-    "title": "Pacers vs. Cavaliers",
-    "slug": "nba-ind-cle-2026-12-01",
+    "title": "Grizzlies vs. 76ers",
+    "slug": "nba-mem-phi-2026-12-01",
     "end": "2026-12-02T00:00:00Z",
-    "vol24": 1514036,
-    "n": 524,
-    "q": "Pacers vs. Cavaliers",
-    "yes": 0.475
-   },
-   {
-    "title": "Hawks vs. Heat",
-    "slug": "nba-atl-mia-2026-12-01",
-    "end": "2026-12-02T00:30:00Z",
-    "vol24": 927860,
-    "n": 534,
-    "q": "Hawks vs. Heat",
-    "yes": 0.425
-   },
-   {
-    "title": "FC Internazionale Milano vs. Genoa CFC",
-    "slug": "itc-int-gen-2026-12-01",
-    "end": "2026-12-01T20:00:00Z",
-    "vol24": 433643,
-    "n": 3,
-    "q": "FC Internazionale Milano",
-    "yes": 1.0
+    "vol24": 2269079,
+    "n": 335,
+    "q": "Grizzlies vs. 76ers",
+    "yes": 0.435
    },
    {
     "title": "Knicks vs. Bulls",
     "slug": "nba-nyk-chi-2026-12-01",
     "end": "2026-12-02T01:00:00Z",
-    "vol24": 403901,
-    "n": 549,
+    "vol24": 1697740,
+    "n": 529,
     "q": "Knicks vs. Bulls",
-    "yes": 0.735
+    "yes": 0.835
    },
    {
-    "title": "Grizzlies vs. 76ers",
-    "slug": "nba-mem-phi-2026-12-01",
-    "end": "2026-12-02T00:00:00Z",
-    "vol24": 285454,
-    "n": 470,
-    "q": "Grizzlies vs. 76ers",
-    "yes": 0.395
+    "title": "Hawks vs. Heat",
+    "slug": "nba-atl-mia-2026-12-01",
+    "end": "2026-12-02T00:30:00Z",
+    "vol24": 1587073,
+    "n": 430,
+    "q": "Hawks vs. Heat",
+    "yes": 0.245
+   },
+   {
+    "title": "Celtics vs. Mavericks",
+    "slug": "nba-bos-dal-2026-11-30",
+    "end": "2026-12-01T01:00:00Z",
+    "vol24": 991018,
+    "n": 1,
+    "q": "Derrick White: Rebounds O/U 1.5",
+    "yes": 0.976
    },
    {
     "title": "Raptors vs. Rockets",
     "slug": "nba-tor-hou-2026-12-01",
     "end": "2026-12-02T01:30:00Z",
-    "vol24": 279850,
-    "n": 492,
+    "vol24": 634304,
+    "n": 528,
     "q": "Raptors vs. Rockets",
-    "yes": 0.335
+    "yes": 0.325
    },
    {
-    "title": "FC Internazionale Milano vs. Genoa CFC - More Markets",
-    "slug": "itc-int-gen-2026-12-01-more-markets",
-    "end": "2026-12-01T20:00:00Z",
-    "vol24": 257601,
-    "n": 46,
-    "q": "O/U 1.5",
-    "yes": 0.001
+    "title": "Clippers vs. Suns",
+    "slug": "nba-lac-phx-2026-12-01",
+    "end": "2026-12-02T02:00:00Z",
+    "vol24": 511770,
+    "n": 509,
+    "q": "Clippers vs. Suns",
+    "yes": 0.295
+   },
+   {
+    "title": "Panthers vs. Islanders",
+    "slug": "nhl-fla-nyi-2026-12-01",
+    "end": "2026-12-02T00:00:00Z",
+    "vol24": 314202,
+    "n": 10,
+    "q": "Panthers vs. Islanders",
+    "yes": 0.991
    },
    {
     "title": "Jazz vs. Warriors",
     "slug": "nba-uta-gsw-2026-12-01",
     "end": "2026-12-02T04:00:00Z",
-    "vol24": 253112,
-    "n": 399,
+    "vol24": 303580,
+    "n": 480,
     "q": "Jazz vs. Warriors",
-    "yes": 0.375
+    "yes": 0.365
    }
   ],
   "crypto": [
@@ -190,52 +190,52 @@
     "title": "What price will Bitcoin hit in 2026?",
     "slug": "what-price-will-bitcoin-hit-before-2027",
     "end": "2027-01-01T05:00:00Z",
-    "vol24": 1103944,
+    "vol24": 1125474,
     "n": 27,
     "q": "↓ 45,000",
-    "yes": 0.093
-   },
-   {
-    "title": "What price will Bitcoin hit November 30-December 6?",
-    "slug": "what-price-will-bitcoin-hit-november-30-december-6-2026",
-    "end": "2026-12-07T05:00:00Z",
-    "vol24": 413454,
-    "n": 14,
-    "q": "↑ 70,000",
-    "yes": 0.021
+    "yes": 0.096
    },
    {
     "title": "Bitcoin above ___ on December 2?",
     "slug": "bitcoin-above-on-december-2-2026",
     "end": "2026-12-02T17:00:00Z",
-    "vol24": 357484,
+    "vol24": 435564,
     "n": 11,
     "q": "58,000",
-    "yes": 0.875
+    "yes": 0.905
    },
    {
-    "title": "Will the RSA-2048 challenge number be factored by...?",
-    "slug": "will-rsa-2048-be-factored-by",
-    "end": "2029-01-01T04:59:00Z",
-    "vol24": 310122,
-    "n": 4,
-    "q": "December 31, 2027",
-    "yes": 0.165
+    "title": "What price will Bitcoin hit November 30-December 6?",
+    "slug": "what-price-will-bitcoin-hit-november-30-december-6-2026",
+    "end": "2026-12-07T05:00:00Z",
+    "vol24": 397431,
+    "n": 14,
+    "q": "↑ 70,000",
+    "yes": 0.015
    },
    {
     "title": "What price will Bitcoin hit on December 1?",
     "slug": "what-price-will-bitcoin-hit-on-december-1-2026",
     "end": "2026-12-02T05:00:00Z",
-    "vol24": 303675,
-    "n": 15,
+    "vol24": 325475,
+    "n": 14,
     "q": "↓ 59,000",
-    "yes": 0.39
+    "yes": 0.245
+   },
+   {
+    "title": "Will the RSA-2048 challenge number be factored by...?",
+    "slug": "will-rsa-2048-be-factored-by",
+    "end": "2029-01-01T04:59:00Z",
+    "vol24": 299086,
+    "n": 4,
+    "q": "December 31, 2027",
+    "yes": 0.165
    },
    {
     "title": "What price will Ethereum hit in 2026?",
     "slug": "what-price-will-ethereum-hit-before-2027",
     "end": "2027-01-01T05:00:00Z",
-    "vol24": 150159,
+    "vol24": 164333,
     "n": 19,
     "q": "↓ 1,500",
     "yes": 0.477
@@ -244,37 +244,37 @@
     "title": "Bitcoin above ___ on December 3?",
     "slug": "bitcoin-above-on-december-3-2026",
     "end": "2026-12-03T17:00:00Z",
-    "vol24": 114717,
+    "vol24": 118266,
     "n": 11,
     "q": "54,000",
-    "yes": 0.978
-   },
-   {
-    "title": "Variational FDV above ___ one day after launch?",
-    "slug": "variational-fdv-above-one-day-after-launch",
-    "end": "2028-01-01T05:00:00Z",
-    "vol24": 104040,
-    "n": 11,
-    "q": "$1B",
-    "yes": 0.585
+    "yes": 0.984
    },
    {
     "title": "What price will Bitcoin hit in December?",
     "slug": "what-price-will-bitcoin-hit-in-december-2026",
     "end": "2027-01-01T05:00:00Z",
-    "vol24": 97395,
-    "n": 20,
+    "vol24": 109337,
+    "n": 19,
     "q": "↑ 72,500",
-    "yes": 0.125
+    "yes": 0.115
    },
    {
-    "title": "Bitcoin above ___ on December 5?",
-    "slug": "bitcoin-above-on-december-5-2026",
-    "end": "2026-12-05T17:00:00Z",
-    "vol24": 74169,
+    "title": "Ethereum above ___ on December 2?",
+    "slug": "ethereum-above-on-december-2-2026",
+    "end": "2026-12-02T17:00:00Z",
+    "vol24": 101819,
     "n": 11,
-    "q": "54,000",
-    "yes": 0.958
+    "q": "1,600",
+    "yes": 0.917
+   },
+   {
+    "title": "Variational FDV above ___ one day after launch?",
+    "slug": "variational-fdv-above-one-day-after-launch",
+    "end": "2028-01-01T05:00:00Z",
+    "vol24": 101087,
+    "n": 11,
+    "q": "$1B",
+    "yes": 0.585
    }
   ],
   "economy": [
@@ -282,16 +282,16 @@
     "title": "Fed Decision in December?",
     "slug": "fed-decision-in-december-20260729232808632",
     "end": "2026-12-10T04:59:00Z",
-    "vol24": 6431230,
+    "vol24": 6555815,
     "n": 5,
     "q": "No change",
-    "yes": 0.011
+    "yes": 0.015
    },
    {
     "title": "Fed Decision in January?",
     "slug": "fed-decision-in-january-20260729233815502",
     "end": "2027-01-28T04:59:00Z",
-    "vol24": 169303,
+    "vol24": 173678,
     "n": 5,
     "q": "25 bps increase",
     "yes": 0.575
@@ -300,43 +300,43 @@
     "title": "Largest Company end of December 2026?",
     "slug": "largest-company-end-of-december-2026",
     "end": "2027-01-01T04:59:00Z",
-    "vol24": 128412,
+    "vol24": 128551,
     "n": 28,
     "q": "NVIDIA",
-    "yes": 0.064
+    "yes": 0.063
    },
    {
     "title": "Another Fed rate hike in 2026?",
     "slug": "another-fed-rate-hike-in-2026",
     "end": "2026-12-10T04:59:00Z",
-    "vol24": 93870,
+    "vol24": 97632,
     "n": 1,
     "q": "Another Fed rate hike in 2026?",
-    "yes": 0.981
-   },
-   {
-    "title": "Which AI companies get a credit downgrade before 2028?",
-    "slug": "which-ai-companies-get-a-credit-downgrade-before-2028",
-    "end": "2028-01-01T04:59:00Z",
-    "vol24": 81124,
-    "n": 16,
-    "q": "Intel",
-    "yes": 0.205
+    "yes": 0.975
    },
    {
     "title": "Strait of Hormuz traffic returns to normal by December 31?",
     "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
     "end": "2027-01-01T04:59:00Z",
-    "vol24": 77705,
+    "vol24": 91725,
     "n": 2,
     "q": "Strait of Hormuz traffic returns to normal by December 31?",
-    "yes": 0.019
+    "yes": 0.018
+   },
+   {
+    "title": "Which AI companies get a credit downgrade before 2028?",
+    "slug": "which-ai-companies-get-a-credit-downgrade-before-2028",
+    "end": "2028-01-01T04:59:00Z",
+    "vol24": 70458,
+    "n": 16,
+    "q": "Intel",
+    "yes": 0.23
    },
    {
     "title": "Strait of Hormuz traffic returns to normal by...?",
     "slug": "strait-of-hormuz-traffic-returns-to-normal-byptptpt",
     "end": "2028-01-01T04:59:00Z",
-    "vol24": 52923,
+    "vol24": 53000,
     "n": 4,
     "q": "January 31, 2027",
     "yes": 0.045
@@ -345,28 +345,28 @@
     "title": "How many Fed rate cuts in 2026?",
     "slug": "how-many-fed-rate-cuts-in-2026",
     "end": "2027-01-01T04:59:00Z",
-    "vol24": 49579,
+    "vol24": 52108,
     "n": 13,
     "q": "0 (0 bps)",
-    "yes": 0.99
+    "yes": 0.989
    },
    {
     "title": "Which companies will the US take a stake in?",
     "slug": "which-companies-will-the-us-take-a-stake-in",
     "end": "2027-01-01T04:59:00Z",
-    "vol24": 34571,
-    "n": 18,
+    "vol24": 36342,
+    "n": 17,
     "q": "Nvidia",
-    "yes": 0.241
+    "yes": 0.246
    },
    {
-    "title": "How high will 5-year Treasury yield go before 2027?",
-    "slug": "how-high-will-5-year-treasury-yield-go-before-2027",
-    "end": "2026-12-31T00:00:00Z",
-    "vol24": 18092,
-    "n": 5,
-    "q": "5.10%",
-    "yes": 0.184
+    "title": "Canadian unwrought aluminum duty rate on December 31, 2027?",
+    "slug": "section-232-rate-on-canadian-primary-aluminum",
+    "end": "2027-12-31T05:01:00Z",
+    "vol24": 18057,
+    "n": 6,
+    "q": ">40-50%",
+    "yes": 0.54
    }
   ],
   "esports": [
@@ -374,7 +374,7 @@
     "title": "PGL Major Singapore 2026: Winner",
     "slug": "pgl-major-singapore-2026-winner-1793811600000",
     "end": "2026-12-15T04:59:00Z",
-    "vol24": 246670,
+    "vol24": 269233,
     "n": 22,
     "q": "FURIA",
     "yes": 0.135
@@ -383,34 +383,52 @@
     "title": "Counter-Strike: BakS eSports vs Spectre Esports (BO3) - CCT Europe Series #15 Group Stage",
     "slug": "cs2-baks-spe1-2026-12-01",
     "end": "2026-12-02T00:00:00Z",
-    "vol24": 155672,
-    "n": 6,
+    "vol24": 156494,
+    "n": 5,
     "q": "Match Winner",
+    "yes": 0.001
+   },
+   {
+    "title": "Counter-Strike: FURIA vs NIP (BO3) - PGL Major Singapore Stage 3",
+    "slug": "cs2-furia-nip-2026-12-02",
+    "end": "2026-12-02T17:30:00Z",
+    "vol24": 126169,
+    "n": 11,
+    "q": "Map Handicap: FURIA (-1.5) vs NIP (+1.5)",
+    "yes": 0.475
+   },
+   {
+    "title": "Valorant: YFP Gaming vs Oafs (BO3) - VCT Americas Kickoff: North America Qualifier Playoffs",
+    "slug": "val-yfp-oafs-2026-12-01",
+    "end": "2026-12-02T04:15:00Z",
+    "vol24": 123417,
+    "n": 3,
+    "q": "Map Handicap: OAFS (-1.5) vs YFP Gaming (+1.5)",
     "yes": 0.001
    },
    {
     "title": "Counter-Strike: Vitality vs G2 (BO3) - PGL Major Singapore Stage 3",
     "slug": "cs2-vit-g2-2026-12-01",
     "end": "2026-12-02T15:00:00Z",
-    "vol24": 119758,
+    "vol24": 122891,
     "n": 11,
     "q": "Match Winner",
     "yes": 0.765
    },
    {
-    "title": "Valorant: YFP Gaming vs Oafs (BO3) - VCT Americas Kickoff: North America Qualifier Playoffs",
-    "slug": "val-yfp-oafs-2026-12-01",
-    "end": "2026-12-02T04:15:00Z",
-    "vol24": 105352,
-    "n": 21,
+    "title": "Counter-Strike: Team Falcons vs 100 Thieves (BO3) - PGL Major Singapore Stage 3",
+    "slug": "cs2-fal2-100t-2026-12-02",
+    "end": "2026-12-02T10:00:00Z",
+    "vol24": 110206,
+    "n": 11,
     "q": "Match Winner",
-    "yes": 1.0
+    "yes": 0.695
    },
    {
     "title": "Dota 2: Hokori vs Red John (BO3) - Esports Pro Circuit  Group B",
     "slug": "dota2-hkr-redjoh-2026-12-01",
     "end": "2026-12-02T00:45:00Z",
-    "vol24": 96376,
+    "vol24": 97266,
     "n": 4,
     "q": "Match Winner",
     "yes": 0.001
@@ -419,7 +437,7 @@
     "title": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
     "slug": "cs2-ts7-ast10-2026-12-02",
     "end": "2026-12-02T12:30:00Z",
-    "vol24": 73766,
+    "vol24": 94680,
     "n": 11,
     "q": "Match Winner",
     "yes": 0.805
@@ -428,37 +446,19 @@
     "title": "Counter-Strike: BetBoom Team vs Nemiga (BO3) - PGL Major Singapore Stage 3",
     "slug": "cs2-bb3-nemi1-2026-12-02",
     "end": "2026-12-02T10:00:00Z",
-    "vol24": 72217,
+    "vol24": 90327,
     "n": 11,
     "q": "Match Winner",
     "yes": 0.565
    },
    {
-    "title": "Valorant: Cloud9 vs QoR (BO3) - VCT Americas Kickoff: North America Qualifier Playoffs",
-    "slug": "val-c9-qor-2026-12-01",
-    "end": "2026-12-02T04:15:00Z",
-    "vol24": 68447,
-    "n": 20,
-    "q": "Map 1 Winner",
-    "yes": 1.0
-   },
-   {
-    "title": "Counter-Strike: Team Falcons vs 100 Thieves (BO3) - PGL Major Singapore Stage 3",
-    "slug": "cs2-fal2-100t-2026-12-02",
-    "end": "2026-12-02T10:00:00Z",
-    "vol24": 48656,
+    "title": "Counter-Strike: MOUZ vs FUT Esports (BO3) - PGL Major Singapore Stage 3",
+    "slug": "cs2-mouz-fut-2026-12-01",
+    "end": "2026-12-02T12:30:00Z",
+    "vol24": 88838,
     "n": 11,
     "q": "Match Winner",
-    "yes": 0.695
-   },
-   {
-    "title": "Counter-Strike: Aurora Gaming vs 1WIN (BO3) - PGL Major Singapore Stage 3",
-    "slug": "cs2-aur1-1win-2026-12-02",
-    "end": "2026-12-02T17:30:00Z",
-    "vol24": 42528,
-    "n": 11,
-    "q": "Match Winner",
-    "yes": 0.645
+    "yes": 0.655
    }
   ]
  }
