@@ -15125,7 +15125,7 @@
   "sd": 1.76,
   "n": 17,
   "first": "2026-11-30T09:32+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "52–53°F",
   "labels": [
@@ -15141,7 +15141,9 @@
   "edge": -0.294,
   "level": "light",
   "key": "chicago|2026-12-02",
-  "tier": "test"
+  "tier": "test",
+  "win": "56–57°F",
+  "hit": false
  },
  {
   "city": "lucknow",
@@ -15207,7 +15209,7 @@
   "sd": 1.17,
   "n": 17,
   "first": "2026-11-30T10:51+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "76–77°F",
   "labels": [
@@ -15223,7 +15225,9 @@
   "edge": -0.306,
   "level": "light",
   "key": "houston|2026-12-02",
-  "tier": "test"
+  "tier": "test",
+  "win": "74–75°F",
+  "hit": true
  },
  {
   "city": "denver",
@@ -15341,7 +15345,7 @@
   "sd": 1.43,
   "n": 18,
   "first": "2026-11-30T12:04+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "68–69°F",
   "labels": [
@@ -15357,7 +15361,9 @@
   "edge": -0.214,
   "level": "light",
   "key": "la|2026-12-02",
-  "tier": "test"
+  "tier": "test",
+  "win": "68–69°F",
+  "hit": true
  },
  {
   "city": "jeddah",
@@ -15561,7 +15567,7 @@
   "sd": 1.13,
   "n": 19,
   "first": "2026-12-01T02:42+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "62–63°F",
   "labels": [
@@ -15577,7 +15583,9 @@
   "edge": -0.159,
   "level": "light",
   "key": "atlanta|2026-12-02",
-  "tier": "test"
+  "tier": "test",
+  "win": "62–63°F",
+  "hit": true
  },
  {
   "city": "london",
@@ -16929,6 +16937,58 @@
   "edge": -0.194,
   "level": "light",
   "key": "lucknow|2026-12-04",
+  "tier": "test"
+ },
+ {
+  "city": "munich",
+  "date": "2026-12-04",
+  "mu": 0.94,
+  "sigma": 1.79,
+  "sd": 1.93,
+  "n": 20,
+  "first": "2026-12-02T21:05+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "-1°C",
+  "labels": [
+   "-2°C и ниже",
+   "-1°C",
+   "0°C"
+  ],
+  "lo": -90.0,
+  "hi": 0.5,
+  "price": 1.01,
+  "pm": 0.625,
+  "pm_model": 0.402,
+  "edge": -0.385,
+  "level": "light",
+  "key": "munich|2026-12-04",
+  "tier": "test"
+ },
+ {
+  "city": "sf",
+  "date": "2026-12-04",
+  "mu": 15.39,
+  "sigma": 1.14,
+  "sd": 0.87,
+  "n": 18,
+  "first": "2026-12-02T21:05+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "58–59°F",
+  "labels": [
+   "56–57°F",
+   "58–59°F",
+   "60–61°F"
+  ],
+  "lo": 13.056,
+  "hi": 16.389,
+  "price": 1.03,
+  "pm": 0.862,
+  "pm_model": 0.79,
+  "edge": -0.168,
+  "level": "light",
+  "key": "sf|2026-12-04",
   "tier": "test"
  }
 ]
