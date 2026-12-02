@@ -1602,7 +1602,9 @@
     "13°C",
     "14°C"
    ],
-   "alerts": {}
+   "alerts": {
+    "sell": "2026-12-02T06:08+00:00"
+   }
   },
   "hongkong|2026-12-02": {
    "city": "hongkong",
@@ -1618,7 +1620,9 @@
     "24°C",
     "25°C",
     "26°C"
-   ]
+   ],
+   "done": true,
+   "hit": false
   },
   "shenzhen|2026-12-02": {
    "city": "shenzhen",
@@ -2212,6 +2216,12 @@
    "week": "2026-W49",
    "hit": true,
    "price": 0.741
+  },
+  {
+   "date": "2026-12-02",
+   "week": "2026-W49",
+   "hit": false,
+   "price": 0.72
   }
  ],
  "last_summary": "2026-W48",
