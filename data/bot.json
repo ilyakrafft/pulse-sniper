@@ -1604,7 +1604,9 @@
    ],
    "alerts": {
     "sell": "2026-12-02T06:08+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
   },
   "hongkong|2026-12-02": {
    "city": "hongkong",
@@ -1660,7 +1662,9 @@
     "28°C",
     "29°C"
    ],
-   "alerts": {}
+   "alerts": {},
+   "done": true,
+   "hit": true
   },
   "nyc|2026-12-03": {
    "city": "nyc",
@@ -2230,6 +2234,18 @@
    "week": "2026-W49",
    "hit": true,
    "price": 0.71
+  },
+  {
+   "date": "2026-12-02",
+   "week": "2026-W49",
+   "hit": true,
+   "price": 0.704
+  },
+  {
+   "date": "2026-12-02",
+   "week": "2026-W49",
+   "hit": true,
+   "price": 0.712
   }
  ],
  "last_summary": "2026-W48",
