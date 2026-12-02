@@ -8429,13 +8429,13 @@
   "key": "london|2026-12-02",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-london-on-december-2-2026",
   "live": {
-   "t": "2026-12-02T01:14+00:00",
-   "pm": 0.702,
-   "val": 0.84,
+   "t": "2026-12-02T03:54+00:00",
+   "pm": 0.712,
+   "val": 0.833,
    "state": "hold",
    "temp": 13,
    "max": 13,
-   "hour": 1.2
+   "hour": 3.9
   },
   "alerts": {}
  },
@@ -8647,15 +8647,17 @@
   "key": "shenzhen|2026-12-02",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-shenzhen-on-december-2-2026",
   "live": {
-   "t": "2026-12-02T01:14+00:00",
-   "pm": 0.78,
-   "val": 0.698,
-   "state": "hold",
-   "temp": 24,
-   "max": 24,
-   "hour": 9.2
+   "t": "2026-12-02T03:54+00:00",
+   "pm": 0.865,
+   "val": 0.98,
+   "state": "sell",
+   "temp": 27,
+   "max": 27,
+   "hour": 11.9
   },
-  "alerts": {}
+  "alerts": {
+   "sell": "2026-12-02T03:54+00:00"
+  }
  },
  {
   "city": "jeddah",
@@ -8761,13 +8763,13 @@
   "key": "jeddah|2026-12-02",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-jeddah-on-december-2-2026",
   "live": {
-   "t": "2026-12-02T01:14+00:00",
-   "pm": 0.736,
-   "val": 0.481,
+   "t": "2026-12-02T03:54+00:00",
+   "pm": 0.739,
+   "val": 0.361,
    "state": "hold",
    "temp": 27,
    "max": 28,
-   "hour": 4.2
+   "hour": 6.9
   },
   "alerts": {}
  },
@@ -8874,5 +8876,109 @@
   "level": "light",
   "key": "nyc|2026-12-03",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-nyc-on-december-3-2026"
+ },
+ {
+  "city": "hongkong",
+  "date": "2026-12-03",
+  "mu": 27.53,
+  "sigma": 1.03,
+  "sd": 0.88,
+  "n": 17,
+  "st": null,
+  "liq": 36154.84,
+  "v24": 6550.26,
+  "dist": [
+   {
+    "l": "23°C и ниже",
+    "m": 0.0,
+    "p": 0.005
+   },
+   {
+    "l": "24°C",
+    "m": 0.002,
+    "p": 0.006
+   },
+   {
+    "l": "25°C",
+    "m": 0.023,
+    "p": 0.012
+   },
+   {
+    "l": "26°C",
+    "m": 0.134,
+    "p": 0.04
+   },
+   {
+    "l": "27°C",
+    "m": 0.33,
+    "p": 0.175
+   },
+   {
+    "l": "28°C",
+    "m": 0.339,
+    "p": 0.485
+   },
+   {
+    "l": "29°C",
+    "m": 0.145,
+    "p": 0.255
+   },
+   {
+    "l": "30°C",
+    "m": 0.026,
+    "p": 0.079
+   },
+   {
+    "l": "31°C",
+    "m": 0.002,
+    "p": 0.013
+   },
+   {
+    "l": "32°C",
+    "m": 0.0,
+    "p": 0.004
+   },
+   {
+    "l": "33°C и выше",
+    "m": 0.0,
+    "p": 0.009
+   }
+  ],
+  "first": "2026-12-02T03:54+00:00",
+  "status": "open",
+  "until": "2026-12-03T08:00+00:00",
+  "kind": "corr",
+  "label": "27°C",
+  "labels": [
+   "26°C",
+   "27°C",
+   "28°C"
+  ],
+  "lo": 25.5,
+  "hi": 28.5,
+  "legs": [
+   {
+    "l": "26°C",
+    "price": 0.05,
+    "pm": 0.134
+   },
+   {
+    "l": "27°C",
+    "price": 0.2,
+    "pm": 0.33
+   },
+   {
+    "l": "28°C",
+    "price": 0.51,
+    "pm": 0.339
+   }
+  ],
+  "price": 0.76,
+  "pm": 0.762,
+  "pm_model": 0.803,
+  "edge": 0.002,
+  "level": "light",
+  "key": "hongkong|2026-12-03",
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-hong-kong-on-december-3-2026"
  }
 ]
