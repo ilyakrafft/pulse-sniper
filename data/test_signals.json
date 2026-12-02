@@ -13979,7 +13979,7 @@
   "sd": 0.81,
   "n": 19,
   "first": "2026-11-29T05:59+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "14°C",
   "labels": [
@@ -13995,7 +13995,9 @@
   "edge": -0.237,
   "level": "light",
   "key": "london|2026-12-01",
-  "tier": "test"
+  "tier": "test",
+  "win": "13°C",
+  "hit": true
  },
  {
   "city": "paris",
@@ -15231,7 +15233,7 @@
   "sd": 1.32,
   "n": 16,
   "first": "2026-11-30T12:04+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "18°C",
   "labels": [
@@ -15247,7 +15249,9 @@
   "edge": -0.136,
   "level": "light",
   "key": "telaviv|2026-12-02",
-  "tier": "test"
+  "tier": "test",
+  "win": "19°C",
+  "hit": true
  },
  {
   "city": "hongkong",

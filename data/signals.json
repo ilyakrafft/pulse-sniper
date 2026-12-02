@@ -8427,7 +8427,17 @@
   "edge": 0.024,
   "level": "light",
   "key": "london|2026-12-02",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-london-on-december-2-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-london-on-december-2-2026",
+  "live": {
+   "t": "2026-12-02T01:14+00:00",
+   "pm": 0.702,
+   "val": 0.84,
+   "state": "hold",
+   "temp": 13,
+   "max": 13,
+   "hour": 1.2
+  },
+  "alerts": {}
  },
  {
   "city": "hongkong",
@@ -8637,13 +8647,13 @@
   "key": "shenzhen|2026-12-02",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-shenzhen-on-december-2-2026",
   "live": {
-   "t": "2026-12-01T23:19+00:00",
-   "pm": 0.793,
-   "val": 0.588,
+   "t": "2026-12-02T01:14+00:00",
+   "pm": 0.78,
+   "val": 0.698,
    "state": "hold",
-   "temp": 21,
-   "max": 22,
-   "hour": 7.3
+   "temp": 24,
+   "max": 24,
+   "hour": 9.2
   },
   "alerts": {}
  },
@@ -8751,13 +8761,13 @@
   "key": "jeddah|2026-12-02",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-jeddah-on-december-2-2026",
   "live": {
-   "t": "2026-12-01T23:19+00:00",
-   "pm": 0.768,
-   "val": 0.441,
+   "t": "2026-12-02T01:14+00:00",
+   "pm": 0.736,
+   "val": 0.481,
    "state": "hold",
-   "temp": 28,
+   "temp": 27,
    "max": 28,
-   "hour": 2.3
+   "hour": 4.2
   },
   "alerts": {}
  },
