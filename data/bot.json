@@ -1641,7 +1641,9 @@
    ],
    "alerts": {
     "sell": "2026-12-02T03:54+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
   },
   "jeddah|2026-12-02": {
    "city": "jeddah",
@@ -2222,6 +2224,12 @@
    "week": "2026-W49",
    "hit": false,
    "price": 0.72
+  },
+  {
+   "date": "2026-12-02",
+   "week": "2026-W49",
+   "hit": true,
+   "price": 0.71
   }
  ],
  "last_summary": "2026-W48",

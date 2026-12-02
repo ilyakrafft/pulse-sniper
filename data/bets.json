@@ -1297,5 +1297,22 @@
    "25°C",
    "26°C"
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "city": "shenzhen",
+  "label": "28°C",
+  "win": "28°C",
+  "hit": true,
+  "price": 0.71,
+  "pm": 0.715,
+  "edge": 0.005,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "27°C",
+   "28°C",
+   "29°C"
+  ]
  }
 ]
