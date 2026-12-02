@@ -1,39 +1,39 @@
 {
- "updated": "2026-12-02T13:15+00:00",
+ "updated": "2026-12-02T15:25+00:00",
  "cats": {
   "politics": [
    {
     "title": "Next French Presidential Election",
     "slug": "next-french-presidential-election",
     "end": "2027-04-19T03:59:00Z",
-    "vol24": 1746764,
+    "vol24": 1713337,
     "n": 128,
     "q": "David Lisnard",
-    "yes": 0.267
+    "yes": 0.268
    },
    {
     "title": "Prime Minister of Israel after the next election?",
     "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
     "end": "2026-10-28T03:59:00Z",
-    "vol24": 776938,
+    "vol24": 782613,
     "n": 28,
     "q": "Benjamin Netanyahu",
-    "yes": 0.127
+    "yes": 0.086
    },
    {
     "title": "Next Senate Majority Leader?",
     "slug": "next-senate-majority-leader-485",
     "end": "2026-11-04T04:59:00Z",
-    "vol24": 513351,
+    "vol24": 483180,
     "n": 63,
     "q": "Chuck Schumer",
-    "yes": 0.986
+    "yes": 0.985
    },
    {
     "title": "Next Prime Minister of Serbia?",
     "slug": "next-prime-minister-of-serbia-20260629223938642",
     "end": "2028-07-01T03:59:00Z",
-    "vol24": 313934,
+    "vol24": 306925,
     "n": 53,
     "q": "Aleksandar Vučić",
     "yes": 0.011
@@ -42,16 +42,16 @@
     "title": "Elon Musk # tweets November 30 - December 2, 2026?",
     "slug": "elon-musk-of-tweets-november-30-december-2-2026",
     "end": "2026-12-02T17:00:00Z",
-    "vol24": 272968,
+    "vol24": 288457,
     "n": 9,
-    "q": "40-64",
-    "yes": 0.345
+    "q": "90-114",
+    "yes": 0.004
    },
    {
     "title": "Elon Musk # tweets November 27 - December 4, 2026?",
     "slug": "elon-musk-of-tweets-november-27-december-4-2026",
     "end": "2026-12-04T17:00:00Z",
-    "vol24": 236062,
+    "vol24": 235184,
     "n": 17,
     "q": "260-279",
     "yes": 0.002
@@ -60,16 +60,16 @@
     "title": "US announces end of Iranian blockade by...?",
     "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
     "end": "2027-04-01T03:59:00Z",
-    "vol24": 226265,
+    "vol24": 228386,
     "n": 5,
     "q": "December 31",
-    "yes": 0.078
+    "yes": 0.077
    },
    {
     "title": "Democratic Presidential Nominee 2028",
     "slug": "democratic-presidential-nominee-2028",
     "end": "2028-11-08T04:59:00Z",
-    "vol24": 222275,
+    "vol24": 217203,
     "n": 128,
     "q": "Oprah Winfrey",
     "yes": 0.001
@@ -78,16 +78,16 @@
     "title": "Kim Jong Un visits China by...?",
     "slug": "kim-jong-un-visits-china-by",
     "end": "2027-02-01T04:59:00Z",
-    "vol24": 211686,
+    "vol24": 199931,
     "n": 3,
     "q": "December 31",
-    "yes": 0.034
+    "yes": 0.032
    },
    {
     "title": "Republican Presidential Nominee 2028",
     "slug": "republican-presidential-nominee-2028",
     "end": "2028-11-08T04:59:00Z",
-    "vol24": 171042,
+    "vol24": 187398,
     "n": 128,
     "q": "Byron Donalds",
     "yes": 0.004
@@ -95,120 +95,120 @@
   ],
   "sports": [
    {
-    "title": "Counter-Strike: Vitality vs G2 (BO3) - PGL Major Singapore Stage 3",
-    "slug": "cs2-vit-g2-2026-12-01",
-    "end": "2026-12-02T15:30:00Z",
-    "vol24": 3912699,
-    "n": 1,
-    "q": "Map 1 Rounds Handicap: Vitality (-6.5) vs G2 (+6.5)",
-    "yes": 1.0
-   },
-   {
-    "title": "Counter-Strike: Legacy vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
-    "slug": "cs2-lgc-navi-2026-12-02",
-    "end": "2026-12-02T15:30:00Z",
-    "vol24": 2895432,
-    "n": 1,
-    "q": "Map 1 Winner",
-    "yes": 0.001
-   },
-   {
     "title": "Counter-Strike: FURIA vs NIP (BO3) - PGL Major Singapore Stage 3",
     "slug": "cs2-furia-nip-2026-12-02",
     "end": "2026-12-02T19:00:00Z",
-    "vol24": 1850410,
-    "n": 14,
+    "vol24": 4241337,
+    "n": 22,
     "q": "Match Winner",
-    "yes": 0.815
-   },
-   {
-    "title": "Dota 2: Xtreme Gaming vs Team Nemesis (BO3) - DreamLeague Group Stage",
-    "slug": "dota2-xtreme-nem-2026-12-02",
-    "end": "2026-12-02T17:00:00Z",
-    "vol24": 1140061,
-    "n": 14,
-    "q": "Game 1 Winner",
-    "yes": 0.001
+    "yes": 1.0
    },
    {
     "title": "Counter-Strike: Aurora Gaming vs 1WIN (BO3) - PGL Major Singapore Stage 3",
     "slug": "cs2-aur1-1win-2026-12-02",
     "end": "2026-12-02T17:40:00Z",
-    "vol24": 1105672,
-    "n": 20,
+    "vol24": 2610530,
+    "n": 3,
+    "q": "O/U 2.5 Games",
+    "yes": 0.001
+   },
+   {
+    "title": "Dota 2: Xtreme Gaming vs Team Nemesis (BO3) - DreamLeague Group Stage",
+    "slug": "dota2-xtreme-nem-2026-12-02",
+    "end": "2026-12-02T17:00:00Z",
+    "vol24": 2368240,
+    "n": 12,
     "q": "Match Winner",
-    "yes": 0.485
+    "yes": 0.001
    },
    {
     "title": "Dota 2: LGD Gaming vs Team Resilience (BO3) - DreamLeague Group Stage",
     "slug": "dota2-lgd-tr7-2026-12-02",
     "end": "2026-12-02T17:00:00Z",
-    "vol24": 948048,
-    "n": 16,
+    "vol24": 1662304,
+    "n": 7,
     "q": "Game 2 Winner",
     "yes": 0.001
-   },
-   {
-    "title": "Trnava: Max Wiskandt vs Duncan Chan",
-    "slug": "atp-wiskand-chan-2026-12-02",
-    "end": "2026-12-09T09:00:00Z",
-    "vol24": 614477,
-    "n": 7,
-    "q": "Trnava: Max Wiskandt vs Duncan Chan",
-    "yes": 1.0
-   },
-   {
-    "title": "Dota 2: DO KONCA vs LEGION (BO3) - DreamLeague Group Stage",
-    "slug": "dota2-konca-legion1-2026-12-02",
-    "end": "2026-12-02T17:00:00Z",
-    "vol24": 507506,
-    "n": 17,
-    "q": "Game 2 Winner",
-    "yes": 1.0
    },
    {
     "title": "Dota 2: Team Yandex vs HULIGANI (BO3) - DreamLeague Group Stage",
     "slug": "dota2-ty-huliga-2026-12-02",
     "end": "2026-12-02T17:00:00Z",
-    "vol24": 410953,
-    "n": 17,
-    "q": "Game 1 Winner",
+    "vol24": 1000112,
+    "n": 15,
+    "q": "Game 2 Winner",
     "yes": 1.0
    },
    {
-    "title": "England Tour of Australia T20s: Australia vs England",
-    "slug": "crint-aus-gbr-2026-12-02",
-    "end": "2026-12-09T08:15:00Z",
-    "vol24": 374016,
-    "n": 1,
-    "q": "England Tour of Australia T20s: Australia vs England",
-    "yes": 1.0
+    "title": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
+    "slug": "dota2-gl-rise1-2026-12-02",
+    "end": "2026-12-02T20:30:00Z",
+    "vol24": 440807,
+    "n": 11,
+    "q": "Game 1 Winner",
+    "yes": 0.535
+   },
+   {
+    "title": "Angers: Jessika Ponchet vs Teodora Kostovic",
+    "slug": "wta-ponchet-kostovi-2026-12-02",
+    "end": "2026-12-09T09:00:00Z",
+    "vol24": 404091,
+    "n": 6,
+    "q": "Angers: Jessika Ponchet vs Teodora Kostovic",
+    "yes": 0.315
+   },
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "slug": "pgl-major-singapore-2026-winner-1793811600000",
+    "end": "2026-12-15T04:59:00Z",
+    "vol24": 361324,
+    "n": 22,
+    "q": "FURIA",
+    "yes": 0.175
+   },
+   {
+    "title": "Port FC vs. Kashima Antlers - More Markets",
+    "slug": "acle-por-kas-2026-12-02-more-markets",
+    "end": "2026-12-02T12:15:00Z",
+    "vol24": 347715,
+    "n": 46,
+    "q": "O/U 4.5",
+    "yes": 0.001
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "slug": "nba-2027-champion",
+    "end": "2027-07-01T03:59:00Z",
+    "vol24": 345563,
+    "n": 36,
+    "q": "Philadelphia 76ers",
+    "yes": 0.105
    }
   ],
   "crypto": [
    {
-    "title": "What price will Bitcoin hit in 2026?",
-    "slug": "what-price-will-bitcoin-hit-before-2027",
-    "end": "2027-01-01T05:00:00Z",
-    "vol24": 676517,
-    "n": 27,
-    "q": "↓ 45,000",
-    "yes": 0.083
-   },
-   {
     "title": "Bitcoin above ___ on December 2?",
     "slug": "bitcoin-above-on-december-2-2026",
     "end": "2026-12-02T17:00:00Z",
-    "vol24": 584946,
+    "vol24": 674443,
     "n": 11,
     "q": "58,000",
-    "yes": 0.957
+    "yes": 0.969
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "end": "2027-01-01T05:00:00Z",
+    "vol24": 640174,
+    "n": 27,
+    "q": "↓ 45,000",
+    "yes": 0.092
    },
    {
     "title": "What price will Bitcoin hit November 30-December 6?",
     "slug": "what-price-will-bitcoin-hit-november-30-december-6-2026",
     "end": "2026-12-07T05:00:00Z",
-    "vol24": 277647,
+    "vol24": 289684,
     "n": 14,
     "q": "↑ 70,000",
     "yes": 0.017
@@ -217,64 +217,64 @@
     "title": "What price will Bitcoin hit in December?",
     "slug": "what-price-will-bitcoin-hit-in-december-2026",
     "end": "2027-01-01T05:00:00Z",
-    "vol24": 226867,
+    "vol24": 219839,
     "n": 19,
     "q": "↑ 72,500",
-    "yes": 0.125
-   },
-   {
-    "title": "Ethereum above ___ on December 2?",
-    "slug": "ethereum-above-on-december-2-2026",
-    "end": "2026-12-02T17:00:00Z",
-    "vol24": 143758,
-    "n": 11,
-    "q": "1,600",
-    "yes": 0.975
-   },
-   {
-    "title": "Will the RSA-2048 challenge number be factored by...?",
-    "slug": "will-rsa-2048-be-factored-by",
-    "end": "2029-01-01T04:59:00Z",
-    "vol24": 132320,
-    "n": 4,
-    "q": "December 31, 2027",
-    "yes": 0.145
+    "yes": 0.115
    },
    {
     "title": "What price will Bitcoin hit on December 2?",
     "slug": "what-price-will-bitcoin-hit-on-december-2-2026",
     "end": "2026-12-03T05:00:00Z",
-    "vol24": 127733,
+    "vol24": 205202,
     "n": 15,
-    "q": "↓ 58,000",
-    "yes": 0.18
+    "q": "↓ 57,000",
+    "yes": 0.083
+   },
+   {
+    "title": "Ethereum above ___ on December 2?",
+    "slug": "ethereum-above-on-december-2-2026",
+    "end": "2026-12-02T17:00:00Z",
+    "vol24": 161811,
+    "n": 11,
+    "q": "1,600",
+    "yes": 0.986
    },
    {
     "title": "Bitcoin above ___ on December 3?",
     "slug": "bitcoin-above-on-december-3-2026",
     "end": "2026-12-03T17:00:00Z",
-    "vol24": 127570,
+    "vol24": 126680,
     "n": 11,
     "q": "56,000",
-    "yes": 0.976
-   },
-   {
-    "title": "What price will Ethereum hit in 2026?",
-    "slug": "what-price-will-ethereum-hit-before-2027",
-    "end": "2027-01-01T05:00:00Z",
-    "vol24": 104144,
-    "n": 19,
-    "q": "↓ 1,500",
-    "yes": 0.454
+    "yes": 0.961
    },
    {
     "title": "Bitcoin price on December 2?",
     "slug": "bitcoin-price-on-december-2-2026",
     "end": "2026-12-02T17:00:00Z",
-    "vol24": 81717,
+    "vol24": 97557,
     "n": 11,
     "q": "56,000-58,000",
-    "yes": 0.035
+    "yes": 0.024
+   },
+   {
+    "title": "What price will Ethereum hit in 2026?",
+    "slug": "what-price-will-ethereum-hit-before-2027",
+    "end": "2027-01-01T05:00:00Z",
+    "vol24": 95137,
+    "n": 19,
+    "q": "↓ 1,500",
+    "yes": 0.487
+   },
+   {
+    "title": "Will the RSA-2048 challenge number be factored by...?",
+    "slug": "will-rsa-2048-be-factored-by",
+    "end": "2029-01-01T04:59:00Z",
+    "vol24": 91358,
+    "n": 4,
+    "q": "December 31, 2027",
+    "yes": 0.145
    }
   ],
   "economy": [
@@ -282,46 +282,55 @@
     "title": "Fed Decision in December?",
     "slug": "fed-decision-in-december-20260729232808632",
     "end": "2026-12-10T04:59:00Z",
-    "vol24": 6574506,
+    "vol24": 6943137,
     "n": 5,
     "q": "No change",
-    "yes": 0.013
+    "yes": 0.011
    },
    {
     "title": "Fed Decision in January?",
     "slug": "fed-decision-in-january-20260729233815502",
     "end": "2027-01-28T04:59:00Z",
-    "vol24": 272322,
+    "vol24": 410126,
     "n": 5,
     "q": "25 bps increase",
-    "yes": 0.595
+    "yes": 0.635
    },
    {
     "title": "Another Fed rate hike in 2026?",
     "slug": "another-fed-rate-hike-in-2026",
     "end": "2026-12-10T04:59:00Z",
-    "vol24": 167186,
+    "vol24": 139815,
     "n": 1,
     "q": "Another Fed rate hike in 2026?",
     "yes": 0.983
    },
    {
+    "title": "Largest Company end of December 2026?",
+    "slug": "largest-company-end-of-december-2026",
+    "end": "2027-01-01T04:59:00Z",
+    "vol24": 117923,
+    "n": 28,
+    "q": "NVIDIA",
+    "yes": 0.053
+   },
+   {
     "title": "Which AI companies get a credit downgrade before 2028?",
     "slug": "which-ai-companies-get-a-credit-downgrade-before-2028",
     "end": "2028-01-01T04:59:00Z",
-    "vol24": 116701,
+    "vol24": 115930,
     "n": 16,
     "q": "Intel",
     "yes": 0.215
    },
    {
-    "title": "Largest Company end of December 2026?",
-    "slug": "largest-company-end-of-december-2026",
-    "end": "2027-01-01T04:59:00Z",
-    "vol24": 104153,
-    "n": 28,
-    "q": "NVIDIA",
-    "yes": 0.067
+    "title": "Fed Decision in March?",
+    "slug": "fed-decision-in-march-2027",
+    "end": "2027-03-18T03:59:00Z",
+    "vol24": 87269,
+    "n": 5,
+    "q": "25 bps increase",
+    "yes": 0.615
    },
    {
     "title": "Strait of Hormuz traffic returns to normal by...?",
@@ -336,7 +345,7 @@
     "title": "Strait of Hormuz traffic returns to normal by December 31?",
     "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
     "end": "2027-01-01T04:59:00Z",
-    "vol24": 47869,
+    "vol24": 47565,
     "n": 2,
     "q": "Strait of Hormuz traffic returns to normal by December 31?",
     "yes": 0.018
@@ -345,120 +354,111 @@
     "title": "How many Fed rate cuts in 2026?",
     "slug": "how-many-fed-rate-cuts-in-2026",
     "end": "2027-01-01T04:59:00Z",
-    "vol24": 44037,
+    "vol24": 45456,
     "n": 13,
     "q": "0 (0 bps)",
-    "yes": 0.991
+    "yes": 0.992
    },
    {
-    "title": "Fed decisions (Sep–Dec)",
-    "slug": "fed-decisions-sepdec",
-    "end": "2026-12-09T23:59:00Z",
-    "vol24": 25904,
-    "n": 3,
-    "q": "Hike–Pause–Pause",
-    "yes": 0.011
-   },
-   {
-    "title": "How many jobs added in November?",
-    "slug": "how-many-jobs-added-in-november-2026",
-    "end": "2026-12-04T13:30:00Z",
-    "vol24": 20112,
-    "n": 7,
-    "q": "75k to 100k",
-    "yes": 0.205
+    "title": "Fed rate cut by...?",
+    "slug": "fed-rate-cut-by-629",
+    "end": "2028-01-29T04:59:00Z",
+    "vol24": 20751,
+    "n": 6,
+    "q": "December 2026 Meeting",
+    "yes": 0.004
    }
   ],
   "esports": [
    {
-    "title": "Counter-Strike: Vitality vs G2 (BO3) - PGL Major Singapore Stage 3",
-    "slug": "cs2-vit-g2-2026-12-01",
-    "end": "2026-12-02T15:30:00Z",
-    "vol24": 3912699,
-    "n": 1,
-    "q": "Map 1 Rounds Handicap: Vitality (-6.5) vs G2 (+6.5)",
-    "yes": 1.0
-   },
-   {
-    "title": "Counter-Strike: Legacy vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
-    "slug": "cs2-lgc-navi-2026-12-02",
-    "end": "2026-12-02T15:30:00Z",
-    "vol24": 2895432,
-    "n": 1,
-    "q": "Map 1 Winner",
-    "yes": 0.001
-   },
-   {
     "title": "Counter-Strike: FURIA vs NIP (BO3) - PGL Major Singapore Stage 3",
     "slug": "cs2-furia-nip-2026-12-02",
     "end": "2026-12-02T19:00:00Z",
-    "vol24": 1850410,
-    "n": 14,
+    "vol24": 4241337,
+    "n": 22,
     "q": "Match Winner",
-    "yes": 0.815
-   },
-   {
-    "title": "Dota 2: Xtreme Gaming vs Team Nemesis (BO3) - DreamLeague Group Stage",
-    "slug": "dota2-xtreme-nem-2026-12-02",
-    "end": "2026-12-02T17:00:00Z",
-    "vol24": 1140061,
-    "n": 14,
-    "q": "Game 1 Winner",
-    "yes": 0.001
+    "yes": 1.0
    },
    {
     "title": "Counter-Strike: Aurora Gaming vs 1WIN (BO3) - PGL Major Singapore Stage 3",
     "slug": "cs2-aur1-1win-2026-12-02",
     "end": "2026-12-02T17:40:00Z",
-    "vol24": 1105672,
-    "n": 20,
+    "vol24": 2610530,
+    "n": 3,
+    "q": "O/U 2.5 Games",
+    "yes": 0.001
+   },
+   {
+    "title": "Dota 2: Xtreme Gaming vs Team Nemesis (BO3) - DreamLeague Group Stage",
+    "slug": "dota2-xtreme-nem-2026-12-02",
+    "end": "2026-12-02T17:00:00Z",
+    "vol24": 2368240,
+    "n": 12,
     "q": "Match Winner",
-    "yes": 0.485
+    "yes": 0.001
    },
    {
     "title": "Dota 2: LGD Gaming vs Team Resilience (BO3) - DreamLeague Group Stage",
     "slug": "dota2-lgd-tr7-2026-12-02",
     "end": "2026-12-02T17:00:00Z",
-    "vol24": 948048,
-    "n": 16,
+    "vol24": 1662304,
+    "n": 7,
     "q": "Game 2 Winner",
     "yes": 0.001
-   },
-   {
-    "title": "Dota 2: DO KONCA vs LEGION (BO3) - DreamLeague Group Stage",
-    "slug": "dota2-konca-legion1-2026-12-02",
-    "end": "2026-12-02T17:00:00Z",
-    "vol24": 507506,
-    "n": 17,
-    "q": "Game 2 Winner",
-    "yes": 1.0
    },
    {
     "title": "Dota 2: Team Yandex vs HULIGANI (BO3) - DreamLeague Group Stage",
     "slug": "dota2-ty-huliga-2026-12-02",
     "end": "2026-12-02T17:00:00Z",
-    "vol24": 410953,
-    "n": 17,
-    "q": "Game 1 Winner",
+    "vol24": 1000112,
+    "n": 15,
+    "q": "Game 2 Winner",
     "yes": 1.0
+   },
+   {
+    "title": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
+    "slug": "dota2-gl-rise1-2026-12-02",
+    "end": "2026-12-02T20:30:00Z",
+    "vol24": 440807,
+    "n": 11,
+    "q": "Game 1 Winner",
+    "yes": 0.535
    },
    {
     "title": "PGL Major Singapore 2026: Winner",
     "slug": "pgl-major-singapore-2026-winner-1793811600000",
     "end": "2026-12-15T04:59:00Z",
-    "vol24": 357515,
+    "vol24": 361324,
     "n": 22,
     "q": "FURIA",
-    "yes": 0.14
+    "yes": 0.175
    },
    {
-    "title": "Counter-Strike: Inner Circle Esports vs Nexus (BO3) - ROG Journey Group C",
-    "slug": "cs2-ice-nxs1-2026-12-02",
-    "end": "2026-12-02T17:00:00Z",
-    "vol24": 235473,
-    "n": 4,
+    "title": "Dota 2: 1win vs Froglings (BO3) - DreamLeague Group Stage",
+    "slug": "dota2-1win-frogli-2026-12-02",
+    "end": "2026-12-02T20:30:00Z",
+    "vol24": 209998,
+    "n": 14,
+    "q": "Game 1 Winner",
+    "yes": 0.805
+   },
+   {
+    "title": "Counter-Strike: Johnny Speeds vs BakS eSports (BO3) - CCT Europe Group Stage",
+    "slug": "cs2-js1-baks-2026-12-02",
+    "end": "2026-12-02T18:25:00Z",
+    "vol24": 132579,
+    "n": 6,
     "q": "Match Winner",
-    "yes": 0.575
+    "yes": 1.0
+   },
+   {
+    "title": "Dota 2: Team Spirit vs Inner Circle (BO3) - DreamLeague Group Stage",
+    "slug": "dota2-ts8-ic-2026-12-02",
+    "end": "2026-12-02T20:40:00Z",
+    "vol24": 126840,
+    "n": 12,
+    "q": "Game 1 Winner",
+    "yes": 0.935
    }
   ]
  }
