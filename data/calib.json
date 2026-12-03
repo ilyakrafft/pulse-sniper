@@ -1,24 +1,6 @@
 {
  "nyc": [
   {
-   "d": "2026-10-04",
-   "mu": 16.81,
-   "sd": 0.53,
-   "a": 16.944444444444443,
-   "m": {
-    "ecmwf_ifs025": 16.3,
-    "ecmwf_aifs025_single": 16.5,
-    "icon_seamless": 16.5,
-    "gfs_seamless": 16.7,
-    "ukmo_seamless": 17.7,
-    "gem_seamless": 17.6,
-    "jma_seamless": 17.4,
-    "cma_grapes_global": 16.2,
-    "ecmwf_ifs": 16.6
-   },
-   "bf": 1
-  },
-  {
    "d": "2026-10-05",
    "mu": 21.09,
    "sd": 0.37,
@@ -1267,6 +1249,35 @@
     "gem_hrdps_continental": 10.3,
     "gem_regional": 10.2,
     "ens": 9.1
+   }
+  },
+  {
+   "d": "2026-12-03",
+   "mu": 11.5,
+   "sd": 0.76,
+   "a": 13.61,
+   "m": {
+    "ecmwf_ifs025": 10.7,
+    "ecmwf_aifs025_single": 11.5,
+    "icon_seamless": 11.4,
+    "gfs_seamless": 11.4,
+    "ukmo_seamless": 10.7,
+    "meteofrance_seamless": 9.5,
+    "gem_seamless": 12.5,
+    "jma_seamless": 11.7,
+    "cma_grapes_global": 10.5,
+    "ecmwf_ifs": 11.1,
+    "icon_global": 11.4,
+    "gfs_global": 11.8,
+    "gem_global": 12.0,
+    "ukmo_global_deterministic_10km": 10.7,
+    "meteofrance_arpege_world": 9.5,
+    "jma_gsm": 11.7,
+    "gfs_hrrr": 11.4,
+    "ncep_nbm_conus": 12.5,
+    "gem_hrdps_continental": 12.5,
+    "gem_regional": 12.4,
+    "ens": 11.6
    }
   }
  ],
@@ -2530,24 +2541,6 @@
  ],
  "la": [
   {
-   "d": "2026-10-03",
-   "mu": 37.89,
-   "sd": 1.36,
-   "a": 38.05555555555556,
-   "m": {
-    "ecmwf_ifs025": 40.1,
-    "ecmwf_aifs025_single": 37.3,
-    "icon_seamless": 37.9,
-    "gfs_seamless": 38.7,
-    "ukmo_seamless": 36.2,
-    "gem_seamless": 38.0,
-    "jma_seamless": 35.9,
-    "cma_grapes_global": 35.0,
-    "ecmwf_ifs": 37.3
-   },
-   "bf": 1
-  },
-  {
    "d": "2026-10-04",
    "mu": 38.07,
    "sd": 0.82,
@@ -3783,6 +3776,33 @@
     "ncep_nbm_conus": 20.0,
     "gem_regional": 18.2,
     "ens": 19.8
+   }
+  },
+  {
+   "d": "2026-12-03",
+   "mu": 18.31,
+   "sd": 0.95,
+   "a": 21.39,
+   "m": {
+    "ecmwf_ifs025": 18.6,
+    "ecmwf_aifs025_single": 17.7,
+    "icon_seamless": 19.8,
+    "gfs_seamless": 17.3,
+    "ukmo_seamless": 19.3,
+    "meteofrance_seamless": 18.1,
+    "gem_seamless": 16.9,
+    "jma_seamless": 17.8,
+    "ecmwf_ifs": 18.7,
+    "icon_global": 19.8,
+    "gfs_global": 18.8,
+    "gem_global": 17.5,
+    "ukmo_global_deterministic_10km": 19.3,
+    "meteofrance_arpege_world": 18.1,
+    "jma_gsm": 17.8,
+    "gfs_hrrr": 17.3,
+    "ncep_nbm_conus": 19.3,
+    "gem_regional": 16.9,
+    "ens": 18.4
    }
   }
  ],

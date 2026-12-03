@@ -8853,7 +8853,7 @@
    }
   ],
   "first": "2026-12-01T12:49+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-03T21:00+00:00",
   "kind": "corr",
   "label": "54–55°F",
@@ -8889,17 +8889,19 @@
   "key": "nyc|2026-12-03",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-nyc-on-december-3-2026",
   "live": {
-   "t": "2026-12-03T19:00+00:00",
-   "pm": 0.886,
-   "val": 0.932,
+   "t": "2026-12-03T21:05+00:00",
+   "pm": 0.931,
+   "val": 0.989,
    "state": "sell",
-   "temp": 13.3,
+   "temp": 12.2,
    "max": 13.3,
-   "hour": 14.0
+   "hour": 16.1
   },
   "alerts": {
    "sell": "2026-12-03T06:22+00:00"
-  }
+  },
+  "win": "56–57°F",
+  "hit": true
  },
  {
   "city": "hongkong",
