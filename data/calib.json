@@ -18747,24 +18747,6 @@
  ],
  "madrid": [
   {
-   "d": "2026-10-04",
-   "mu": 22.75,
-   "sd": 0.85,
-   "a": 24.0,
-   "m": {
-    "ecmwf_ifs025": 22.5,
-    "ecmwf_aifs025_single": 21.0,
-    "icon_seamless": 22.4,
-    "gfs_seamless": 23.3,
-    "ukmo_seamless": 23.5,
-    "gem_seamless": 24.2,
-    "jma_seamless": 22.1,
-    "cma_grapes_global": 23.1,
-    "ecmwf_ifs": 22.2
-   },
-   "bf": 1
-  },
-  {
    "d": "2026-10-05",
    "mu": 24.26,
    "sd": 0.83,
@@ -19991,27 +19973,36 @@
     "meteofrance_arpege_europe": 11.3,
     "ens": 10.8
    }
+  },
+  {
+   "d": "2026-12-03",
+   "mu": 10.31,
+   "sd": 1.07,
+   "a": 10.0,
+   "m": {
+    "ecmwf_ifs025": 10.4,
+    "ecmwf_aifs025_single": 8.6,
+    "icon_seamless": 9.5,
+    "gfs_seamless": 12.6,
+    "ukmo_seamless": 10.6,
+    "meteofrance_seamless": 9.9,
+    "gem_seamless": 9.2,
+    "jma_seamless": 10.6,
+    "cma_grapes_global": 13.2,
+    "ecmwf_ifs": 10.1,
+    "icon_global": 10.0,
+    "gfs_global": 12.6,
+    "gem_global": 9.2,
+    "ukmo_global_deterministic_10km": 10.6,
+    "meteofrance_arpege_world": 10.6,
+    "jma_gsm": 10.6,
+    "icon_eu": 9.5,
+    "meteofrance_arpege_europe": 10.1,
+    "ens": 10.7
+   }
   }
  ],
  "milan": [
-  {
-   "d": "2026-10-04",
-   "mu": 23.64,
-   "sd": 0.65,
-   "a": 25.0,
-   "m": {
-    "ecmwf_ifs025": 23.8,
-    "ecmwf_aifs025_single": 23.0,
-    "icon_seamless": 23.5,
-    "gfs_seamless": 24.7,
-    "ukmo_seamless": 23.1,
-    "gem_seamless": 24.3,
-    "jma_seamless": 23.6,
-    "cma_grapes_global": 21.7,
-    "ecmwf_ifs": 23.4
-   },
-   "bf": 1
-  },
   {
    "d": "2026-10-05",
    "mu": 23.75,
@@ -21293,6 +21284,36 @@
     "meteofrance_arpege_europe": 3.2,
     "italia_meteo_arpae_icon_2i": 6.1,
     "ens": 5.2
+   }
+  },
+  {
+   "d": "2026-12-03",
+   "mu": 6.65,
+   "sd": 2.13,
+   "a": 9.0,
+   "m": {
+    "ecmwf_ifs025": 8.7,
+    "ecmwf_aifs025_single": 5.9,
+    "icon_seamless": 8.0,
+    "gfs_seamless": 8.4,
+    "ukmo_seamless": 7.1,
+    "meteofrance_seamless": 8.6,
+    "gem_seamless": 4.8,
+    "jma_seamless": 8.3,
+    "cma_grapes_global": 7.0,
+    "ecmwf_ifs": 5.9,
+    "icon_global": 1.2,
+    "gfs_global": 8.4,
+    "gem_global": 4.8,
+    "ukmo_global_deterministic_10km": 8.5,
+    "meteofrance_arpege_world": 7.3,
+    "jma_gsm": 8.3,
+    "icon_d2": 8.0,
+    "knmi_harmonie_arome_europe": 8.9,
+    "icon_eu": 1.2,
+    "meteofrance_arpege_europe": 4.3,
+    "italia_meteo_arpae_icon_2i": 5.7,
+    "ens": 5.9
    }
   }
  ],
