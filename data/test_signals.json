@@ -16219,7 +16219,7 @@
   "sd": 1.79,
   "n": 17,
   "first": "2026-12-01T10:15+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "24°C",
   "labels": [
@@ -16235,7 +16235,9 @@
   "edge": -0.371,
   "level": "light",
   "key": "lucknow|2026-12-03",
-  "tier": "test"
+  "tier": "test",
+  "win": "24°C",
+  "hit": true
  },
  {
   "city": "atlanta",
@@ -17719,6 +17721,58 @@
   "edge": -0.137,
   "level": "light",
   "key": "seattle|2026-12-04",
+  "tier": "test"
+ },
+ {
+  "city": "wuhan",
+  "date": "2026-12-05",
+  "mu": 25.85,
+  "sigma": 1.75,
+  "sd": 1.88,
+  "n": 13,
+  "first": "2026-12-03T11:56+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "26°C",
+  "labels": [
+   "25°C",
+   "26°C",
+   "27°C"
+  ],
+  "lo": 24.5,
+  "hi": 27.5,
+  "price": 1.01,
+  "pm": 0.677,
+  "pm_model": 0.608,
+  "edge": -0.333,
+  "level": "light",
+  "key": "wuhan|2026-12-05",
+  "tier": "test"
+ },
+ {
+  "city": "denver",
+  "date": "2026-12-04",
+  "mu": 8.58,
+  "sigma": 1.89,
+  "sd": 2.0,
+  "n": 15,
+  "first": "2026-12-03T11:56+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "48–49°F",
+  "labels": [
+   "46–47°F",
+   "48–49°F",
+   "50–51°F"
+  ],
+  "lo": 7.5,
+  "hi": 10.833,
+  "price": 0.85,
+  "pm": 0.621,
+  "pm_model": 0.601,
+  "edge": -0.229,
+  "level": "light",
+  "key": "denver|2026-12-04",
   "tier": "test"
  }
 ]
