@@ -1,171 +1,11 @@
 {
  "sent": {
-  "miami|2026-11-11": {
-   "city": "miami",
-   "date": "2026-11-11",
-   "label": "82–83°F",
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "nyc|2026-11-11": {
-   "city": "nyc",
-   "date": "2026-11-11",
-   "label": "60–61°F",
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "madrid|2026-11-11": {
-   "city": "madrid",
-   "date": "2026-11-11",
-   "label": "15°C",
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": true
-  },
-  "jeddah|2026-11-11": {
-   "city": "jeddah",
-   "date": "2026-11-11",
-   "label": "30°C",
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "tokyo|2026-11-11": {
-   "city": "tokyo",
-   "date": "2026-11-11",
-   "label": "13°C",
-   "pm": 0.334,
-   "price": 0.083,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "milan|2026-11-11": {
-   "city": "milan",
-   "date": "2026-11-11",
-   "label": "11°C",
-   "pm": 0.353,
-   "price": 0.14,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "telaviv|2026-11-11": {
-   "city": "telaviv",
-   "date": "2026-11-11",
-   "label": "22°C",
-   "pm": 0.334,
-   "price": 0.155,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": true
-  },
-  "helsinki|2026-11-11": {
-   "city": "helsinki",
-   "date": "2026-11-11",
-   "label": "6°C",
-   "pm": 0.385,
-   "price": 0.275,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "la|2026-11-11": {
-   "city": "la",
-   "date": "2026-11-11",
-   "label": "84–85°F",
-   "pm": 0.326,
-   "price": 0.19,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "dallas|2026-11-11": {
-   "city": "dallas",
-   "date": "2026-11-11",
-   "label": "76–77°F",
-   "pm": 0.314,
-   "price": 0.099,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "munich|2026-11-11": {
-   "city": "munich",
-   "date": "2026-11-11",
-   "label": "14°C",
-   "pm": 0.341,
-   "price": 0.195,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "london|2026-11-11": {
-   "city": "london",
-   "date": "2026-11-11",
-   "label": "9°C",
-   "pm": 0.351,
-   "price": 0.085,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "chongqing|2026-11-11": {
-   "city": "chongqing",
-   "date": "2026-11-11",
-   "label": "18°C",
-   "pm": 0.31,
-   "price": 0.205,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
   "jeddah|2026-11-12": {
    "city": "jeddah",
    "date": "2026-11-12",
    "label": "31°C",
    "pm": 0.307,
    "price": 0.071,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "sf|2026-11-11": {
-   "city": "sf",
-   "date": "2026-11-11",
-   "label": "68–69°F",
-   "pm": 0.308,
-   "price": 0.12,
    "to": [
     "12b3338af259"
    ],
@@ -190,42 +30,6 @@
    "label": "30°C",
    "pm": 0.31,
    "price": 0.135,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "moscow|2026-11-11": {
-   "city": "moscow",
-   "date": "2026-11-11",
-   "label": "4°C",
-   "pm": 0.334,
-   "price": 0.25,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "singapore|2026-11-11": {
-   "city": "singapore",
-   "date": "2026-11-11",
-   "label": "31°C",
-   "pm": 0.31,
-   "price": 0.185,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": true
-  },
-  "shenzhen|2026-11-11": {
-   "city": "shenzhen",
-   "date": "2026-11-11",
-   "label": "24°C",
-   "pm": 0.258,
-   "price": 0.18,
    "to": [
     "12b3338af259"
    ],
@@ -1712,7 +1516,8 @@
     "9°C",
     "10°C",
     "11°C"
-   ]
+   ],
+   "alerts": {}
   },
   "warsaw|2026-12-04": {
    "city": "warsaw",
@@ -1733,108 +1538,6 @@
  },
  "free_week": {},
  "log": [
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": true,
-   "price": 0.185
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.083
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.205
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.18
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.275
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.25
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": null
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": true,
-   "price": 0.155
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.195
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": true,
-   "price": null
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.14
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.085
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": null
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": null
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.19
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.099
-  },
-  {
-   "date": "2026-11-11",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.12
-  },
   {
    "date": "2026-11-12",
    "week": "2026-W46",

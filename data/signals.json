@@ -9095,7 +9095,17 @@
   "edge": 0.037,
   "level": "light",
   "key": "paris|2026-12-03",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-paris-on-december-3-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-paris-on-december-3-2026",
+  "live": {
+   "t": "2026-12-03T01:02+00:00",
+   "pm": 0.922,
+   "val": 0.625,
+   "state": "hold",
+   "temp": 6,
+   "max": 8,
+   "hour": 2.0
+  },
+  "alerts": {}
  },
  {
   "city": "warsaw",
