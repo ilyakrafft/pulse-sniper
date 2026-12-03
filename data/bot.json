@@ -1541,6 +1541,55 @@
     "1°C",
     "2°C"
    ]
+  },
+  "london|2026-12-04": {
+   "city": "london",
+   "date": "2026-12-04",
+   "label": "13°C",
+   "pm": 0.804,
+   "price": 0.79,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "12°C",
+    "13°C",
+    "14°C"
+   ]
+  },
+  "warsaw|2026-12-03": {
+   "city": "warsaw",
+   "date": "2026-12-03",
+   "label": "3°C",
+   "pm": 0.782,
+   "price": 0.778,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "2°C",
+    "3°C",
+    "4°C"
+   ],
+   "alerts": {}
+  },
+  "hongkong|2026-12-04": {
+   "city": "hongkong",
+   "date": "2026-12-04",
+   "label": "24°C",
+   "pm": 0.811,
+   "price": 0.81,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "23°C",
+    "24°C",
+    "25°C"
+   ]
   }
  },
  "free_week": {},
