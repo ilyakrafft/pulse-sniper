@@ -1348,5 +1348,22 @@
    "28°C",
    "29°C"
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "city": "hongkong",
+  "label": "27°C",
+  "win": "28°C",
+  "hit": true,
+  "price": 0.76,
+  "pm": 0.762,
+  "edge": 0.002,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "26°C",
+   "27°C",
+   "28°C"
+  ]
  }
 ]
