@@ -1577,7 +1577,9 @@
    ],
    "alerts": {
     "weak": "2026-12-03T14:13+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
   },
   "hongkong|2026-12-04": {
    "city": "hongkong",
@@ -2085,6 +2087,12 @@
    "week": "2026-W49",
    "hit": false,
    "price": 0.77
+  },
+  {
+   "date": "2026-12-03",
+   "week": "2026-W49",
+   "hit": true,
+   "price": 0.778
   }
  ],
  "last_summary": "2026-W48",

@@ -8889,13 +8889,13 @@
   "key": "nyc|2026-12-03",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-nyc-on-december-3-2026",
   "live": {
-   "t": "2026-12-03T16:45+00:00",
-   "pm": 0.939,
-   "val": 0.908,
+   "t": "2026-12-03T19:00+00:00",
+   "pm": 0.886,
+   "val": 0.932,
    "state": "sell",
-   "temp": 11.1,
-   "max": 11.1,
-   "hour": 11.8
+   "temp": 13.3,
+   "max": 13.3,
+   "hour": 14.0
   },
   "alerts": {
    "sell": "2026-12-03T06:22+00:00"
@@ -9402,7 +9402,7 @@
    }
   ],
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-03T15:00+00:00",
   "kind": "corr",
   "label": "3°C",
@@ -9438,17 +9438,20 @@
   "key": "warsaw|2026-12-03",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-december-3-2026",
   "live": {
-   "t": "2026-12-03T16:45+00:00",
-   "pm": 0.135,
-   "val": 0.694,
-   "state": "weak",
-   "temp": 1,
-   "max": 1,
-   "hour": 17.8
+   "t": "2026-12-03T19:00+00:00",
+   "pm": 0.878,
+   "val": 0.998,
+   "state": "sell",
+   "temp": 2,
+   "max": 2,
+   "hour": 20.0
   },
   "alerts": {
-   "weak": "2026-12-03T14:13+00:00"
-  }
+   "weak": "2026-12-03T14:13+00:00",
+   "sell": "2026-12-03T19:00+00:00"
+  },
+  "win": "2°C",
+  "hit": true
  },
  {
   "city": "hongkong",
