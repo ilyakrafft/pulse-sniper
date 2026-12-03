@@ -9661,7 +9661,17 @@
   "edge": 0.0,
   "level": "light",
   "key": "helsinki|2026-12-04",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-helsinki-on-december-4-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-helsinki-on-december-4-2026",
+  "live": {
+   "t": "2026-12-03T22:47+00:00",
+   "pm": 0.758,
+   "val": 0.846,
+   "state": "hold",
+   "temp": 2,
+   "max": 2,
+   "hour": 0.8
+  },
+  "alerts": {}
  },
  {
   "city": "telaviv",
@@ -9766,5 +9776,109 @@
   "level": "light",
   "key": "telaviv|2026-12-05",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-december-5-2026"
+ },
+ {
+  "city": "amsterdam",
+  "date": "2026-12-05",
+  "mu": 7.65,
+  "sigma": 1.03,
+  "sd": 0.87,
+  "n": 21,
+  "st": "EHAM",
+  "liq": 32948.67,
+  "v24": 4551.87,
+  "dist": [
+   {
+    "l": "1°C и ниже",
+    "m": 0.0,
+    "p": 0.002
+   },
+   {
+    "l": "2°C",
+    "m": 0.0,
+    "p": 0.002
+   },
+   {
+    "l": "3°C",
+    "m": 0.0,
+    "p": 0.002
+   },
+   {
+    "l": "4°C",
+    "m": 0.001,
+    "p": 0.004
+   },
+   {
+    "l": "5°C",
+    "m": 0.017,
+    "p": 0.021
+   },
+   {
+    "l": "6°C",
+    "m": 0.114,
+    "p": 0.185
+   },
+   {
+    "l": "7°C",
+    "m": 0.311,
+    "p": 0.46
+   },
+   {
+    "l": "8°C",
+    "m": 0.354,
+    "p": 0.255
+   },
+   {
+    "l": "9°C",
+    "m": 0.168,
+    "p": 0.038
+   },
+   {
+    "l": "10°C",
+    "m": 0.033,
+    "p": 0.003
+   },
+   {
+    "l": "11°C и выше",
+    "m": 0.003,
+    "p": 0.002
+   }
+  ],
+  "first": "2026-12-03T22:47+00:00",
+  "status": "open",
+  "until": "2026-12-05T15:00+00:00",
+  "kind": "corr",
+  "label": "8°C",
+  "labels": [
+   "7°C",
+   "8°C",
+   "9°C"
+  ],
+  "lo": 6.5,
+  "hi": 9.5,
+  "legs": [
+   {
+    "l": "7°C",
+    "price": 0.48,
+    "pm": 0.311
+   },
+   {
+    "l": "8°C",
+    "price": 0.27,
+    "pm": 0.354
+   },
+   {
+    "l": "9°C",
+    "price": 0.048,
+    "pm": 0.168
+   }
+  ],
+  "price": 0.798,
+  "pm": 0.801,
+  "pm_model": 0.832,
+  "edge": 0.003,
+  "level": "light",
+  "key": "amsterdam|2026-12-05",
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-amsterdam-on-december-5-2026"
  }
 ]
