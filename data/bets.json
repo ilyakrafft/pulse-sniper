@@ -1365,5 +1365,22 @@
    "27°C",
    "28°C"
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "city": "paris",
+  "label": "10°C",
+  "win": "12°C",
+  "hit": false,
+  "price": 0.77,
+  "pm": 0.807,
+  "edge": 0.037,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "9°C",
+   "10°C",
+   "11°C"
+  ]
  }
 ]

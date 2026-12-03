@@ -15603,7 +15603,7 @@
   "sd": 1.02,
   "n": 18,
   "first": "2026-12-01T07:23+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "10°C",
   "labels": [
@@ -15619,7 +15619,9 @@
   "edge": -0.098,
   "level": "light",
   "key": "london|2026-12-03",
-  "tier": "test"
+  "tier": "test",
+  "win": "11°C",
+  "hit": true
  },
  {
   "city": "busan",
@@ -15739,7 +15741,7 @@
   "sd": 1.05,
   "n": 17,
   "first": "2026-12-01T10:15+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "29°C",
   "labels": [
@@ -15755,7 +15757,9 @@
   "edge": -0.275,
   "level": "light",
   "key": "jeddah|2026-12-03",
-  "tier": "test"
+  "tier": "test",
+  "win": "30°C",
+  "hit": true
  },
  {
   "city": "paris",
@@ -15765,7 +15769,7 @@
   "sd": 0.88,
   "n": 19,
   "first": "2026-12-01T10:15+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "10°C",
   "labels": [
@@ -15781,7 +15785,9 @@
   "edge": -0.118,
   "level": "light",
   "key": "paris|2026-12-03",
-  "tier": "test"
+  "tier": "test",
+  "win": "12°C",
+  "hit": false
  },
  {
   "city": "telaviv",
@@ -15791,7 +15797,7 @@
   "sd": 1.23,
   "n": 17,
   "first": "2026-12-01T10:15+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "17°C",
   "labels": [
@@ -15807,7 +15813,9 @@
   "edge": -0.191,
   "level": "light",
   "key": "telaviv|2026-12-03",
-  "tier": "test"
+  "tier": "test",
+  "win": "17°C",
+  "hit": true
  },
  {
   "city": "amsterdam",
@@ -15817,7 +15825,7 @@
   "sd": 0.8,
   "n": 19,
   "first": "2026-12-01T10:15+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "9°C",
   "labels": [
@@ -15833,7 +15841,9 @@
   "edge": -0.219,
   "level": "light",
   "key": "amsterdam|2026-12-03",
-  "tier": "test"
+  "tier": "test",
+  "win": "9°C",
+  "hit": true
  },
  {
   "city": "munich",
@@ -15843,7 +15853,7 @@
   "sd": 1.97,
   "n": 19,
   "first": "2026-12-01T10:15+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "0°C",
   "labels": [
@@ -15859,7 +15869,9 @@
   "edge": -0.219,
   "level": "light",
   "key": "munich|2026-12-03",
-  "tier": "test"
+  "tier": "test",
+  "win": "-1°C",
+  "hit": true
  },
  {
   "city": "chongqing",
@@ -17773,6 +17785,32 @@
   "edge": -0.229,
   "level": "light",
   "key": "denver|2026-12-04",
+  "tier": "test"
+ },
+ {
+  "city": "la",
+  "date": "2026-12-05",
+  "mu": 18.44,
+  "sigma": 1.16,
+  "sd": 1.06,
+  "n": 18,
+  "first": "2026-12-03T14:13+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "66–67°F",
+  "labels": [
+   "64–65°F",
+   "66–67°F",
+   "68–69°F"
+  ],
+  "lo": 17.5,
+  "hi": 20.833,
+  "price": 1.02,
+  "pm": 0.83,
+  "pm_model": 0.77,
+  "edge": -0.19,
+  "level": "light",
+  "key": "la|2026-12-05",
   "tier": "test"
  }
 ]

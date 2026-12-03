@@ -1524,7 +1524,9 @@
    ],
    "alerts": {
     "sell": "2026-12-03T06:22+00:00"
-   }
+   },
+   "done": true,
+   "hit": false
   },
   "warsaw|2026-12-04": {
    "city": "warsaw",
@@ -1573,7 +1575,9 @@
     "3°C",
     "4°C"
    ],
-   "alerts": {}
+   "alerts": {
+    "weak": "2026-12-03T14:13+00:00"
+   }
   },
   "hongkong|2026-12-04": {
    "city": "hongkong",
@@ -2059,6 +2063,12 @@
    "week": "2026-W49",
    "hit": true,
    "price": 0.76
+  },
+  {
+   "date": "2026-12-03",
+   "week": "2026-W49",
+   "hit": false,
+   "price": 0.77
   }
  ],
  "last_summary": "2026-W48",
