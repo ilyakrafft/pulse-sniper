@@ -16723,7 +16723,7 @@
   "sd": 1.37,
   "n": 18,
   "first": "2026-12-02T09:07+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "58–59°F",
   "labels": [
@@ -16739,7 +16739,9 @@
   "edge": -0.195,
   "level": "light",
   "key": "chicago|2026-12-04",
-  "tier": "test"
+  "tier": "test",
+  "win": "56–57°F",
+  "hit": true
  },
  {
   "city": "seattle",
@@ -16945,7 +16947,7 @@
   "sd": 1.35,
   "n": 18,
   "first": "2026-12-02T14:10+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "64–65°F",
   "labels": [
@@ -16961,7 +16963,9 @@
   "edge": -0.236,
   "level": "light",
   "key": "la|2026-12-04",
-  "tier": "test"
+  "tier": "test",
+  "win": "64–65°F",
+  "hit": true
  },
  {
   "city": "warsaw",
@@ -17083,7 +17087,7 @@
   "sd": 0.87,
   "n": 18,
   "first": "2026-12-02T21:05+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "58–59°F",
   "labels": [
@@ -17099,7 +17103,9 @@
   "edge": -0.168,
   "level": "light",
   "key": "sf|2026-12-04",
-  "tier": "test"
+  "tier": "test",
+  "win": "58–59°F",
+  "hit": true
  },
  {
   "city": "moscow",

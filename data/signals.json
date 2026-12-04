@@ -9811,13 +9811,13 @@
   "key": "telaviv|2026-12-05",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-december-5-2026",
   "live": {
-   "t": "2026-12-04T22:29+00:00",
-   "pm": 0.865,
-   "val": 0.945,
+   "t": "2026-12-04T23:31+00:00",
+   "pm": 0.867,
+   "val": 0.955,
    "state": "sell",
    "temp": 14,
    "max": 14,
-   "hour": 0.5
+   "hour": 1.5
   },
   "alerts": {
    "sell": "2026-12-04T22:29+00:00"
@@ -9925,7 +9925,19 @@
   "edge": 0.003,
   "level": "light",
   "key": "amsterdam|2026-12-05",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-amsterdam-on-december-5-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-amsterdam-on-december-5-2026",
+  "live": {
+   "t": "2026-12-04T23:31+00:00",
+   "pm": 0.95,
+   "val": 0.925,
+   "state": "sell",
+   "temp": 6,
+   "max": 6,
+   "hour": 0.5
+  },
+  "alerts": {
+   "sell": "2026-12-04T23:31+00:00"
+  }
  },
  {
   "city": "warsaw",
@@ -10029,7 +10041,19 @@
   "edge": 0.01,
   "level": "light",
   "key": "warsaw|2026-12-05",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-december-5-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-december-5-2026",
+  "live": {
+   "t": "2026-12-04T23:31+00:00",
+   "pm": 0.941,
+   "val": 0.987,
+   "state": "sell",
+   "temp": 1,
+   "max": 1,
+   "hour": 0.5
+  },
+  "alerts": {
+   "sell": "2026-12-04T23:31+00:00"
+  }
  },
  {
   "city": "dallas",
