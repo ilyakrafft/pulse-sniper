@@ -1,41 +1,5 @@
 {
  "sent": {
-  "jeddah|2026-11-12": {
-   "city": "jeddah",
-   "date": "2026-11-12",
-   "label": "31°C",
-   "pm": 0.307,
-   "price": 0.071,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "amsterdam|2026-11-12": {
-   "city": "amsterdam",
-   "date": "2026-11-12",
-   "label": "9°C",
-   "pm": 0.308,
-   "price": 0.179,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "singapore|2026-11-12": {
-   "city": "singapore",
-   "date": "2026-11-12",
-   "label": "30°C",
-   "pm": 0.31,
-   "price": 0.135,
-   "to": [
-    "12b3338af259"
-   ],
-   "done": true,
-   "hit": false
-  },
   "london|2026-11-13": {
    "city": "london",
    "date": "2026-11-13",
@@ -52,78 +16,6 @@
     "7°C"
    ],
    "alerts": {},
-   "done": true,
-   "hit": false
-  },
-  "chongqing|2026-11-12": {
-   "city": "chongqing",
-   "date": "2026-11-12",
-   "label": "14°C",
-   "pm": 0.531,
-   "price": 0.432,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "13°C",
-    "14°C",
-    "15°C"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "dallas|2026-11-12": {
-   "city": "dallas",
-   "date": "2026-11-12",
-   "label": "74–75°F",
-   "pm": 0.473,
-   "price": 0.2,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "72–73°F",
-    "74–75°F",
-    "76–77°F"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "shenzhen|2026-11-12": {
-   "city": "shenzhen",
-   "date": "2026-11-12",
-   "label": "26°C",
-   "pm": 0.467,
-   "price": 0.39,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "25°C",
-    "26°C",
-    "27°C"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "helsinki|2026-11-12": {
-   "city": "helsinki",
-   "date": "2026-11-12",
-   "label": "5°C",
-   "pm": 0.552,
-   "price": 0.372,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "4°C",
-    "5°C",
-    "6°C"
-   ],
    "done": true,
    "hit": false
   },
@@ -1544,7 +1436,8 @@
     "0°C",
     "1°C",
     "2°C"
-   ]
+   ],
+   "alerts": {}
   },
   "london|2026-12-04": {
    "city": "london",
@@ -1560,7 +1453,10 @@
     "12°C",
     "13°C",
     "14°C"
-   ]
+   ],
+   "alerts": {
+    "sell": "2026-12-04T01:17+00:00"
+   }
   },
   "warsaw|2026-12-03": {
    "city": "warsaw",
@@ -1647,52 +1543,42 @@
     "8°C",
     "9°C"
    ]
+  },
+  "warsaw|2026-12-05": {
+   "city": "warsaw",
+   "date": "2026-12-05",
+   "label": "2°C",
+   "pm": 0.795,
+   "price": 0.785,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "1°C",
+    "2°C",
+    "3°C"
+   ]
+  },
+  "dallas|2026-12-05": {
+   "city": "dallas",
+   "date": "2026-12-05",
+   "label": "76–77°F",
+   "pm": 0.711,
+   "price": 0.71,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "74–75°F",
+    "76–77°F",
+    "78–79°F"
+   ]
   }
  },
  "free_week": {},
  "log": [
-  {
-   "date": "2026-11-12",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.432
-  },
-  {
-   "date": "2026-11-12",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.135
-  },
-  {
-   "date": "2026-11-12",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.39
-  },
-  {
-   "date": "2026-11-12",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.071
-  },
-  {
-   "date": "2026-11-12",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.372
-  },
-  {
-   "date": "2026-11-12",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.179
-  },
-  {
-   "date": "2026-11-12",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.2
-  },
   {
    "date": "2026-11-13",
    "week": "2026-W46",

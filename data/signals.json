@@ -9230,7 +9230,17 @@
   "edge": 0.022,
   "level": "light",
   "key": "warsaw|2026-12-04",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-december-4-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-december-4-2026",
+  "live": {
+   "t": "2026-12-04T01:17+00:00",
+   "pm": 0.748,
+   "val": 0.817,
+   "state": "hold",
+   "temp": 2,
+   "max": 2,
+   "hour": 2.3
+  },
+  "alerts": {}
  },
  {
   "city": "london",
@@ -9334,7 +9344,19 @@
   "edge": 0.014,
   "level": "light",
   "key": "london|2026-12-04",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-london-on-december-4-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-london-on-december-4-2026",
+  "live": {
+   "t": "2026-12-04T01:17+00:00",
+   "pm": 0.944,
+   "val": 0.9,
+   "state": "sell",
+   "temp": 11,
+   "max": 11,
+   "hour": 1.3
+  },
+  "alerts": {
+   "sell": "2026-12-04T01:17+00:00"
+  }
  },
  {
   "city": "warsaw",
@@ -9663,13 +9685,13 @@
   "key": "helsinki|2026-12-04",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-helsinki-on-december-4-2026",
   "live": {
-   "t": "2026-12-03T22:47+00:00",
-   "pm": 0.758,
-   "val": 0.846,
+   "t": "2026-12-04T01:17+00:00",
+   "pm": 0.826,
+   "val": 0.794,
    "state": "hold",
-   "temp": 2,
+   "temp": 0,
    "max": 2,
-   "hour": 0.8
+   "hour": 3.3
   },
   "alerts": {}
  },
@@ -9880,5 +9902,213 @@
   "level": "light",
   "key": "amsterdam|2026-12-05",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-amsterdam-on-december-5-2026"
+ },
+ {
+  "city": "warsaw",
+  "date": "2026-12-05",
+  "mu": 2.69,
+  "sigma": 0.86,
+  "sd": 0.63,
+  "n": 20,
+  "st": "EPWA",
+  "liq": 10971.83,
+  "v24": 8778.67,
+  "dist": [
+   {
+    "l": "-4°C и ниже",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "-3°C",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "-2°C",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "-1°C",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "0°C",
+    "m": 0.005,
+    "p": 0.001
+   },
+   {
+    "l": "1°C",
+    "m": 0.077,
+    "p": 0.022
+   },
+   {
+    "l": "2°C",
+    "m": 0.328,
+    "p": 0.12
+   },
+   {
+    "l": "3°C",
+    "m": 0.414,
+    "p": 0.615
+   },
+   {
+    "l": "4°C",
+    "m": 0.157,
+    "p": 0.25
+   },
+   {
+    "l": "5°C",
+    "m": 0.017,
+    "p": 0.015
+   },
+   {
+    "l": "6°C и выше",
+    "m": 0.001,
+    "p": 0.001
+   }
+  ],
+  "first": "2026-12-04T01:17+00:00",
+  "status": "open",
+  "until": "2026-12-05T15:00+00:00",
+  "kind": "corr",
+  "label": "2°C",
+  "labels": [
+   "1°C",
+   "2°C",
+   "3°C"
+  ],
+  "lo": 0.5,
+  "hi": 3.5,
+  "legs": [
+   {
+    "l": "1°C",
+    "price": 0.025,
+    "pm": 0.077
+   },
+   {
+    "l": "2°C",
+    "price": 0.13,
+    "pm": 0.328
+   },
+   {
+    "l": "3°C",
+    "price": 0.63,
+    "pm": 0.414
+   }
+  ],
+  "price": 0.785,
+  "pm": 0.795,
+  "pm_model": 0.82,
+  "edge": 0.01,
+  "level": "light",
+  "key": "warsaw|2026-12-05",
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-december-5-2026"
+ },
+ {
+  "city": "dallas",
+  "date": "2026-12-05",
+  "mu": 25.33,
+  "sigma": 1.37,
+  "sd": 1.09,
+  "n": 18,
+  "st": "KDAL",
+  "liq": 8727.53,
+  "v24": 3984.88,
+  "dist": [
+   {
+    "l": "67°F и ниже",
+    "m": 0.0,
+    "p": 0.002
+   },
+   {
+    "l": "68–69°F",
+    "m": 0.0,
+    "p": 0.006
+   },
+   {
+    "l": "70–71°F",
+    "m": 0.006,
+    "p": 0.05
+   },
+   {
+    "l": "72–73°F",
+    "m": 0.042,
+    "p": 0.013
+   },
+   {
+    "l": "74–75°F",
+    "m": 0.15,
+    "p": 0.07
+   },
+   {
+    "l": "76–77°F",
+    "m": 0.287,
+    "p": 0.245
+   },
+   {
+    "l": "78–79°F",
+    "m": 0.295,
+    "p": 0.365
+   },
+   {
+    "l": "80–81°F",
+    "m": 0.163,
+    "p": 0.235
+   },
+   {
+    "l": "82–83°F",
+    "m": 0.048,
+    "p": 0.043
+   },
+   {
+    "l": "84–85°F",
+    "m": 0.008,
+    "p": 0.006
+   },
+   {
+    "l": "86°F и выше",
+    "m": 0.001,
+    "p": 0.001
+   }
+  ],
+  "first": "2026-12-04T01:17+00:00",
+  "status": "open",
+  "until": "2026-12-05T22:00+00:00",
+  "kind": "corr",
+  "label": "76–77°F",
+  "labels": [
+   "74–75°F",
+   "76–77°F",
+   "78–79°F"
+  ],
+  "lo": 23.056,
+  "hi": 26.389,
+  "legs": [
+   {
+    "l": "74–75°F",
+    "price": 0.09,
+    "pm": 0.15
+   },
+   {
+    "l": "76–77°F",
+    "price": 0.25,
+    "pm": 0.287
+   },
+   {
+    "l": "78–79°F",
+    "price": 0.37,
+    "pm": 0.295
+   }
+  ],
+  "price": 0.71,
+  "pm": 0.711,
+  "pm_model": 0.732,
+  "edge": 0.001,
+  "level": "light",
+  "key": "dallas|2026-12-05",
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-dallas-on-december-5-2026"
  }
 ]
