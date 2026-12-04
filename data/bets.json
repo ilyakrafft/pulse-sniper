@@ -1450,5 +1450,22 @@
    "1°C",
    "2°C"
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "city": "helsinki",
+  "label": "4°C",
+  "win": "4°C",
+  "hit": true,
+  "price": 0.734,
+  "pm": 0.734,
+  "edge": 0.0,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "3°C",
+   "4°C",
+   "5°C"
+  ]
  }
 ]

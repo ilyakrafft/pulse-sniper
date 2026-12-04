@@ -1518,7 +1518,9 @@
    ],
    "alerts": {
     "sell": "2026-12-04T03:20+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
   },
   "telaviv|2026-12-05": {
    "city": "telaviv",
@@ -2024,6 +2026,12 @@
    "week": "2026-W49",
    "hit": true,
    "price": 0.709
+  },
+  {
+   "date": "2026-12-04",
+   "week": "2026-W49",
+   "hit": true,
+   "price": 0.734
   }
  ],
  "last_summary": "2026-W48",
