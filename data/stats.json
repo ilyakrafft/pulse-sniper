@@ -19602,5 +19602,31 @@
    "gem_regional": 13.9,
    "ens": 14.77
   }
+ },
+ {
+  "date": "2026-12-04",
+  "city": "busan",
+  "k": 17,
+  "p": 0.804,
+  "actual": 18,
+  "hit": true,
+  "v": {
+   "ecmwf_ifs025": 16.8,
+   "ecmwf_aifs025_single": 17.5,
+   "icon_seamless": 16.9,
+   "gfs_seamless": 17.0,
+   "ukmo_seamless": 15.6,
+   "meteofrance_seamless": 17.0,
+   "gem_seamless": 17.8,
+   "jma_seamless": 15.8,
+   "ecmwf_ifs": 16.2,
+   "icon_global": 16.9,
+   "gfs_global": 17.0,
+   "gem_global": 17.8,
+   "ukmo_global_deterministic_10km": 15.6,
+   "meteofrance_arpege_world": 17.0,
+   "jma_gsm": 15.4,
+   "ens": 16.34
+  }
  }
 ]
