@@ -17003,7 +17003,7 @@
   "sd": 1.43,
   "n": 16,
   "first": "2026-12-02T16:42+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "24°C",
   "labels": [
@@ -17019,7 +17019,9 @@
   "edge": -0.194,
   "level": "light",
   "key": "lucknow|2026-12-04",
-  "tier": "test"
+  "tier": "test",
+  "win": "24°C",
+  "hit": true
  },
  {
   "city": "munich",
@@ -18605,6 +18607,32 @@
   "edge": -0.327,
   "level": "light",
   "key": "atlanta|2026-12-06",
+  "tier": "test"
+ },
+ {
+  "city": "chicago",
+  "date": "2026-12-06",
+  "mu": 12.11,
+  "sigma": 1.63,
+  "sd": 1.75,
+  "n": 18,
+  "first": "2026-12-04T10:12+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "52–53°F",
+  "labels": [
+   "50–51°F",
+   "52–53°F",
+   "54–55°F"
+  ],
+  "lo": 9.722,
+  "hi": 13.056,
+  "price": 1.03,
+  "pm": 0.766,
+  "pm_model": 0.647,
+  "edge": -0.264,
+  "level": "light",
+  "key": "chicago|2026-12-06",
   "tier": "test"
  }
 ]
