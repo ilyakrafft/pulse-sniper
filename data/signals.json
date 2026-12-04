@@ -9314,7 +9314,7 @@
    }
   ],
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-04T16:00+00:00",
   "kind": "corr",
   "label": "13°C",
@@ -9350,17 +9350,19 @@
   "key": "london|2026-12-04",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-london-on-december-4-2026",
   "live": {
-   "t": "2026-12-04T12:43+00:00",
-   "pm": 0.806,
-   "val": 0.604,
-   "state": "hold",
-   "temp": 11,
-   "max": 11,
-   "hour": 12.7
+   "t": "2026-12-04T14:21+00:00",
+   "pm": 0.935,
+   "val": 0.998,
+   "state": "sell",
+   "temp": 12,
+   "max": 12,
+   "hour": 14.3
   },
   "alerts": {
    "sell": "2026-12-04T01:17+00:00"
-  }
+  },
+  "win": "12°C",
+  "hit": true
  },
  {
   "city": "warsaw",

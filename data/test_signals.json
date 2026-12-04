@@ -16359,7 +16359,7 @@
   "sd": 0.71,
   "n": 15,
   "first": "2026-12-02T06:08+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "11°C",
   "labels": [
@@ -16375,7 +16375,9 @@
   "edge": -0.064,
   "level": "light",
   "key": "london|2026-12-04",
-  "tier": "test"
+  "tier": "test",
+  "win": "12°C",
+  "hit": true
  },
  {
   "city": "dallas",
@@ -16439,7 +16441,7 @@
   "sd": 1.13,
   "n": 18,
   "first": "2026-12-02T09:07+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "8°C",
   "labels": [
@@ -16455,7 +16457,9 @@
   "edge": -0.051,
   "level": "light",
   "key": "paris|2026-12-04",
-  "tier": "test"
+  "tier": "test",
+  "win": "9°C",
+  "hit": true
  },
  {
   "city": "telaviv",
@@ -16795,7 +16799,7 @@
   "sd": 1.22,
   "n": 17,
   "first": "2026-12-02T11:50+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "7°C",
   "labels": [
@@ -16811,7 +16815,9 @@
   "edge": -0.285,
   "level": "light",
   "key": "amsterdam|2026-12-04",
-  "tier": "test"
+  "tier": "test",
+  "win": "8°C",
+  "hit": true
  },
  {
   "city": "hongkong",
@@ -17951,7 +17957,7 @@
   "sd": 1.9,
   "n": 21,
   "first": "2026-12-03T21:05+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "10°C",
   "labels": [
@@ -17967,7 +17973,9 @@
   "edge": -0.139,
   "level": "light",
   "key": "milan|2026-12-04",
-  "tier": "test"
+  "tier": "test",
+  "win": "11°C и выше",
+  "hit": true
  },
  {
   "city": "denver",
@@ -18669,6 +18677,32 @@
   "edge": -0.356,
   "level": "light",
   "key": "seattle|2026-12-06",
+  "tier": "test"
+ },
+ {
+  "city": "la",
+  "date": "2026-12-06",
+  "mu": 19.28,
+  "sigma": 1.19,
+  "sd": 1.0,
+  "n": 10,
+  "first": "2026-12-04T14:21+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "66–67°F",
+  "labels": [
+   "64–65°F",
+   "66–67°F",
+   "68–69°F"
+  ],
+  "lo": 17.5,
+  "hi": 20.833,
+  "price": 1.12,
+  "pm": 0.894,
+  "pm_model": 0.837,
+  "edge": -0.226,
+  "level": "light",
+  "key": "la|2026-12-06",
   "tier": "test"
  }
 ]
