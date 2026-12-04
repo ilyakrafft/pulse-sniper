@@ -1433,5 +1433,22 @@
    "24°C",
    "25°C"
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "city": "warsaw",
+  "label": "1°C",
+  "win": "2°C",
+  "hit": true,
+  "price": 0.709,
+  "pm": 0.731,
+  "edge": 0.022,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "0°C",
+   "1°C",
+   "2°C"
+  ]
  }
 ]

@@ -20,24 +20,6 @@
   "gem_regional": 24.3,
   "ens": 22.39
  },
- "jeddah|2026-12-04": {
-  "ecmwf_ifs025": 33.0,
-  "ecmwf_aifs025_single": 31.6,
-  "icon_seamless": 28.9,
-  "gfs_seamless": 29.6,
-  "ukmo_seamless": 30.7,
-  "meteofrance_seamless": 32.2,
-  "gem_seamless": 30.1,
-  "jma_seamless": 27.7,
-  "ecmwf_ifs": 32.6,
-  "icon_global": 28.9,
-  "gfs_global": 29.6,
-  "gem_global": 30.1,
-  "ukmo_global_deterministic_10km": 30.7,
-  "meteofrance_arpege_world": 33.0,
-  "jma_gsm": 27.7,
-  "ens": 30.92
- },
  "london|2026-12-04": {
   "ecmwf_ifs025": 12.0,
   "ecmwf_aifs025_single": 11.3,
@@ -341,28 +323,6 @@
   "ncep_nbm_conus": 27.0,
   "gem_regional": 28.7,
   "ens": 26.42
- },
- "warsaw|2026-12-04": {
-  "ecmwf_ifs025": 1.4,
-  "ecmwf_aifs025_single": 1.8,
-  "icon_seamless": 0.9,
-  "gfs_seamless": 1.7,
-  "ukmo_seamless": 2.0,
-  "meteofrance_seamless": 0.6,
-  "gem_seamless": 1.4,
-  "jma_seamless": 1.2,
-  "ecmwf_ifs": 1.3,
-  "icon_global": 1.0,
-  "gfs_global": 1.7,
-  "gem_global": 1.3,
-  "ukmo_global_deterministic_10km": 2.0,
-  "meteofrance_arpege_world": 0.6,
-  "jma_gsm": 1.2,
-  "knmi_harmonie_arome_europe": 1.5,
-  "icon_eu": 0.9,
-  "meteofrance_arpege_europe": 0.6,
-  "dmi_harmonie_arome_europe": 1.8,
-  "ens": 1.22
  },
  "denver|2026-12-04": {
   "ecmwf_ifs025": 8.4,

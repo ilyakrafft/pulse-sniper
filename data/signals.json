@@ -9196,7 +9196,7 @@
    }
   ],
   "first": "2026-12-02T21:05+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-04T15:00+00:00",
   "kind": "corr",
   "label": "1°C",
@@ -9232,17 +9232,19 @@
   "key": "warsaw|2026-12-04",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-december-4-2026",
   "live": {
-   "t": "2026-12-04T10:12+00:00",
-   "pm": 0.759,
-   "val": 0.937,
+   "t": "2026-12-04T11:33+00:00",
+   "pm": 0.927,
+   "val": 0.963,
    "state": "sell",
    "temp": 0,
-   "max": 2,
-   "hour": 11.2
+   "max": 1,
+   "hour": 12.6
   },
   "alerts": {
    "sell": "2026-12-04T03:20+00:00"
-  }
+  },
+  "win": "2°C",
+  "hit": true
  },
  {
   "city": "london",
@@ -9348,13 +9350,13 @@
   "key": "london|2026-12-04",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-london-on-december-4-2026",
   "live": {
-   "t": "2026-12-04T10:12+00:00",
-   "pm": 0.942,
-   "val": 0.777,
+   "t": "2026-12-04T11:33+00:00",
+   "pm": 0.93,
+   "val": 0.782,
    "state": "hold",
    "temp": 11,
    "max": 11,
-   "hour": 10.2
+   "hour": 11.6
   },
   "alerts": {
    "sell": "2026-12-04T01:17+00:00"
@@ -9689,13 +9691,13 @@
   "key": "helsinki|2026-12-04",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-helsinki-on-december-4-2026",
   "live": {
-   "t": "2026-12-04T10:12+00:00",
-   "pm": 0.897,
-   "val": 1.038,
+   "t": "2026-12-04T11:33+00:00",
+   "pm": 0.906,
+   "val": 0.959,
    "state": "sell",
    "temp": 3,
    "max": 3,
-   "hour": 12.2
+   "hour": 13.6
   },
   "alerts": {
    "sell": "2026-12-04T03:20+00:00"
