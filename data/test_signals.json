@@ -16857,7 +16857,7 @@
   "sd": 1.47,
   "n": 17,
   "first": "2026-12-02T11:50+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "82–83°F",
   "labels": [
@@ -16873,7 +16873,9 @@
   "edge": -0.366,
   "level": "light",
   "key": "houston|2026-12-04",
-  "tier": "test"
+  "tier": "test",
+  "win": "86–87°F",
+  "hit": false
  },
  {
   "city": "singapore",
