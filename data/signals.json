@@ -9232,13 +9232,13 @@
   "key": "warsaw|2026-12-04",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-december-4-2026",
   "live": {
-   "t": "2026-12-04T06:03+00:00",
+   "t": "2026-12-04T07:24+00:00",
    "pm": 0.754,
-   "val": 0.907,
+   "val": 0.852,
    "state": "sell",
    "temp": 0,
    "max": 2,
-   "hour": 7.0
+   "hour": 8.4
   },
   "alerts": {
    "sell": "2026-12-04T03:20+00:00"
@@ -9348,13 +9348,13 @@
   "key": "london|2026-12-04",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-london-on-december-4-2026",
   "live": {
-   "t": "2026-12-04T06:03+00:00",
+   "t": "2026-12-04T07:24+00:00",
    "pm": 0.944,
-   "val": 0.856,
+   "val": 0.872,
    "state": "sell",
    "temp": 10,
    "max": 11,
-   "hour": 6.0
+   "hour": 7.4
   },
   "alerts": {
    "sell": "2026-12-04T01:17+00:00"
@@ -9547,7 +9547,7 @@
    }
   ],
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-04T08:00+00:00",
   "kind": "corr",
   "label": "24°C",
@@ -9581,7 +9581,9 @@
   "edge": 0.001,
   "level": "light",
   "key": "hongkong|2026-12-04",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-hong-kong-on-december-4-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-hong-kong-on-december-4-2026",
+  "win": "24°C",
+  "hit": true
  },
  {
   "city": "helsinki",
@@ -9687,13 +9689,13 @@
   "key": "helsinki|2026-12-04",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-helsinki-on-december-4-2026",
   "live": {
-   "t": "2026-12-04T06:03+00:00",
+   "t": "2026-12-04T07:24+00:00",
    "pm": 0.871,
    "val": 0.954,
    "state": "sell",
-   "temp": 1,
+   "temp": 2,
    "max": 2,
-   "hour": 8.1
+   "hour": 9.4
   },
   "alerts": {
    "sell": "2026-12-04T03:20+00:00"

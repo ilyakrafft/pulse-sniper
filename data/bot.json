@@ -1495,7 +1495,9 @@
     "23°C",
     "24°C",
     "25°C"
-   ]
+   ],
+   "done": true,
+   "hit": true
   },
   "helsinki|2026-12-04": {
    "city": "helsinki",
@@ -2008,6 +2010,12 @@
    "week": "2026-W49",
    "hit": true,
    "price": 0.76
+  },
+  {
+   "date": "2026-12-04",
+   "week": "2026-W49",
+   "hit": true,
+   "price": 0.81
   }
  ],
  "last_summary": "2026-W48",
