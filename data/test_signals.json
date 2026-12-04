@@ -17047,7 +17047,7 @@
   "sd": 1.93,
   "n": 20,
   "first": "2026-12-02T21:05+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "-1°C",
   "labels": [
@@ -17063,7 +17063,9 @@
   "edge": -0.385,
   "level": "light",
   "key": "munich|2026-12-04",
-  "tier": "test"
+  "tier": "test",
+  "win": "0°C",
+  "hit": true
  },
  {
   "city": "sf",
