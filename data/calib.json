@@ -18859,24 +18859,6 @@
  ],
  "madrid": [
   {
-   "d": "2026-10-05",
-   "mu": 24.26,
-   "sd": 0.83,
-   "a": 26.0,
-   "m": {
-    "ecmwf_ifs025": 24.1,
-    "ecmwf_aifs025_single": 22.3,
-    "icon_seamless": 24.9,
-    "gfs_seamless": 25.3,
-    "ukmo_seamless": 24.3,
-    "gem_seamless": 24.7,
-    "jma_seamless": 23.4,
-    "cma_grapes_global": 23.3,
-    "ecmwf_ifs": 23.8
-   },
-   "bf": 1
-  },
-  {
    "d": "2026-10-06",
    "mu": 20.61,
    "sd": 0.67,
@@ -20111,6 +20093,32 @@
     "icon_eu": 9.5,
     "meteofrance_arpege_europe": 10.1,
     "ens": 10.7
+   }
+  },
+  {
+   "d": "2026-12-04",
+   "mu": 11.14,
+   "sd": 1.37,
+   "a": 12.0,
+   "m": {
+    "ecmwf_ifs025": 9.9,
+    "ecmwf_aifs025_single": 8.2,
+    "icon_seamless": 12.4,
+    "gfs_seamless": 13.3,
+    "ukmo_seamless": 9.9,
+    "meteofrance_seamless": 11.1,
+    "gem_seamless": 11.9,
+    "jma_seamless": 11.2,
+    "ecmwf_ifs": 9.6,
+    "icon_global": 11.9,
+    "gfs_global": 13.3,
+    "gem_global": 11.9,
+    "ukmo_global_deterministic_10km": 9.9,
+    "meteofrance_arpege_world": 11.9,
+    "jma_gsm": 11.2,
+    "icon_eu": 12.4,
+    "meteofrance_arpege_europe": 11.4,
+    "ens": 10.6
    }
   }
  ],

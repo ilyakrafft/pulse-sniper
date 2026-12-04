@@ -16579,7 +16579,7 @@
   "sd": 1.72,
   "n": 18,
   "first": "2026-12-02T09:07+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "11°C",
   "labels": [
@@ -16595,7 +16595,9 @@
   "edge": -0.233,
   "level": "light",
   "key": "madrid|2026-12-04",
-  "tier": "test"
+  "tier": "test",
+  "win": "12°C",
+  "hit": true
  },
  {
   "city": "tokyo",
@@ -18703,6 +18705,32 @@
   "edge": -0.226,
   "level": "light",
   "key": "la|2026-12-06",
+  "tier": "test"
+ },
+ {
+  "city": "sf",
+  "date": "2026-12-06",
+  "mu": 13.68,
+  "sigma": 1.41,
+  "sd": 1.34,
+  "n": 19,
+  "first": "2026-12-04T15:40+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "56–57°F",
+  "labels": [
+   "54–55°F",
+   "56–57°F",
+   "58–59°F"
+  ],
+  "lo": 11.944,
+  "hi": 15.278,
+  "price": 1.14,
+  "pm": 0.846,
+  "pm_model": 0.764,
+  "edge": -0.294,
+  "level": "light",
+  "key": "sf|2026-12-06",
   "tier": "test"
  }
 ]
