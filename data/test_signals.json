@@ -16911,7 +16911,7 @@
   "sd": 0.57,
   "n": 18,
   "first": "2026-12-02T14:10+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "84–85°F",
   "labels": [
@@ -16927,7 +16927,9 @@
   "edge": -0.141,
   "level": "light",
   "key": "miami|2026-12-04",
-  "tier": "test"
+  "tier": "test",
+  "win": "84–85°F",
+  "hit": true
  },
  {
   "city": "la",
