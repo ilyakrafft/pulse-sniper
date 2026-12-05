@@ -9811,13 +9811,13 @@
   "key": "telaviv|2026-12-05",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-december-5-2026",
   "live": {
-   "t": "2026-12-05T06:27+00:00",
-   "pm": 0.878,
-   "val": 0.975,
+   "t": "2026-12-05T07:51+00:00",
+   "pm": 0.908,
+   "val": 0.985,
    "state": "sell",
-   "temp": 13,
+   "temp": 14,
    "max": 14,
-   "hour": 8.4
+   "hour": 9.8
   },
   "alerts": {
    "sell": "2026-12-04T22:29+00:00"
@@ -9927,13 +9927,13 @@
   "key": "amsterdam|2026-12-05",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-amsterdam-on-december-5-2026",
   "live": {
-   "t": "2026-12-05T06:27+00:00",
+   "t": "2026-12-05T07:51+00:00",
    "pm": 0.958,
-   "val": 0.986,
+   "val": 0.963,
    "state": "sell",
    "temp": 6,
    "max": 6,
-   "hour": 7.5
+   "hour": 8.8
   },
   "alerts": {
    "sell": "2026-12-04T23:31+00:00"
@@ -10007,7 +10007,7 @@
    }
   ],
   "first": "2026-12-04T01:17+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-05T15:00+00:00",
   "kind": "corr",
   "label": "2°C",
@@ -10043,17 +10043,19 @@
   "key": "warsaw|2026-12-05",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-december-5-2026",
   "live": {
-   "t": "2026-12-05T06:27+00:00",
-   "pm": 0.933,
-   "val": 0.951,
+   "t": "2026-12-05T07:51+00:00",
+   "pm": 0.741,
+   "val": 0.97,
    "state": "sell",
    "temp": 2,
-   "max": 2,
-   "hour": 7.5
+   "max": 3,
+   "hour": 8.8
   },
   "alerts": {
    "sell": "2026-12-04T23:31+00:00"
-  }
+  },
+  "win": "3°C",
+  "hit": true
  },
  {
   "city": "dallas",
@@ -10157,7 +10159,17 @@
   "edge": 0.001,
   "level": "light",
   "key": "dallas|2026-12-05",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-dallas-on-december-5-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-dallas-on-december-5-2026",
+  "live": {
+   "t": "2026-12-05T07:51+00:00",
+   "pm": 0.756,
+   "val": 0.615,
+   "state": "hold",
+   "temp": 19.4,
+   "max": 19.4,
+   "hour": 1.9
+  },
+  "alerts": {}
  },
  {
   "city": "nyc",
