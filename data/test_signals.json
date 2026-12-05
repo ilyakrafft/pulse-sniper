@@ -17589,7 +17589,7 @@
   "sd": 1.32,
   "n": 12,
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "32°C",
   "labels": [
@@ -17605,7 +17605,9 @@
   "edge": -0.354,
   "level": "light",
   "key": "singapore|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "32°C",
+  "hit": true
  },
  {
   "city": "tokyo",
@@ -17825,7 +17827,7 @@
   "sd": 1.88,
   "n": 13,
   "first": "2026-12-03T11:56+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "26°C",
   "labels": [
@@ -17841,7 +17843,9 @@
   "edge": -0.333,
   "level": "light",
   "key": "wuhan|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "28°C",
+  "hit": false
  },
  {
   "city": "denver",
@@ -18859,6 +18863,84 @@
   "edge": -0.263,
   "level": "light",
   "key": "warsaw|2026-12-07",
+  "tier": "test"
+ },
+ {
+  "city": "london",
+  "date": "2026-12-07",
+  "mu": 9.15,
+  "sigma": 1.16,
+  "sd": 1.11,
+  "n": 19,
+  "first": "2026-12-05T06:27+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "9°C",
+  "labels": [
+   "8°C",
+   "9°C",
+   "10°C"
+  ],
+  "lo": 7.5,
+  "hi": 10.5,
+  "price": 1.1,
+  "pm": 0.838,
+  "pm_model": 0.799,
+  "edge": -0.262,
+  "level": "light",
+  "key": "london|2026-12-07",
+  "tier": "test"
+ },
+ {
+  "city": "helsinki",
+  "date": "2026-12-07",
+  "mu": 3.55,
+  "sigma": 0.93,
+  "sd": 0.68,
+  "n": 19,
+  "first": "2026-12-05T06:27+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "4°C",
+  "labels": [
+   "3°C",
+   "4°C",
+   "5°C"
+  ],
+  "lo": 2.5,
+  "hi": 5.5,
+  "price": 1.14,
+  "pm": 0.885,
+  "pm_model": 0.852,
+  "edge": -0.255,
+  "level": "light",
+  "key": "helsinki|2026-12-07",
+  "tier": "test"
+ },
+ {
+  "city": "chongqing",
+  "date": "2026-12-07",
+  "mu": 17.08,
+  "sigma": 1.39,
+  "sd": 1.17,
+  "n": 17,
+  "first": "2026-12-05T06:27+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "17°C",
+  "labels": [
+   "16°C",
+   "17°C",
+   "18°C"
+  ],
+  "lo": 15.5,
+  "hi": 18.5,
+  "price": 0.97,
+  "pm": 0.711,
+  "pm_model": 0.718,
+  "edge": -0.259,
+  "level": "light",
+  "key": "chongqing|2026-12-07",
   "tier": "test"
  }
 ]
