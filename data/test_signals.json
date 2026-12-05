@@ -17381,7 +17381,7 @@
   "sd": 1.29,
   "n": 12,
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "20°C",
   "labels": [
@@ -17397,7 +17397,9 @@
   "edge": -0.149,
   "level": "light",
   "key": "chongqing|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "21°C",
+  "hit": true
  },
  {
   "city": "nyc",
@@ -17621,7 +17623,7 @@
   "sd": 1.19,
   "n": 13,
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "17°C",
   "labels": [
@@ -17637,7 +17639,9 @@
   "edge": -0.061,
   "level": "light",
   "key": "tokyo|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "15°C",
+  "hit": false
  },
  {
   "city": "warsaw",
@@ -17701,7 +17705,7 @@
   "sd": 1.0,
   "n": 12,
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "21°C",
   "labels": [
@@ -17717,7 +17721,9 @@
   "edge": -0.14,
   "level": "light",
   "key": "chengdu|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "21°C",
+  "hit": true
  },
  {
   "city": "chicago",
@@ -19287,6 +19293,58 @@
   "edge": -0.118,
   "level": "light",
   "key": "lucknow|2026-12-07",
+  "tier": "test"
+ },
+ {
+  "city": "jeddah",
+  "date": "2026-12-07",
+  "mu": 28.85,
+  "sigma": 1.29,
+  "sd": 1.06,
+  "n": 17,
+  "first": "2026-12-05T08:54+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "29°C",
+  "labels": [
+   "28°C",
+   "29°C",
+   "30°C"
+  ],
+  "lo": 27.5,
+  "hi": 30.5,
+  "price": 1.14,
+  "pm": 0.805,
+  "pm_model": 0.751,
+  "edge": -0.335,
+  "level": "light",
+  "key": "jeddah|2026-12-07",
+  "tier": "test"
+ },
+ {
+  "city": "nyc",
+  "date": "2026-12-07",
+  "mu": 19.75,
+  "sigma": 1.66,
+  "sd": 1.74,
+  "n": 19,
+  "first": "2026-12-05T08:54+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "66–67°F",
+  "labels": [
+   "64–65°F",
+   "66–67°F",
+   "68–69°F"
+  ],
+  "lo": 17.5,
+  "hi": 20.833,
+  "price": 1.02,
+  "pm": 0.741,
+  "pm_model": 0.654,
+  "edge": -0.279,
+  "level": "light",
+  "key": "nyc|2026-12-07",
   "tier": "test"
  }
 ]
