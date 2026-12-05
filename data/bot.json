@@ -1,24 +1,5 @@
 {
  "sent": {
-  "london|2026-11-13": {
-   "city": "london",
-   "date": "2026-11-13",
-   "label": "6°C",
-   "pm": 0.457,
-   "price": 0.188,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "5°C",
-    "6°C",
-    "7°C"
-   ],
-   "alerts": {},
-   "done": true,
-   "hit": false
-  },
   "london|2026-11-14": {
    "city": "london",
    "date": "2026-11-14",
@@ -39,44 +20,6 @@
    },
    "done": true,
    "hit": false
-  },
-  "paris|2026-11-13": {
-   "city": "paris",
-   "date": "2026-11-13",
-   "label": "9°C",
-   "pm": 0.495,
-   "price": 0.224,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "8°C",
-    "9°C",
-    "10°C"
-   ],
-   "alerts": {},
-   "done": true,
-   "hit": false
-  },
-  "tokyo|2026-11-13": {
-   "city": "tokyo",
-   "date": "2026-11-13",
-   "label": "17°C",
-   "pm": 0.464,
-   "price": 0.295,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "16°C",
-    "17°C",
-    "18°C"
-   ],
-   "alerts": {},
-   "done": true,
-   "hit": true
   },
   "milan|2026-11-17": {
    "city": "milan",
@@ -1616,24 +1559,6 @@
  },
  "free_week": {},
  "log": [
-  {
-   "date": "2026-11-13",
-   "week": "2026-W46",
-   "hit": true,
-   "price": 0.295
-  },
-  {
-   "date": "2026-11-13",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.224
-  },
-  {
-   "date": "2026-11-13",
-   "week": "2026-W46",
-   "hit": false,
-   "price": 0.188
-  },
   {
    "date": "2026-11-14",
    "week": "2026-W46",
