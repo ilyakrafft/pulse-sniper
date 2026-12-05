@@ -17793,7 +17793,7 @@
   "sd": 0.52,
   "n": 14,
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "48–49°F",
   "labels": [
@@ -17809,7 +17809,9 @@
   "edge": -0.137,
   "level": "light",
   "key": "seattle|2026-12-04",
-  "tier": "test"
+  "tier": "test",
+  "win": "46–47°F",
+  "hit": true
  },
  {
   "city": "wuhan",
