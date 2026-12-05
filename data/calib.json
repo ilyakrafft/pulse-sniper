@@ -34346,24 +34346,6 @@
  ],
  "lucknow": [
   {
-   "d": "2026-10-06",
-   "mu": 31.1,
-   "sd": 0.94,
-   "a": 31.0,
-   "m": {
-    "ecmwf_ifs025": 30.6,
-    "ecmwf_aifs025_single": 30.9,
-    "icon_seamless": 29.8,
-    "gfs_seamless": 32.3,
-    "ukmo_seamless": 31.9,
-    "gem_seamless": 31.6,
-    "jma_seamless": 30.8,
-    "cma_grapes_global": 33.4,
-    "ecmwf_ifs": 30.7
-   },
-   "bf": 1
-  },
-  {
    "d": "2026-10-07",
    "mu": 31.33,
    "sd": 0.83,
@@ -35559,6 +35541,31 @@
     "meteofrance_arpege_world": 23.9,
     "jma_gsm": 23.8,
     "ens": 23.9
+   }
+  },
+  {
+   "d": "2026-12-05",
+   "mu": 24.22,
+   "sd": 0.78,
+   "a": 24.0,
+   "m": {
+    "ecmwf_ifs025": 24.8,
+    "ecmwf_aifs025_single": 23.2,
+    "icon_seamless": 23.4,
+    "gfs_seamless": 25.3,
+    "ukmo_seamless": 23.4,
+    "meteofrance_seamless": 24.0,
+    "gem_seamless": 25.6,
+    "jma_seamless": 24.1,
+    "cma_grapes_global": 23.6,
+    "ecmwf_ifs": 24.5,
+    "icon_global": 23.4,
+    "gfs_global": 25.3,
+    "gem_global": 25.6,
+    "ukmo_global_deterministic_10km": 23.4,
+    "meteofrance_arpege_world": 24.0,
+    "jma_gsm": 24.1,
+    "ens": 24.1
    }
   }
  ],

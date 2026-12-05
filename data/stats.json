@@ -20732,5 +20732,32 @@
    "jma_msm": 15.8,
    "ens": 16.69
   }
+ },
+ {
+  "date": "2026-12-05",
+  "city": "lucknow",
+  "k": 24,
+  "p": 0.789,
+  "actual": 24,
+  "hit": true,
+  "v": {
+   "ecmwf_ifs025": 24.8,
+   "ecmwf_aifs025_single": 23.2,
+   "icon_seamless": 23.4,
+   "gfs_seamless": 25.3,
+   "ukmo_seamless": 23.4,
+   "meteofrance_seamless": 24.0,
+   "gem_seamless": 25.6,
+   "jma_seamless": 24.1,
+   "cma_grapes_global": 23.6,
+   "ecmwf_ifs": 24.5,
+   "icon_global": 23.4,
+   "gfs_global": 25.3,
+   "gem_global": 25.6,
+   "ukmo_global_deterministic_10km": 23.4,
+   "meteofrance_arpege_world": 24.0,
+   "jma_gsm": 24.1,
+   "ens": 24.15
+  }
  }
 ]

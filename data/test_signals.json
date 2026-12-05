@@ -17761,7 +17761,7 @@
   "sd": 1.79,
   "n": 12,
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "24°C",
   "labels": [
@@ -17777,7 +17777,9 @@
   "edge": -0.086,
   "level": "light",
   "key": "lucknow|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "24°C",
+  "hit": true
  },
  {
   "city": "atlanta",
@@ -19345,6 +19347,32 @@
   "edge": -0.279,
   "level": "light",
   "key": "nyc|2026-12-07",
+  "tier": "test"
+ },
+ {
+  "city": "atlanta",
+  "date": "2026-12-07",
+  "mu": 20.94,
+  "sigma": 1.31,
+  "sd": 0.94,
+  "n": 19,
+  "first": "2026-12-05T09:56+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "70–71°F",
+  "labels": [
+   "68–69°F",
+   "70–71°F",
+   "72–73°F"
+  ],
+  "lo": 19.722,
+  "hi": 23.056,
+  "price": 1.09,
+  "pm": 0.82,
+  "pm_model": 0.77,
+  "edge": -0.27,
+  "level": "light",
+  "key": "atlanta|2026-12-07",
   "tier": "test"
  }
 ]
