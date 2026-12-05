@@ -20425,5 +20425,32 @@
    "gem_regional": 8.6,
    "ens": 8.08
   }
+ },
+ {
+  "date": "2026-12-05",
+  "city": "moscow",
+  "k": -6,
+  "p": 0.769,
+  "actual": -5,
+  "hit": true,
+  "v": {
+   "ecmwf_ifs025": -5.4,
+   "ecmwf_aifs025_single": -5.8,
+   "icon_seamless": -6.6,
+   "gfs_seamless": -7.9,
+   "ukmo_seamless": -4.9,
+   "meteofrance_seamless": -6.1,
+   "gem_seamless": -5.9,
+   "jma_seamless": -7.3,
+   "cma_grapes_global": -8.5,
+   "ecmwf_ifs": -5.5,
+   "icon_global": -6.6,
+   "gfs_global": -7.9,
+   "gem_global": -5.9,
+   "ukmo_global_deterministic_10km": -4.9,
+   "meteofrance_arpege_world": -6.0,
+   "jma_gsm": -7.3,
+   "ens": -6.04
+  }
  }
 ]
