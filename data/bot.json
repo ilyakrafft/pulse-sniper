@@ -1484,7 +1484,9 @@
    ],
    "alerts": {
     "sell": "2026-12-04T22:29+00:00"
-   }
+   },
+   "done": true,
+   "hit": false
   },
   "amsterdam|2026-12-05": {
    "city": "amsterdam",
@@ -1503,7 +1505,9 @@
    ],
    "alerts": {
     "sell": "2026-12-04T23:31+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
   },
   "warsaw|2026-12-05": {
    "city": "warsaw",
@@ -1999,6 +2003,18 @@
    "week": "2026-W49",
    "hit": true,
    "price": 0.785
+  },
+  {
+   "date": "2026-12-05",
+   "week": "2026-W49",
+   "hit": false,
+   "price": 0.77
+  },
+  {
+   "date": "2026-12-05",
+   "week": "2026-W49",
+   "hit": true,
+   "price": 0.798
   }
  ],
  "last_summary": "2026-W48",

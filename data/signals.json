@@ -9775,7 +9775,7 @@
    }
   ],
   "first": "2026-12-03T16:45+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-05T14:00+00:00",
   "kind": "corr",
   "label": "17°C",
@@ -9811,17 +9811,20 @@
   "key": "telaviv|2026-12-05",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-december-5-2026",
   "live": {
-   "t": "2026-12-05T09:56+00:00",
-   "pm": 0.885,
-   "val": 0.86,
-   "state": "sell",
-   "temp": 15,
+   "t": "2026-12-05T18:44+00:00",
+   "pm": 0.253,
+   "val": 0.004,
+   "state": "weak",
+   "temp": 13,
    "max": 15,
-   "hour": 11.9
+   "hour": 20.7
   },
   "alerts": {
-   "sell": "2026-12-04T22:29+00:00"
-  }
+   "sell": "2026-12-04T22:29+00:00",
+   "weak": "2026-12-05T18:44+00:00"
+  },
+  "win": "15°C",
+  "hit": false
  },
  {
   "city": "amsterdam",
@@ -9891,7 +9894,7 @@
    }
   ],
   "first": "2026-12-03T22:47+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-05T15:00+00:00",
   "kind": "corr",
   "label": "8°C",
@@ -9927,17 +9930,19 @@
   "key": "amsterdam|2026-12-05",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-amsterdam-on-december-5-2026",
   "live": {
-   "t": "2026-12-05T09:56+00:00",
-   "pm": 0.96,
-   "val": 0.985,
+   "t": "2026-12-05T18:44+00:00",
+   "pm": 0.944,
+   "val": 1.002,
    "state": "sell",
    "temp": 6,
-   "max": 6,
-   "hour": 10.9
+   "max": 7,
+   "hour": 19.7
   },
   "alerts": {
    "sell": "2026-12-04T23:31+00:00"
-  }
+  },
+  "win": "7°C",
+  "hit": true
  },
  {
   "city": "warsaw",
@@ -10161,13 +10166,13 @@
   "key": "dallas|2026-12-05",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-dallas-on-december-5-2026",
   "live": {
-   "t": "2026-12-05T09:56+00:00",
-   "pm": 0.646,
-   "val": 0.648,
+   "t": "2026-12-05T18:44+00:00",
+   "pm": 0.617,
+   "val": 0.032,
    "state": "hold",
-   "temp": 19.4,
-   "max": 19.4,
-   "hour": 3.9
+   "temp": 25.6,
+   "max": 25.6,
+   "hour": 12.7
   },
   "alerts": {}
  },
