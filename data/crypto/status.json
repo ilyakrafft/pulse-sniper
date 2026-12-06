@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-06T17:03+00:00",
+ "updated": "2026-12-06T23:18+00:00",
  "assets": {
   "BTC": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 46643.76,
-   "sigma_day_pct": 5.91
+   "spot": 46322.22,
+   "sigma_day_pct": 5.76
   },
   "ETH": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 1450.95,
-   "sigma_day_pct": 6.2
+   "spot": 1436.48,
+   "sigma_day_pct": 5.91
   },
   "SOL": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 62.48,
-   "sigma_day_pct": 6.19
+   "spot": 61.03,
+   "sigma_day_pct": 5.99
   },
   "XRP": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 0.7803,
-   "sigma_day_pct": 5.5
+   "spot": 0.769,
+   "sigma_day_pct": 5.3
   }
  },
  "rules": {
@@ -59,16 +59,16 @@
  "dropped": 0,
  "errors": [],
  "found_events": 40,
- "pending": 88,
- "resolved": 484,
+ "pending": 44,
+ "resolved": 528,
  "scores": {
   "24": {
-   "n": 440,
-   "events": 40,
-   "brier_model": 0.0272,
-   "brier_market": 0.0276,
-   "bets": 15,
-   "roi": 0.28
+   "n": 484,
+   "events": 44,
+   "brier_model": 0.0274,
+   "brier_market": 0.0279,
+   "bets": 20,
+   "roi": 0.241
   },
   "6": {
    "n": 440,
