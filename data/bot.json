@@ -1560,7 +1560,9 @@
     "9°C",
     "10°C"
    ],
-   "alerts": {}
+   "alerts": {},
+   "done": true,
+   "hit": true
   },
   "atlanta|2026-12-07": {
    "city": "atlanta",
@@ -1576,6 +1578,38 @@
     "68–69°F",
     "70–71°F",
     "72–73°F"
+   ]
+  },
+  "wuhan|2026-12-08": {
+   "city": "wuhan",
+   "date": "2026-12-08",
+   "label": "5°C",
+   "pm": 0.76,
+   "price": 0.749,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "4°C",
+    "5°C",
+    "6°C"
+   ]
+  },
+  "hongkong|2026-12-08": {
+   "city": "hongkong",
+   "date": "2026-12-08",
+   "label": "26°C",
+   "pm": 0.757,
+   "price": 0.751,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "25°C",
+    "26°C",
+    "27°C"
    ]
   }
  },
@@ -2030,9 +2064,15 @@
    "week": "2026-W49",
    "hit": false,
    "price": 0.71
+  },
+  {
+   "date": "2026-12-06",
+   "week": "2026-W49",
+   "hit": true,
+   "price": 0.72
   }
  ],
- "last_summary": "2026-W48",
+ "last_summary": "2026-W49",
  "offset": 418675145,
  "members": [
   "12b3338af259"

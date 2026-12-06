@@ -1552,5 +1552,22 @@
    "76–77°F",
    "78–79°F"
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "city": "amsterdam",
+  "label": "9°C",
+  "win": "8°C",
+  "hit": true,
+  "price": 0.72,
+  "pm": 0.755,
+  "edge": 0.035,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "8°C",
+   "9°C",
+   "10°C"
+  ]
  }
 ]
