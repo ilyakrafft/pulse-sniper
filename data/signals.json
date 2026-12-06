@@ -10130,7 +10130,7 @@
    }
   ],
   "first": "2026-12-04T01:17+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-05T22:00+00:00",
   "kind": "corr",
   "label": "76–77°F",
@@ -10174,7 +10174,9 @@
    "max": 25.6,
    "hour": 12.7
   },
-  "alerts": {}
+  "alerts": {},
+  "win": "82–83°F",
+  "hit": false
  },
  {
   "city": "nyc",

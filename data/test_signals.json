@@ -17171,7 +17171,7 @@
   "sd": 1.75,
   "n": 14,
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "78–79°F",
   "labels": [
@@ -17187,7 +17187,9 @@
   "edge": -0.139,
   "level": "light",
   "key": "dallas|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "82–83°F",
+  "hit": false
  },
  {
   "city": "shenzhen",
@@ -17309,7 +17311,7 @@
   "sd": 0.85,
   "n": 14,
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "4°C",
   "labels": [
@@ -17325,7 +17327,9 @@
   "edge": -0.224,
   "level": "light",
   "key": "helsinki|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "5°C",
+  "hit": true
  },
  {
   "city": "amsterdam",
@@ -17419,7 +17423,7 @@
   "sd": 1.22,
   "n": 14,
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "64–65°F",
   "labels": [
@@ -17435,7 +17439,9 @@
   "edge": -0.048,
   "level": "light",
   "key": "nyc|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "66–67°F",
+  "hit": true
  },
  {
   "city": "hongkong",
@@ -17529,7 +17535,7 @@
   "sd": 0.6,
   "n": 14,
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "84–85°F",
   "labels": [
@@ -17545,7 +17551,9 @@
   "edge": -0.099,
   "level": "light",
   "key": "miami|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "84–85°F",
+  "hit": true
  },
  {
   "city": "madrid",
@@ -17583,7 +17591,7 @@
   "sd": 1.35,
   "n": 14,
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "80–81°F",
   "labels": [
@@ -17599,7 +17607,9 @@
   "edge": -0.117,
   "level": "light",
   "key": "houston|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "80–81°F",
+  "hit": true
  },
  {
   "city": "singapore",
@@ -17805,7 +17815,7 @@
   "sd": 1.41,
   "n": 14,
   "first": "2026-12-03T09:16+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "76–77°F",
   "labels": [
@@ -17821,7 +17831,9 @@
   "edge": -0.083,
   "level": "light",
   "key": "atlanta|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "78–79°F",
+  "hit": true
  },
  {
   "city": "seattle",
@@ -17915,7 +17927,7 @@
   "sd": 1.06,
   "n": 18,
   "first": "2026-12-03T14:13+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "66–67°F",
   "labels": [
@@ -17931,7 +17943,9 @@
   "edge": -0.19,
   "level": "light",
   "key": "la|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "66–67°F",
+  "hit": true
  },
  {
   "city": "jeddah",
@@ -17969,7 +17983,7 @@
   "sd": 0.97,
   "n": 18,
   "first": "2026-12-03T16:45+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "48–49°F",
   "labels": [
@@ -17985,7 +17999,9 @@
   "edge": -0.291,
   "level": "light",
   "key": "seattle|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "48–49°F",
+  "hit": true
  },
  {
   "city": "sf",
@@ -17995,7 +18011,7 @@
   "sd": 0.96,
   "n": 18,
   "first": "2026-12-03T19:00+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "60–61°F",
   "labels": [
@@ -18011,7 +18027,9 @@
   "edge": -0.081,
   "level": "light",
   "key": "sf|2026-12-05",
-  "tier": "test"
+  "tier": "test",
+  "win": "60–61°F",
+  "hit": true
  },
  {
   "city": "milan",
@@ -18465,7 +18483,7 @@
   "sd": 0.99,
   "n": 16,
   "first": "2026-12-04T07:24+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "19°C",
   "labels": [
@@ -18481,7 +18499,9 @@
   "edge": -0.226,
   "level": "light",
   "key": "busan|2026-12-06",
-  "tier": "test"
+  "tier": "test",
+  "win": "21°C",
+  "hit": false
  },
  {
   "city": "chengdu",
@@ -19521,6 +19541,32 @@
   "edge": -0.12,
   "level": "light",
   "key": "wuhan|2026-12-07",
+  "tier": "test"
+ },
+ {
+  "city": "denver",
+  "date": "2026-12-07",
+  "mu": 4.09,
+  "sigma": 1.8,
+  "sd": 1.84,
+  "n": 19,
+  "first": "2026-12-06T00:55+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "40–41°F",
+  "labels": [
+   "38–39°F",
+   "40–41°F",
+   "42–43°F"
+  ],
+  "lo": 3.056,
+  "hi": 6.389,
+  "price": 1.04,
+  "pm": 0.672,
+  "pm_model": 0.616,
+  "edge": -0.368,
+  "level": "light",
+  "key": "denver|2026-12-07",
   "tier": "test"
  }
 ]
