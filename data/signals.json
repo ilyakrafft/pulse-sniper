@@ -10246,7 +10246,7 @@
    }
   ],
   "first": "2026-12-04T17:05+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-06T21:00+00:00",
   "kind": "corr",
   "label": "56–57°F",
@@ -10290,7 +10290,9 @@
    "max": 8.3,
    "hour": 12.8
   },
-  "alerts": {}
+  "alerts": {},
+  "win": "54–55°F",
+  "hit": true
  },
  {
   "city": "amsterdam",
@@ -10478,7 +10480,7 @@
    }
   ],
   "first": "2026-12-06T08:45+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-07T21:00+00:00",
   "kind": "corr",
   "label": "70–71°F",
@@ -10512,7 +10514,21 @@
   "edge": 0.029,
   "level": "light",
   "key": "atlanta|2026-12-07",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-atlanta-on-december-7-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-atlanta-on-december-7-2026",
+  "live": {
+   "t": "2026-12-07T07:57+00:00",
+   "pm": 0.829,
+   "val": 1.008,
+   "state": "sell",
+   "temp": 18.9,
+   "max": 20,
+   "hour": 3.0
+  },
+  "alerts": {
+   "sell": "2026-12-07T07:57+00:00"
+  },
+  "win": "68–69°F",
+  "hit": true
  },
  {
   "city": "wuhan",
@@ -10790,7 +10806,7 @@
    }
   ],
   "first": "2026-12-07T00:06+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-07T08:00+00:00",
   "kind": "corr",
   "label": "28°C",
@@ -10824,7 +10840,9 @@
   "edge": 0.015,
   "level": "light",
   "key": "hongkong|2026-12-07",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-hong-kong-on-december-7-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-hong-kong-on-december-7-2026",
+  "win": "26°C",
+  "hit": false
  },
  {
   "city": "amsterdam",

@@ -1543,7 +1543,9 @@
     "56–57°F",
     "58–59°F"
    ],
-   "alerts": {}
+   "alerts": {},
+   "done": true,
+   "hit": true
   },
   "amsterdam|2026-12-06": {
    "city": "amsterdam",
@@ -1578,7 +1580,9 @@
     "68–69°F",
     "70–71°F",
     "72–73°F"
-   ]
+   ],
+   "done": true,
+   "hit": true
   },
   "wuhan|2026-12-08": {
    "city": "wuhan",
@@ -1626,7 +1630,9 @@
     "27°C",
     "28°C",
     "29°C"
-   ]
+   ],
+   "done": true,
+   "hit": false
   },
   "amsterdam|2026-12-08": {
    "city": "amsterdam",
@@ -2102,6 +2108,24 @@
    "week": "2026-W49",
    "hit": true,
    "price": 0.72
+  },
+  {
+   "date": "2026-12-06",
+   "week": "2026-W49",
+   "hit": true,
+   "price": 0.8
+  },
+  {
+   "date": "2026-12-07",
+   "week": "2026-W50",
+   "hit": true,
+   "price": 0.741
+  },
+  {
+   "date": "2026-12-07",
+   "week": "2026-W50",
+   "hit": false,
+   "price": 0.767
   }
  ],
  "last_summary": "2026-W49",
