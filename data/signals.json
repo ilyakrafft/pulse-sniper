@@ -10964,15 +10964,17 @@
   "key": "amsterdam|2026-12-08",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-amsterdam-on-december-8-2026",
   "live": {
-   "t": "2026-12-08T07:36+00:00",
-   "pm": 0.474,
-   "val": 0.211,
-   "state": "hold",
-   "temp": 5,
-   "max": 7,
-   "hour": 8.6
+   "t": "2026-12-08T19:46+00:00",
+   "pm": 0.0,
+   "val": 0.126,
+   "state": "weak",
+   "temp": 6,
+   "max": 6,
+   "hour": 20.8
   },
-  "alerts": {}
+  "alerts": {
+   "weak": "2026-12-08T19:46+00:00"
+  }
  },
  {
   "city": "chicago",
@@ -11078,13 +11080,129 @@
   "key": "chicago|2026-12-08",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chicago-on-december-8-2026",
   "live": {
-   "t": "2026-12-08T07:36+00:00",
-   "pm": 0.879,
-   "val": 0.726,
+   "t": "2026-12-08T19:46+00:00",
+   "pm": 0.988,
+   "val": 0.981,
+   "state": "sell",
+   "temp": 6.7,
+   "max": 6.7,
+   "hour": 13.8
+  },
+  "alerts": {
+   "sell": "2026-12-08T19:46+00:00"
+  }
+ },
+ {
+  "city": "chongqing",
+  "date": "2026-12-09",
+  "mu": 10.83,
+  "sigma": 1.11,
+  "sd": 0.84,
+  "n": 17,
+  "st": "ZUCK",
+  "liq": 35822.59,
+  "v24": 6982.48,
+  "dist": [
+   {
+    "l": "6°C и ниже",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "7°C",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "8°C",
+    "m": 0.013,
+    "p": 0.001
+   },
+   {
+    "l": "9°C",
+    "m": 0.098,
+    "p": 0.27
+   },
+   {
+    "l": "10°C",
+    "m": 0.269,
+    "p": 0.61
+   },
+   {
+    "l": "11°C",
+    "m": 0.345,
+    "p": 0.12
+   },
+   {
+    "l": "12°C",
+    "m": 0.208,
+    "p": 0.007
+   },
+   {
+    "l": "13°C",
+    "m": 0.059,
+    "p": 0.001
+   },
+   {
+    "l": "14°C",
+    "m": 0.008,
+    "p": 0.001
+   },
+   {
+    "l": "15°C",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "16°C и выше",
+    "m": 0.0,
+    "p": 0.001
+   }
+  ],
+  "first": "2026-12-08T19:46+00:00",
+  "status": "open",
+  "until": "2026-12-09T08:00+00:00",
+  "kind": "corr",
+  "label": "11°C",
+  "labels": [
+   "10°C",
+   "11°C",
+   "12°C"
+  ],
+  "lo": 9.5,
+  "hi": 12.5,
+  "legs": [
+   {
+    "l": "10°C",
+    "price": 0.63,
+    "pm": 0.269
+   },
+   {
+    "l": "11°C",
+    "price": 0.14,
+    "pm": 0.345
+   },
+   {
+    "l": "12°C",
+    "price": 0.012,
+    "pm": 0.208
+   }
+  ],
+  "price": 0.782,
+  "pm": 0.788,
+  "pm_model": 0.822,
+  "edge": 0.006,
+  "level": "light",
+  "key": "chongqing|2026-12-09",
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chongqing-on-december-9-2026",
+  "live": {
+   "t": "2026-12-08T19:46+00:00",
+   "pm": 0.864,
+   "val": 0.737,
    "state": "hold",
-   "temp": 1.1,
-   "max": 1.1,
-   "hour": 1.6
+   "temp": 9,
+   "max": 9,
+   "hour": 3.8
   },
   "alerts": {}
  }
