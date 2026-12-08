@@ -1601,7 +1601,9 @@
    ],
    "alerts": {
     "sell": "2026-12-07T21:45+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
   },
   "hongkong|2026-12-08": {
    "city": "hongkong",
@@ -1617,7 +1619,9 @@
     "25°C",
     "26°C",
     "27°C"
-   ]
+   ],
+   "done": true,
+   "hit": true
   },
   "hongkong|2026-12-07": {
    "city": "hongkong",
@@ -1651,7 +1655,25 @@
     "8°C",
     "9°C",
     "10°C"
-   ]
+   ],
+   "alerts": {}
+  },
+  "chicago|2026-12-08": {
+   "city": "chicago",
+   "date": "2026-12-08",
+   "label": "44–45°F",
+   "pm": 0.815,
+   "price": 0.777,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "42–43°F",
+    "44–45°F",
+    "46–47°F"
+   ],
+   "alerts": {}
   }
  },
  "free_week": {},
@@ -2129,6 +2151,18 @@
    "week": "2026-W50",
    "hit": false,
    "price": 0.767
+  },
+  {
+   "date": "2026-12-08",
+   "week": "2026-W50",
+   "hit": true,
+   "price": 0.749
+  },
+  {
+   "date": "2026-12-08",
+   "week": "2026-W50",
+   "hit": true,
+   "price": 0.751
   }
  ],
  "last_summary": "2026-W49",

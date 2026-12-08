@@ -10598,7 +10598,7 @@
    }
   ],
   "first": "2026-12-06T17:47+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-08T08:00+00:00",
   "kind": "corr",
   "label": "5°C",
@@ -10634,17 +10634,19 @@
   "key": "wuhan|2026-12-08",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-wuhan-on-december-8-2026",
   "live": {
-   "t": "2026-12-07T21:45+00:00",
-   "pm": 0.894,
-   "val": 0.941,
+   "t": "2026-12-08T07:36+00:00",
+   "pm": 0.43,
+   "val": 0.998,
    "state": "sell",
    "temp": 3,
-   "max": 4,
-   "hour": 5.8
+   "max": 3,
+   "hour": 15.6
   },
   "alerts": {
    "sell": "2026-12-07T21:45+00:00"
-  }
+  },
+  "win": "4°C",
+  "hit": true
  },
  {
   "city": "hongkong",
@@ -10714,7 +10716,7 @@
    }
   ],
   "first": "2026-12-06T17:47+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-08T08:00+00:00",
   "kind": "corr",
   "label": "26°C",
@@ -10748,7 +10750,9 @@
   "edge": 0.006,
   "level": "light",
   "key": "hongkong|2026-12-08",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-hong-kong-on-december-8-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-hong-kong-on-december-8-2026",
+  "win": "27°C",
+  "hit": true
  },
  {
   "city": "hongkong",
@@ -10958,6 +10962,130 @@
   "edge": 0.005,
   "level": "light",
   "key": "amsterdam|2026-12-08",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-amsterdam-on-december-8-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-amsterdam-on-december-8-2026",
+  "live": {
+   "t": "2026-12-08T07:36+00:00",
+   "pm": 0.474,
+   "val": 0.211,
+   "state": "hold",
+   "temp": 5,
+   "max": 7,
+   "hour": 8.6
+  },
+  "alerts": {}
+ },
+ {
+  "city": "chicago",
+  "date": "2026-12-08",
+  "mu": 7.63,
+  "sigma": 0.85,
+  "sd": 0.58,
+  "n": 20,
+  "st": "KORD",
+  "liq": 20964.71,
+  "v24": 10170.46,
+  "dist": [
+   {
+    "l": "37°F и ниже",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "38–39°F",
+    "m": 0.0,
+    "p": 0.005
+   },
+   {
+    "l": "40–41°F",
+    "m": 0.003,
+    "p": 0.005
+   },
+   {
+    "l": "42–43°F",
+    "m": 0.069,
+    "p": 0.011
+   },
+   {
+    "l": "44–45°F",
+    "m": 0.368,
+    "p": 0.105
+   },
+   {
+    "l": "46–47°F",
+    "m": 0.437,
+    "p": 0.61
+   },
+   {
+    "l": "48–49°F",
+    "m": 0.116,
+    "p": 0.29
+   },
+   {
+    "l": "50–51°F",
+    "m": 0.007,
+    "p": 0.011
+   },
+   {
+    "l": "52–53°F",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "54–55°F",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "56°F и выше",
+    "m": 0.0,
+    "p": 0.001
+   }
+  ],
+  "first": "2026-12-08T07:36+00:00",
+  "status": "open",
+  "until": "2026-12-08T22:00+00:00",
+  "kind": "corr",
+  "label": "44–45°F",
+  "labels": [
+   "42–43°F",
+   "44–45°F",
+   "46–47°F"
+  ],
+  "lo": 5.278,
+  "hi": 8.611,
+  "legs": [
+   {
+    "l": "42–43°F",
+    "price": 0.017,
+    "pm": 0.069
+   },
+   {
+    "l": "44–45°F",
+    "price": 0.13,
+    "pm": 0.368
+   },
+   {
+    "l": "46–47°F",
+    "price": 0.63,
+    "pm": 0.437
+   }
+  ],
+  "price": 0.777,
+  "pm": 0.815,
+  "pm_model": 0.874,
+  "edge": 0.038,
+  "level": "light",
+  "key": "chicago|2026-12-08",
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chicago-on-december-8-2026",
+  "live": {
+   "t": "2026-12-08T07:36+00:00",
+   "pm": 0.879,
+   "val": 0.726,
+   "state": "hold",
+   "temp": 1.1,
+   "max": 1.1,
+   "hour": 1.6
+  },
+  "alerts": {}
  }
 ]

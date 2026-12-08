@@ -1620,5 +1620,39 @@
    "28°C",
    "29°C"
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "city": "wuhan",
+  "label": "5°C",
+  "win": "4°C",
+  "hit": true,
+  "price": 0.749,
+  "pm": 0.76,
+  "edge": 0.011,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "4°C",
+   "5°C",
+   "6°C"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "city": "hongkong",
+  "label": "26°C",
+  "win": "27°C",
+  "hit": true,
+  "price": 0.751,
+  "pm": 0.757,
+  "edge": 0.006,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "25°C",
+   "26°C",
+   "27°C"
+  ]
  }
 ]
