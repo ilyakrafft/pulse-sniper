@@ -1,26 +1,5 @@
 {
  "sent": {
-  "milan|2026-11-17": {
-   "city": "milan",
-   "date": "2026-11-17",
-   "label": "10°C",
-   "pm": 0.762,
-   "price": 0.86,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "9°C",
-    "10°C",
-    "11°C"
-   ],
-   "alerts": {
-    "sell": "2026-11-17T11:52+00:00"
-   },
-   "done": true,
-   "hit": true
-  },
   "wuhan|2026-11-18": {
    "city": "wuhan",
    "date": "2026-11-18",
@@ -100,44 +79,6 @@
    "alerts": {
     "sell": "2026-11-19T04:36+00:00"
    },
-   "done": true,
-   "hit": true
-  },
-  "miami|2026-11-17": {
-   "city": "miami",
-   "date": "2026-11-17",
-   "label": "78–79°F",
-   "pm": 0.891,
-   "price": 0.99,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "76–77°F",
-    "78–79°F",
-    "80–81°F"
-   ],
-   "alerts": {},
-   "done": true,
-   "hit": true
-  },
-  "atlanta|2026-11-17": {
-   "city": "atlanta",
-   "date": "2026-11-17",
-   "label": "60–61°F",
-   "pm": 0.866,
-   "price": 0.867,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "58–59°F",
-    "60–61°F",
-    "62–63°F"
-   ],
-   "alerts": {},
    "done": true,
    "hit": true
   },
@@ -1658,7 +1599,9 @@
    ],
    "alerts": {
     "weak": "2026-12-08T19:46+00:00"
-   }
+   },
+   "done": true,
+   "hit": false
   },
   "chicago|2026-12-08": {
    "city": "chicago",
@@ -1677,7 +1620,9 @@
    ],
    "alerts": {
     "sell": "2026-12-08T19:46+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
   },
   "chongqing|2026-12-09": {
    "city": "chongqing",
@@ -1695,28 +1640,26 @@
     "12°C"
    ],
    "alerts": {}
+  },
+  "telaviv|2026-12-10": {
+   "city": "telaviv",
+   "date": "2026-12-10",
+   "label": "16°C",
+   "pm": 0.803,
+   "price": 0.765,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "15°C",
+    "16°C",
+    "17°C"
+   ]
   }
  },
  "free_week": {},
  "log": [
-  {
-   "date": "2026-11-17",
-   "week": "2026-W47",
-   "hit": true,
-   "price": 0.86
-  },
-  {
-   "date": "2026-11-17",
-   "week": "2026-W47",
-   "hit": true,
-   "price": 0.99
-  },
-  {
-   "date": "2026-11-17",
-   "week": "2026-W47",
-   "hit": true,
-   "price": 0.867
-  },
   {
    "date": "2026-11-18",
    "week": "2026-W47",
@@ -2184,6 +2127,18 @@
    "week": "2026-W50",
    "hit": true,
    "price": 0.751
+  },
+  {
+   "date": "2026-12-08",
+   "week": "2026-W50",
+   "hit": false,
+   "price": 0.779
+  },
+  {
+   "date": "2026-12-08",
+   "week": "2026-W50",
+   "hit": true,
+   "price": 0.777
   }
  ],
  "last_summary": "2026-W49",

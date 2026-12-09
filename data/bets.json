@@ -1654,5 +1654,39 @@
    "26°C",
    "27°C"
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "city": "amsterdam",
+  "label": "9°C",
+  "win": "7°C",
+  "hit": false,
+  "price": 0.779,
+  "pm": 0.784,
+  "edge": 0.005,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "8°C",
+   "9°C",
+   "10°C"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "city": "chicago",
+  "label": "44–45°F",
+  "win": "44–45°F",
+  "hit": true,
+  "price": 0.777,
+  "pm": 0.815,
+  "edge": 0.038,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "42–43°F",
+   "44–45°F",
+   "46–47°F"
+  ]
  }
 ]
