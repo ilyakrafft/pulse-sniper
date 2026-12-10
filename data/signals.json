@@ -11314,7 +11314,17 @@
   "edge": 0.038,
   "level": "light",
   "key": "telaviv|2026-12-10",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-december-10-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-december-10-2026",
+  "live": {
+   "t": "2026-12-10T08:14+00:00",
+   "pm": 0.856,
+   "val": 0.838,
+   "state": "hold",
+   "temp": 15,
+   "max": 15,
+   "hour": 10.2
+  },
+  "alerts": {}
  },
  {
   "city": "sf",
@@ -11488,7 +11498,7 @@
    }
   ],
   "first": "2026-12-09T18:50+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-09T22:00+00:00",
   "kind": "corr",
   "label": "62–63°F",
@@ -11532,7 +11542,9 @@
    "max": 17.2,
    "hour": 12.8
   },
-  "alerts": {}
+  "alerts": {},
+  "win": "64–65°F",
+  "hit": true
  },
  {
   "city": "munich",
@@ -11636,6 +11648,16 @@
   "edge": 0.021,
   "level": "light",
   "key": "munich|2026-12-10",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-munich-on-december-10-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-munich-on-december-10-2026",
+  "live": {
+   "t": "2026-12-10T08:14+00:00",
+   "pm": 0.822,
+   "val": 0.692,
+   "state": "hold",
+   "temp": 5,
+   "max": 5,
+   "hour": 9.2
+  },
+  "alerts": {}
  }
 ]
