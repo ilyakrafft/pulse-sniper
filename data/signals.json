@@ -11352,7 +11352,7 @@
    }
   ],
   "first": "2026-12-09T18:50+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-11T00:00+00:00",
   "kind": "corr",
   "label": "60–61°F",
@@ -11386,7 +11386,9 @@
   "edge": 0.064,
   "level": "mid",
   "key": "sf|2026-12-10",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-san-francisco-on-december-10-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-san-francisco-on-december-10-2026",
+  "win": "54–55°F",
+  "hit": false
  },
  {
   "city": "dallas",
@@ -11826,7 +11828,19 @@
   "edge": 0.007,
   "level": "light",
   "key": "nyc|2026-12-11",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-nyc-on-december-11-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-nyc-on-december-11-2026",
+  "live": {
+   "t": "2026-12-11T17:59+00:00",
+   "pm": 0.911,
+   "val": 0.993,
+   "state": "sell",
+   "temp": 10,
+   "max": 10,
+   "hour": 13.0
+  },
+  "alerts": {
+   "sell": "2026-12-11T17:59+00:00"
+  }
  },
  {
   "city": "warsaw",
