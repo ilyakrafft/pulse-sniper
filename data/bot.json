@@ -1,84 +1,5 @@
 {
  "sent": {
-  "tokyo|2026-11-19": {
-   "city": "tokyo",
-   "date": "2026-11-19",
-   "label": "18°C",
-   "pm": 0.603,
-   "price": 0.69,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "17°C",
-    "18°C",
-    "19°C"
-   ],
-   "alerts": {
-    "weak": "2026-11-19T02:31+00:00"
-   },
-   "done": true,
-   "hit": false
-  },
-  "wuhan|2026-11-19": {
-   "city": "wuhan",
-   "date": "2026-11-19",
-   "label": "14°C",
-   "pm": 0.568,
-   "price": 0.65,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "13°C",
-    "14°C",
-    "15°C"
-   ],
-   "alerts": {
-    "sell": "2026-11-19T04:36+00:00"
-   },
-   "done": true,
-   "hit": true
-  },
-  "milan|2026-11-19": {
-   "city": "milan",
-   "date": "2026-11-19",
-   "label": "12°C",
-   "pm": 0.69,
-   "price": 0.79,
-   "to": [],
-   "kind": "corr",
-   "labels": [
-    "11°C",
-    "12°C",
-    "13°C"
-   ],
-   "alerts": {
-    "sell": "2026-11-18T23:51+00:00"
-   },
-   "done": true,
-   "hit": true
-  },
-  "hongkong|2026-11-19": {
-   "city": "hongkong",
-   "date": "2026-11-19",
-   "label": "21°C",
-   "pm": 0.649,
-   "price": 0.72,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "20°C",
-    "21°C",
-    "22°C"
-   ],
-   "done": true,
-   "hit": true
-  },
   "hongkong|2026-11-20": {
    "city": "hongkong",
    "date": "2026-11-20",
@@ -1576,7 +1497,9 @@
     "16°C",
     "17°C"
    ],
-   "alerts": {}
+   "alerts": {},
+   "done": true,
+   "hit": true
   },
   "sf|2026-12-10": {
    "city": "sf",
@@ -1626,35 +1549,61 @@
     "6°C",
     "7°C"
    ],
-   "alerts": {}
+   "alerts": {},
+   "done": true,
+   "hit": false
+  },
+  "telaviv|2026-12-12": {
+   "city": "telaviv",
+   "date": "2026-12-12",
+   "label": "19°C",
+   "pm": 0.8,
+   "price": 0.789,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "18°C",
+    "19°C",
+    "20°C"
+   ]
+  },
+  "nyc|2026-12-11": {
+   "city": "nyc",
+   "date": "2026-12-11",
+   "label": "52–53°F",
+   "pm": 0.761,
+   "price": 0.754,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "50–51°F",
+    "52–53°F",
+    "54–55°F"
+   ]
+  },
+  "warsaw|2026-12-12": {
+   "city": "warsaw",
+   "date": "2026-12-12",
+   "label": "2°C",
+   "pm": 0.791,
+   "price": 0.785,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "1°C",
+    "2°C",
+    "3°C"
+   ]
   }
  },
  "free_week": {},
  "log": [
-  {
-   "date": "2026-11-19",
-   "week": "2026-W47",
-   "hit": true,
-   "price": 0.72
-  },
-  {
-   "date": "2026-11-19",
-   "week": "2026-W47",
-   "hit": false,
-   "price": 0.69
-  },
-  {
-   "date": "2026-11-19",
-   "week": "2026-W47",
-   "hit": true,
-   "price": 0.65
-  },
-  {
-   "date": "2026-11-19",
-   "week": "2026-W47",
-   "hit": true,
-   "price": 0.79
-  },
   {
    "date": "2026-11-20",
    "week": "2026-W47",
@@ -2098,6 +2047,18 @@
    "week": "2026-W50",
    "hit": true,
    "price": 0.763
+  },
+  {
+   "date": "2026-12-10",
+   "week": "2026-W50",
+   "hit": true,
+   "price": 0.765
+  },
+  {
+   "date": "2026-12-10",
+   "week": "2026-W50",
+   "hit": false,
+   "price": 0.753
   }
  ],
  "last_summary": "2026-W49",

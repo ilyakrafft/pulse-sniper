@@ -1722,5 +1722,39 @@
    "62–63°F",
    "64–65°F"
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "city": "telaviv",
+  "label": "16°C",
+  "win": "16°C",
+  "hit": true,
+  "price": 0.765,
+  "pm": 0.803,
+  "edge": 0.038,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "15°C",
+   "16°C",
+   "17°C"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "city": "munich",
+  "label": "6°C",
+  "win": "8°C",
+  "hit": false,
+  "price": 0.753,
+  "pm": 0.774,
+  "edge": 0.021,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "5°C",
+   "6°C",
+   "7°C"
+  ]
  }
 ]

@@ -21427,7 +21427,7 @@
   "sd": 0.57,
   "n": 19,
   "first": "2026-12-08T07:36+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "13°C",
   "labels": [
@@ -21443,7 +21443,9 @@
   "edge": -0.092,
   "level": "light",
   "key": "london|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "13°C",
+  "hit": true
  },
  {
   "city": "paris",
@@ -21453,7 +21455,7 @@
   "sd": 0.58,
   "n": 19,
   "first": "2026-12-08T07:36+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "12°C",
   "labels": [
@@ -21469,7 +21471,9 @@
   "edge": -0.183,
   "level": "light",
   "key": "paris|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "12°C",
+  "hit": true
  },
  {
   "city": "telaviv",
@@ -21479,7 +21483,7 @@
   "sd": 0.88,
   "n": 17,
   "first": "2026-12-08T07:36+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "16°C",
   "labels": [
@@ -21495,7 +21499,9 @@
   "edge": -0.083,
   "level": "light",
   "key": "telaviv|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "16°C",
+  "hit": true
  },
  {
   "city": "helsinki",
@@ -21505,7 +21511,7 @@
   "sd": 0.63,
   "n": 19,
   "first": "2026-12-08T07:36+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "0°C",
   "labels": [
@@ -21521,7 +21527,9 @@
   "edge": -0.149,
   "level": "light",
   "key": "helsinki|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "-1°C",
+  "hit": true
  },
  {
   "city": "amsterdam",
@@ -21531,7 +21539,7 @@
   "sd": 0.53,
   "n": 19,
   "first": "2026-12-08T07:36+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "11°C",
   "labels": [
@@ -21547,7 +21555,9 @@
   "edge": -0.079,
   "level": "light",
   "key": "amsterdam|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "11°C",
+  "hit": true
  },
  {
   "city": "munich",
@@ -21557,7 +21567,7 @@
   "sd": 1.04,
   "n": 19,
   "first": "2026-12-08T07:36+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "7°C",
   "labels": [
@@ -21573,7 +21583,9 @@
   "edge": -0.259,
   "level": "light",
   "key": "munich|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "8°C",
+  "hit": true
  },
  {
   "city": "chongqing",
@@ -21637,7 +21649,7 @@
   "sd": 1.66,
   "n": 20,
   "first": "2026-12-08T07:36+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "10°C",
   "labels": [
@@ -21653,7 +21665,9 @@
   "edge": -0.043,
   "level": "light",
   "key": "milan|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "10°C",
+  "hit": true
  },
  {
   "city": "miami",
@@ -21663,7 +21677,7 @@
   "sd": 0.63,
   "n": 19,
   "first": "2026-12-08T07:36+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "86–87°F",
   "labels": [
@@ -21679,7 +21693,9 @@
   "edge": -0.163,
   "level": "light",
   "key": "miami|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "86–87°F",
+  "hit": true
  },
  {
   "city": "madrid",
@@ -21689,7 +21705,7 @@
   "sd": 1.05,
   "n": 19,
   "first": "2026-12-08T07:36+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "13°C",
   "labels": [
@@ -21705,7 +21721,9 @@
   "edge": -0.26,
   "level": "light",
   "key": "madrid|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "13°C",
+  "hit": true
  },
  {
   "city": "singapore",
@@ -21855,7 +21873,7 @@
   "sd": 1.01,
   "n": 19,
   "first": "2026-12-08T07:36+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "42–43°F",
   "labels": [
@@ -21871,7 +21889,9 @@
   "edge": -0.109,
   "level": "light",
   "key": "chicago|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "44–45°F",
+  "hit": true
  },
  {
   "city": "lucknow",
@@ -21881,7 +21901,7 @@
   "sd": 1.18,
   "n": 17,
   "first": "2026-12-08T07:36+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "25°C",
   "labels": [
@@ -21897,7 +21917,9 @@
   "edge": -0.133,
   "level": "light",
   "key": "lucknow|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "26°C",
+  "hit": true
  },
  {
   "city": "atlanta",
@@ -21907,7 +21929,7 @@
   "sd": 1.13,
   "n": 19,
   "first": "2026-12-08T07:36+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "56–57°F",
   "labels": [
@@ -21923,7 +21945,9 @@
   "edge": -0.372,
   "level": "light",
   "key": "atlanta|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "58–59°F",
+  "hit": true
  },
  {
   "city": "seattle",
@@ -21961,7 +21985,7 @@
   "sd": 0.91,
   "n": 19,
   "first": "2026-12-08T19:46+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "62–63°F",
   "labels": [
@@ -21977,7 +22001,9 @@
   "edge": -0.141,
   "level": "light",
   "key": "dallas|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "62–63°F",
+  "hit": true
  },
  {
   "city": "shenzhen",
@@ -22015,7 +22041,7 @@
   "sd": 1.46,
   "n": 17,
   "first": "2026-12-08T19:46+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "28°C",
   "labels": [
@@ -22031,7 +22057,9 @@
   "edge": -0.218,
   "level": "light",
   "key": "jeddah|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "29°C",
+  "hit": true
  },
  {
   "city": "hongkong",
@@ -22069,7 +22097,7 @@
   "sd": 1.08,
   "n": 17,
   "first": "2026-12-08T19:46+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "-5°C",
   "labels": [
@@ -22085,7 +22113,9 @@
   "edge": -0.142,
   "level": "light",
   "key": "moscow|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "-5°C",
+  "hit": true
  },
  {
   "city": "sf",
@@ -22121,7 +22151,7 @@
   "sd": 1.46,
   "n": 19,
   "first": "2026-12-08T19:46+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "78–79°F",
   "labels": [
@@ -22137,7 +22167,9 @@
   "edge": -0.347,
   "level": "light",
   "key": "la|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "80–81°F",
+  "hit": true
  },
  {
   "city": "houston",
@@ -22147,7 +22179,7 @@
   "sd": 1.23,
   "n": 19,
   "first": "2026-12-08T19:46+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "66–67°F",
   "labels": [
@@ -22163,7 +22195,9 @@
   "edge": -0.115,
   "level": "light",
   "key": "houston|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "68–69°F",
+  "hit": true
  },
  {
   "city": "warsaw",
@@ -22173,7 +22207,7 @@
   "sd": 1.01,
   "n": 21,
   "first": "2026-12-08T19:46+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "4°C",
   "labels": [
@@ -22189,7 +22223,9 @@
   "edge": -0.189,
   "level": "light",
   "key": "warsaw|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "4°C",
+  "hit": true
  },
  {
   "city": "dallas",
@@ -22303,7 +22339,7 @@
   "sd": 0.7,
   "n": 20,
   "first": "2026-12-09T18:50+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "10°C",
   "labels": [
@@ -22319,7 +22355,9 @@
   "edge": -0.155,
   "level": "light",
   "key": "paris|2026-12-11",
-  "tier": "test"
+  "tier": "test",
+  "win": "10°C",
+  "hit": true
  },
  {
   "city": "telaviv",
@@ -22407,7 +22445,7 @@
   "sd": 0.91,
   "n": 20,
   "first": "2026-12-09T18:50+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "6°C",
   "labels": [
@@ -22423,7 +22461,9 @@
   "edge": -0.12,
   "level": "light",
   "key": "munich|2026-12-11",
-  "tier": "test"
+  "tier": "test",
+  "win": "7°C",
+  "hit": true
  },
  {
   "city": "chongqing",
@@ -22823,7 +22863,7 @@
   "sd": 1.48,
   "n": 20,
   "first": "2026-12-09T18:50+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "54–55°F",
   "labels": [
@@ -22839,7 +22879,9 @@
   "edge": -0.329,
   "level": "light",
   "key": "denver|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "56–57°F",
+  "hit": true
  },
  {
   "city": "chicago",
@@ -22927,7 +22969,7 @@
   "sd": 0.73,
   "n": 20,
   "first": "2026-12-09T18:50+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "54–55°F",
   "labels": [
@@ -22943,7 +22985,9 @@
   "edge": -0.144,
   "level": "light",
   "key": "seattle|2026-12-10",
-  "tier": "test"
+  "tier": "test",
+  "win": "58–59°F",
+  "hit": false
  },
  {
   "city": "london",
@@ -23437,6 +23481,318 @@
   "edge": -0.162,
   "level": "light",
   "key": "seattle|2026-12-11",
+  "tier": "test"
+ },
+ {
+  "city": "dallas",
+  "date": "2026-12-12",
+  "mu": 23.89,
+  "sigma": 1.35,
+  "sd": 1.07,
+  "n": 18,
+  "first": "2026-12-11T01:57+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "74–75°F",
+  "labels": [
+   "72–73°F",
+   "74–75°F",
+   "76–77°F"
+  ],
+  "lo": 21.944,
+  "hi": 25.278,
+  "price": 0.99,
+  "pm": 0.839,
+  "pm_model": 0.772,
+  "edge": -0.151,
+  "level": "light",
+  "key": "dallas|2026-12-12",
+  "tier": "test"
+ },
+ {
+  "city": "shenzhen",
+  "date": "2026-12-12",
+  "mu": 22.09,
+  "sigma": 1.25,
+  "sd": 1.24,
+  "n": 16,
+  "first": "2026-12-11T01:57+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "22°C",
+  "labels": [
+   "21°C",
+   "22°C",
+   "23°C"
+  ],
+  "lo": 20.5,
+  "hi": 23.5,
+  "price": 0.87,
+  "pm": 0.785,
+  "pm_model": 0.768,
+  "edge": -0.085,
+  "level": "light",
+  "key": "shenzhen|2026-12-12",
+  "tier": "test"
+ },
+ {
+  "city": "jeddah",
+  "date": "2026-12-12",
+  "mu": 31.48,
+  "sigma": 1.32,
+  "sd": 1.26,
+  "n": 16,
+  "first": "2026-12-11T01:57+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "31°C",
+  "labels": [
+   "30°C",
+   "31°C",
+   "32°C"
+  ],
+  "lo": 29.5,
+  "hi": 32.5,
+  "price": 1.01,
+  "pm": 0.804,
+  "pm_model": 0.714,
+  "edge": -0.206,
+  "level": "light",
+  "key": "jeddah|2026-12-12",
+  "tier": "test"
+ },
+ {
+  "city": "nyc",
+  "date": "2026-12-12",
+  "mu": 9.06,
+  "sigma": 1.03,
+  "sd": 0.69,
+  "n": 18,
+  "first": "2026-12-11T01:57+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "48–49°F",
+  "labels": [
+   "46–47°F",
+   "48–49°F",
+   "50–51°F"
+  ],
+  "lo": 7.5,
+  "hi": 10.833,
+  "price": 1.038,
+  "pm": 0.931,
+  "pm_model": 0.891,
+  "edge": -0.107,
+  "level": "light",
+  "key": "nyc|2026-12-12",
+  "tier": "test"
+ },
+ {
+  "city": "hongkong",
+  "date": "2026-12-12",
+  "mu": 22.2,
+  "sigma": 0.97,
+  "sd": 0.83,
+  "n": 16,
+  "first": "2026-12-11T01:57+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "22°C",
+  "labels": [
+   "21°C",
+   "22°C",
+   "23°C"
+  ],
+  "lo": 20.5,
+  "hi": 23.5,
+  "price": 1.02,
+  "pm": 0.904,
+  "pm_model": 0.871,
+  "edge": -0.116,
+  "level": "light",
+  "key": "hongkong|2026-12-12",
+  "tier": "test"
+ },
+ {
+  "city": "milan",
+  "date": "2026-12-12",
+  "mu": 10.24,
+  "sigma": 1.54,
+  "sd": 1.51,
+  "n": 21,
+  "first": "2026-12-11T01:57+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "8°C",
+  "labels": [
+   "7°C",
+   "8°C",
+   "9°C и выше"
+  ],
+  "lo": 6.5,
+  "hi": 90.0,
+  "price": 1.037,
+  "pm": 0.998,
+  "pm_model": 0.992,
+  "edge": -0.039,
+  "level": "light",
+  "key": "milan|2026-12-12",
+  "tier": "test"
+ },
+ {
+  "city": "sf",
+  "date": "2026-12-12",
+  "mu": 13.74,
+  "sigma": 1.02,
+  "sd": 0.66,
+  "n": 18,
+  "first": "2026-12-11T01:57+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "56–57°F",
+  "labels": [
+   "54–55°F",
+   "56–57°F",
+   "58–59°F"
+  ],
+  "lo": 11.944,
+  "hi": 15.278,
+  "price": 1.028,
+  "pm": 0.934,
+  "pm_model": 0.895,
+  "edge": -0.094,
+  "level": "light",
+  "key": "sf|2026-12-12",
+  "tier": "test"
+ },
+ {
+  "city": "miami",
+  "date": "2026-12-12",
+  "mu": 25.48,
+  "sigma": 0.98,
+  "sd": 0.76,
+  "n": 18,
+  "first": "2026-12-11T01:57+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "78–79°F",
+  "labels": [
+   "76–77°F",
+   "78–79°F",
+   "80–81°F"
+  ],
+  "lo": 24.167,
+  "hi": 27.5,
+  "price": 1.021,
+  "pm": 0.934,
+  "pm_model": 0.888,
+  "edge": -0.087,
+  "level": "light",
+  "key": "miami|2026-12-12",
+  "tier": "test"
+ },
+ {
+  "city": "la",
+  "date": "2026-12-12",
+  "mu": 19.96,
+  "sigma": 1.23,
+  "sd": 1.11,
+  "n": 18,
+  "first": "2026-12-11T01:57+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "68–69°F",
+  "labels": [
+   "66–67°F",
+   "68–69°F",
+   "70–71°F"
+  ],
+  "lo": 18.611,
+  "hi": 21.944,
+  "price": 1.04,
+  "pm": 0.875,
+  "pm_model": 0.809,
+  "edge": -0.165,
+  "level": "light",
+  "key": "la|2026-12-12",
+  "tier": "test"
+ },
+ {
+  "city": "lucknow",
+  "date": "2026-12-12",
+  "mu": 24.84,
+  "sigma": 1.49,
+  "sd": 1.66,
+  "n": 16,
+  "first": "2026-12-11T01:57+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "25°C",
+  "labels": [
+   "24°C",
+   "25°C",
+   "26°C"
+  ],
+  "lo": 23.5,
+  "hi": 26.5,
+  "price": 0.84,
+  "pm": 0.722,
+  "pm_model": 0.683,
+  "edge": -0.118,
+  "level": "light",
+  "key": "lucknow|2026-12-12",
+  "tier": "test"
+ },
+ {
+  "city": "atlanta",
+  "date": "2026-12-12",
+  "mu": 12.75,
+  "sigma": 1.42,
+  "sd": 1.12,
+  "n": 18,
+  "first": "2026-12-11T01:57+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "54–55°F",
+  "labels": [
+   "52–53°F",
+   "54–55°F",
+   "56–57°F"
+  ],
+  "lo": 10.833,
+  "hi": 14.167,
+  "price": 0.96,
+  "pm": 0.808,
+  "pm_model": 0.753,
+  "edge": -0.152,
+  "level": "light",
+  "key": "atlanta|2026-12-12",
+  "tier": "test"
+ },
+ {
+  "city": "seattle",
+  "date": "2026-12-12",
+  "mu": 6.54,
+  "sigma": 1.26,
+  "sd": 0.59,
+  "n": 18,
+  "first": "2026-12-11T01:57+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "44–45°F",
+  "labels": [
+   "42–43°F",
+   "44–45°F",
+   "46–47°F"
+  ],
+  "lo": 5.278,
+  "hi": 8.611,
+  "price": 1.15,
+  "pm": 0.877,
+  "pm_model": 0.792,
+  "edge": -0.273,
+  "level": "light",
+  "key": "seattle|2026-12-12",
   "tier": "test"
  }
 ]
