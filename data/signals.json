@@ -1,71 +1,5 @@
 [
  {
-  "key": "telaviv|2026-11-11",
-  "city": "telaviv",
-  "date": "2026-11-11",
-  "label": "22°C",
-  "lo": 21.5,
-  "hi": 22.5,
-  "price": 0.215,
-  "pm": 0.27,
-  "pm_model": 0.307,
-  "mu": 22.32,
-  "sigma": 1.22,
-  "sd": 0.71,
-  "n": 9,
-  "edge": 0.055,
-  "level": "mid",
-  "first": "2026-11-10T22:43+00:00",
-  "status": "done",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-november-11-2026",
-  "win": "22°C",
-  "hit": true
- },
- {
-  "key": "shenzhen|2026-11-11",
-  "city": "shenzhen",
-  "date": "2026-11-11",
-  "label": "24°C",
-  "lo": 23.5,
-  "hi": 24.5,
-  "price": 0.18,
-  "pm": 0.258,
-  "pm_model": 0.31,
-  "mu": 24.65,
-  "sigma": 1.03,
-  "sd": 0.82,
-  "n": 9,
-  "edge": 0.078,
-  "level": "mid",
-  "first": "2026-11-11T01:00+00:00",
-  "status": "done",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-shenzhen-on-november-11-2026",
-  "win": "25°C",
-  "hit": false
- },
- {
-  "key": "london|2026-11-11",
-  "city": "london",
-  "date": "2026-11-11",
-  "label": "9°C",
-  "lo": 8.5,
-  "hi": 9.5,
-  "price": 0.2,
-  "pm": 0.274,
-  "pm_model": 0.323,
-  "mu": 9.57,
-  "sigma": 1.19,
-  "sd": 0.64,
-  "n": 10,
-  "edge": 0.074,
-  "level": "mid",
-  "first": "2026-11-11T01:00+00:00",
-  "status": "done",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-london-on-november-11-2026",
-  "win": "10°C",
-  "hit": false
- },
- {
   "city": "london",
   "date": "2026-11-13",
   "mu": 6.75,
@@ -11724,7 +11658,17 @@
   "edge": 0.011,
   "level": "light",
   "key": "telaviv|2026-12-12",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-december-12-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tel-aviv-on-december-12-2026",
+  "live": {
+   "t": "2026-12-12T09:25+00:00",
+   "pm": 0.676,
+   "val": 0.516,
+   "state": "hold",
+   "temp": 19,
+   "max": 19,
+   "hour": 11.4
+  },
+  "alerts": {}
  },
  {
   "city": "nyc",
@@ -11794,7 +11738,7 @@
    }
   ],
   "first": "2026-12-11T01:57+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-11T21:00+00:00",
   "kind": "corr",
   "label": "52–53°F",
@@ -11840,7 +11784,9 @@
   },
   "alerts": {
    "sell": "2026-12-11T17:59+00:00"
-  }
+  },
+  "win": "50–51°F",
+  "hit": true
  },
  {
   "city": "warsaw",
@@ -11944,6 +11890,16 @@
   "edge": 0.006,
   "level": "light",
   "key": "warsaw|2026-12-12",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-december-12-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-december-12-2026",
+  "live": {
+   "t": "2026-12-12T09:25+00:00",
+   "pm": 0.684,
+   "val": 0.293,
+   "state": "hold",
+   "temp": 0,
+   "max": 0,
+   "hour": 10.4
+  },
+  "alerts": {}
  }
 ]
