@@ -1824,5 +1824,22 @@
    "2°C",
    "3°C"
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "city": "chongqing",
+  "label": "11°C",
+  "win": "10°C",
+  "hit": true,
+  "price": 0.75,
+  "pm": 0.755,
+  "edge": 0.005,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "10°C",
+   "11°C",
+   "12°C"
+  ]
  }
 ]

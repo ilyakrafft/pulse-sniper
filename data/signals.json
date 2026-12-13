@@ -11338,7 +11338,7 @@
    }
   ],
   "first": "2026-12-13T01:30+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-13T08:00+00:00",
   "kind": "corr",
   "label": "11°C",
@@ -11374,14 +11374,18 @@
   "key": "chongqing|2026-12-13",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-chongqing-on-december-13-2026",
   "live": {
-   "t": "2026-12-13T01:30+00:00",
-   "pm": 0.825,
-   "val": 0.693,
-   "state": "hold",
-   "temp": 9,
+   "t": "2026-12-13T14:58+00:00",
+   "pm": 0.253,
+   "val": 1.002,
+   "state": "sell",
+   "temp": 8,
    "max": 9,
-   "hour": 9.5
+   "hour": 23.0
   },
-  "alerts": {}
+  "alerts": {
+   "sell": "2026-12-13T14:58+00:00"
+  },
+  "win": "10°C",
+  "hit": true
  }
 ]

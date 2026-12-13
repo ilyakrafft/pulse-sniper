@@ -1462,7 +1462,9 @@
     "11°C",
     "12°C"
    ],
-   "alerts": {}
+   "alerts": {},
+   "done": true,
+   "hit": true
   }
  },
  "free_week": {},
@@ -1898,6 +1900,12 @@
    "week": "2026-W50",
    "hit": false,
    "price": 0.785
+  },
+  {
+   "date": "2026-12-13",
+   "week": "2026-W50",
+   "hit": true,
+   "price": 0.75
   }
  ],
  "last_summary": "2026-W49",
