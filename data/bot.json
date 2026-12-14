@@ -1,62 +1,5 @@
 {
  "sent": {
-  "london|2026-11-22": {
-   "city": "london",
-   "date": "2026-11-22",
-   "label": "9°C",
-   "pm": 0.784,
-   "price": 0.88,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "8°C",
-    "9°C",
-    "10°C"
-   ],
-   "alerts": {
-    "sell": "2026-11-22T01:04+00:00"
-   },
-   "done": true,
-   "hit": true
-  },
-  "hongkong|2026-11-22": {
-   "city": "hongkong",
-   "date": "2026-11-22",
-   "label": "22°C",
-   "pm": 0.75,
-   "price": 0.85,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "21°C",
-    "22°C",
-    "23°C"
-   ],
-   "done": true,
-   "hit": true
-  },
-  "dallas|2026-11-22": {
-   "city": "dallas",
-   "date": "2026-11-22",
-   "label": "68–69°F",
-   "pm": 0.787,
-   "price": 0.875,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "66–67°F",
-    "68–69°F",
-    "70–71°F"
-   ],
-   "done": true,
-   "hit": true
-  },
   "busan|2026-11-23": {
    "city": "busan",
    "date": "2026-11-23",
@@ -1465,28 +1408,26 @@
    "alerts": {},
    "done": true,
    "hit": true
+  },
+  "miami|2026-12-15": {
+   "city": "miami",
+   "date": "2026-12-15",
+   "label": "82–83°F",
+   "pm": 0.834,
+   "price": 0.8,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "80–81°F",
+    "82–83°F",
+    "84–85°F"
+   ]
   }
  },
  "free_week": {},
  "log": [
-  {
-   "date": "2026-11-22",
-   "week": "2026-W47",
-   "hit": true,
-   "price": 0.875
-  },
-  {
-   "date": "2026-11-22",
-   "week": "2026-W47",
-   "hit": true,
-   "price": 0.88
-  },
-  {
-   "date": "2026-11-22",
-   "week": "2026-W47",
-   "hit": true,
-   "price": 0.85
-  },
   {
    "date": "2026-11-23",
    "week": "2026-W48",
