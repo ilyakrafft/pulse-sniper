@@ -8220,6 +8220,24 @@
  ],
  "chongqing": [
   {
+   "d": "2026-10-15",
+   "mu": 23.66,
+   "sd": 1.04,
+   "a": 23.0,
+   "m": {
+    "ecmwf_ifs025": 25.0,
+    "ecmwf_aifs025_single": 23.2,
+    "icon_seamless": 23.3,
+    "gfs_seamless": 24.5,
+    "ukmo_seamless": 22.7,
+    "gem_seamless": 22.0,
+    "jma_seamless": 22.9,
+    "cma_grapes_global": 23.2,
+    "ecmwf_ifs": 25.1
+   },
+   "bf": 1
+  },
+  {
    "d": "2026-10-16",
    "mu": 24.18,
    "sd": 1.32,
@@ -13401,6 +13419,24 @@
  ],
  "helsinki": [
   {
+   "d": "2026-10-15",
+   "mu": 10.86,
+   "sd": 0.4,
+   "a": 11.0,
+   "m": {
+    "ecmwf_ifs025": 11.3,
+    "ecmwf_aifs025_single": 11.2,
+    "icon_seamless": 10.9,
+    "gfs_seamless": 10.7,
+    "ukmo_seamless": 10.4,
+    "gem_seamless": 10.4,
+    "jma_seamless": 10.1,
+    "cma_grapes_global": 10.7,
+    "ecmwf_ifs": 11.5
+   },
+   "bf": 1
+  },
+  {
    "d": "2026-10-16",
    "mu": 12.7,
    "sd": 0.33,
@@ -14843,60 +14879,6 @@
  ],
  "moscow": [
   {
-   "d": "2026-10-12",
-   "mu": 16.29,
-   "sd": 1.08,
-   "a": 15.0,
-   "m": {
-    "ecmwf_ifs025": 16.7,
-    "ecmwf_aifs025_single": 15.8,
-    "icon_seamless": 15.2,
-    "gfs_seamless": 15.8,
-    "ukmo_seamless": 15.7,
-    "gem_seamless": 18.7,
-    "jma_seamless": 18.3,
-    "cma_grapes_global": 16.7,
-    "ecmwf_ifs": 15.9
-   },
-   "bf": 1
-  },
-  {
-   "d": "2026-10-13",
-   "mu": 11.13,
-   "sd": 0.38,
-   "a": 11.0,
-   "m": {
-    "ecmwf_ifs025": 11.2,
-    "ecmwf_aifs025_single": 11.0,
-    "icon_seamless": 11.0,
-    "gfs_seamless": 10.7,
-    "ukmo_seamless": 11.7,
-    "gem_seamless": 11.1,
-    "jma_seamless": 11.8,
-    "cma_grapes_global": 10.0,
-    "ecmwf_ifs": 11.4
-   },
-   "bf": 1
-  },
-  {
-   "d": "2026-10-14",
-   "mu": 9.53,
-   "sd": 0.87,
-   "a": 9.0,
-   "m": {
-    "ecmwf_ifs025": 10.9,
-    "ecmwf_aifs025_single": 8.6,
-    "icon_seamless": 8.8,
-    "gfs_seamless": 8.6,
-    "ukmo_seamless": 10.0,
-    "gem_seamless": 9.5,
-    "jma_seamless": 9.0,
-    "cma_grapes_global": 9.2,
-    "ecmwf_ifs": 10.5
-   },
-   "bf": 1
-  },
-  {
    "d": "2026-10-15",
    "mu": 9.3,
    "sd": 0.81,
@@ -16128,24 +16110,6 @@
   }
  ],
  "jeddah": [
-  {
-   "d": "2026-10-13",
-   "mu": 35.4,
-   "sd": 1.73,
-   "a": 35.0,
-   "m": {
-    "ecmwf_ifs025": 37.3,
-    "ecmwf_aifs025_single": 35.0,
-    "icon_seamless": 33.7,
-    "gfs_seamless": 35.4,
-    "ukmo_seamless": 37.4,
-    "gem_seamless": 34.6,
-    "jma_seamless": 30.3,
-    "cma_grapes_global": 34.4,
-    "ecmwf_ifs": 36.4
-   },
-   "bf": 1
-  },
   {
    "d": "2026-10-15",
    "mu": 35.47,
@@ -17414,42 +17378,6 @@
   }
  ],
  "munich": [
-  {
-   "d": "2026-10-13",
-   "mu": 14.57,
-   "sd": 0.74,
-   "a": 15.0,
-   "m": {
-    "ecmwf_ifs025": 13.8,
-    "ecmwf_aifs025_single": 16.2,
-    "icon_seamless": 14.8,
-    "gfs_seamless": 14.6,
-    "ukmo_seamless": 14.5,
-    "gem_seamless": 15.3,
-    "jma_seamless": 13.5,
-    "cma_grapes_global": 14.0,
-    "ecmwf_ifs": 13.7
-   },
-   "bf": 1
-  },
-  {
-   "d": "2026-10-14",
-   "mu": 17.32,
-   "sd": 0.37,
-   "a": 18.0,
-   "m": {
-    "ecmwf_ifs025": 17.3,
-    "ecmwf_aifs025_single": 17.7,
-    "icon_seamless": 17.8,
-    "gfs_seamless": 17.2,
-    "ukmo_seamless": 17.1,
-    "gem_seamless": 17.2,
-    "jma_seamless": 16.1,
-    "cma_grapes_global": 16.8,
-    "ecmwf_ifs": 17.3
-   },
-   "bf": 1
-  },
   {
    "d": "2026-10-16",
    "mu": 18.3,
@@ -22908,24 +22836,6 @@
   }
  ],
  "warsaw": [
-  {
-   "d": "2026-10-14",
-   "mu": 12.65,
-   "sd": 0.58,
-   "a": 13.0,
-   "m": {
-    "ecmwf_ifs025": 13.0,
-    "ecmwf_aifs025_single": 11.7,
-    "icon_seamless": 11.9,
-    "gfs_seamless": 13.3,
-    "ukmo_seamless": 12.6,
-    "gem_seamless": 13.3,
-    "jma_seamless": 12.6,
-    "cma_grapes_global": 12.4,
-    "ecmwf_ifs": 13.0
-   },
-   "bf": 1
-  },
   {
    "d": "2026-10-15",
    "mu": 12.88,
@@ -29975,6 +29885,24 @@
  ],
  "busan": [
   {
+   "d": "2026-10-15",
+   "mu": 22.01,
+   "sd": 0.59,
+   "a": 22.0,
+   "m": {
+    "ecmwf_ifs025": 22.0,
+    "ecmwf_aifs025_single": 22.2,
+    "icon_seamless": 22.0,
+    "gfs_seamless": 22.7,
+    "ukmo_seamless": 21.7,
+    "gem_seamless": 22.9,
+    "jma_seamless": 20.6,
+    "cma_grapes_global": 20.7,
+    "ecmwf_ifs": 21.3
+   },
+   "bf": 1
+  },
+  {
    "d": "2026-10-16",
    "mu": 24.87,
    "sd": 0.71,
@@ -31262,6 +31190,24 @@
   }
  ],
  "chengdu": [
+  {
+   "d": "2026-10-15",
+   "mu": 23.79,
+   "sd": 0.97,
+   "a": 25.0,
+   "m": {
+    "ecmwf_ifs025": 24.0,
+    "ecmwf_aifs025_single": 23.7,
+    "icon_seamless": 22.9,
+    "gfs_seamless": 25.9,
+    "ukmo_seamless": 23.7,
+    "gem_seamless": 22.5,
+    "jma_seamless": 23.8,
+    "cma_grapes_global": 23.6,
+    "ecmwf_ifs": 23.9
+   },
+   "bf": 1
+  },
   {
    "d": "2026-10-16",
    "mu": 22.49,
@@ -39214,24 +39160,6 @@
  ],
  "seattle": [
   {
-   "d": "2026-10-14",
-   "mu": 18.37,
-   "sd": 0.99,
-   "a": 19.166666666666668,
-   "m": {
-    "ecmwf_ifs025": 18.5,
-    "ecmwf_aifs025_single": 17.8,
-    "icon_seamless": 17.2,
-    "gfs_seamless": 18.8,
-    "ukmo_seamless": 18.6,
-    "gem_seamless": 19.8,
-    "jma_seamless": 16.8,
-    "cma_grapes_global": 16.5,
-    "ecmwf_ifs": 20.0
-   },
-   "bf": 1
-  },
-  {
    "d": "2026-10-15",
    "mu": 18.98,
    "sd": 1.09,
@@ -40566,6 +40494,24 @@
     "gem_regional": 6.2,
     "ens": 5.7
    }
+  },
+  {
+   "d": "2026-12-13",
+   "mu": 7.92,
+   "sd": 1.19,
+   "a": 8.055555555555555,
+   "m": {
+    "ecmwf_ifs025": 6.8,
+    "ecmwf_aifs025_single": 7.4,
+    "icon_seamless": 9.0,
+    "gfs_seamless": 8.0,
+    "ukmo_seamless": 8.8,
+    "gem_seamless": 7.9,
+    "jma_seamless": 8.4,
+    "cma_grapes_global": 3.1,
+    "ecmwf_ifs": 8.6
+   },
+   "bf": 1
   }
  ]
 }
