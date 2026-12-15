@@ -17290,5 +17290,929 @@
     "src": "data-api.binance.vision"
    }
   }
+ },
+ {
+  "key": "bitcoin-above-on-december-14-2026|38000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-14-2026",
+  "strike": 38000.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 47815.65,
+    "sigma_h": 0.007453,
+    "model": 0.9999,
+    "market": 0.9985,
+    "bid": 0.998,
+    "ask": 0.999,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "bitcoin-above-on-december-14-2026|40000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-14-2026",
+  "strike": 40000.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 47815.65,
+    "sigma_h": 0.007453,
+    "model": 0.9989,
+    "market": 0.998,
+    "bid": 0.997,
+    "ask": 0.999,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "bitcoin-above-on-december-14-2026|42000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-14-2026",
+  "strike": 42000.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 47815.65,
+    "sigma_h": 0.007453,
+    "model": 0.9943,
+    "market": 0.996,
+    "bid": 0.995,
+    "ask": 0.997,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "bitcoin-above-on-december-14-2026|44000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-14-2026",
+  "strike": 44000.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 47815.65,
+    "sigma_h": 0.007453,
+    "model": 0.9806,
+    "market": 0.9665,
+    "bid": 0.962,
+    "ask": 0.971,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "bitcoin-above-on-december-14-2026|46000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-14-2026",
+  "strike": 46000.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 47815.65,
+    "sigma_h": 0.007453,
+    "model": 0.9077,
+    "market": 0.875,
+    "bid": 0.87,
+    "ask": 0.88,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "bitcoin-above-on-december-14-2026|48000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-14-2026",
+  "strike": 48000.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 47815.65,
+    "sigma_h": 0.007453,
+    "model": 0.4435,
+    "market": 0.435,
+    "bid": 0.43,
+    "ask": 0.44,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "bitcoin-above-on-december-14-2026|50000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-14-2026",
+  "strike": 50000.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 47815.65,
+    "sigma_h": 0.007453,
+    "model": 0.0689,
+    "market": 0.065,
+    "bid": 0.06,
+    "ask": 0.07,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "bitcoin-above-on-december-14-2026|52000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-14-2026",
+  "strike": 52000.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 47815.65,
+    "sigma_h": 0.007453,
+    "model": 0.0191,
+    "market": 0.014,
+    "bid": 0.012,
+    "ask": 0.016,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "bitcoin-above-on-december-14-2026|54000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-14-2026",
+  "strike": 54000.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 47815.65,
+    "sigma_h": 0.007453,
+    "model": 0.0072,
+    "market": 0.0035,
+    "bid": 0.003,
+    "ask": 0.004,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "bitcoin-above-on-december-14-2026|56000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-14-2026",
+  "strike": 56000.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 47815.65,
+    "sigma_h": 0.007453,
+    "model": 0.0023,
+    "market": 0.0015,
+    "bid": 0.001,
+    "ask": 0.002,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "bitcoin-above-on-december-14-2026|58000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-14-2026",
+  "strike": 58000.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 47815.65,
+    "sigma_h": 0.007453,
+    "model": 0.0006,
+    "market": 0.0005,
+    "bid": null,
+    "ask": null,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "ethereum-above-on-december-14-2026|900.0",
+  "asset": "ETH",
+  "slug": "ethereum-above-on-december-14-2026",
+  "strike": 900.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 1474.42,
+    "sigma_h": 0.007503,
+    "model": 1.0,
+    "market": 0.9995,
+    "bid": null,
+    "ask": null,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "ethereum-above-on-december-14-2026|1000.0",
+  "asset": "ETH",
+  "slug": "ethereum-above-on-december-14-2026",
+  "strike": 1000.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 1474.42,
+    "sigma_h": 0.007503,
+    "model": 1.0,
+    "market": 0.9985,
+    "bid": 0.998,
+    "ask": 0.999,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "ethereum-above-on-december-14-2026|1100.0",
+  "asset": "ETH",
+  "slug": "ethereum-above-on-december-14-2026",
+  "strike": 1100.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 1474.42,
+    "sigma_h": 0.007503,
+    "model": 1.0,
+    "market": 0.998,
+    "bid": 0.997,
+    "ask": 0.999,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "ethereum-above-on-december-14-2026|1200.0",
+  "asset": "ETH",
+  "slug": "ethereum-above-on-december-14-2026",
+  "strike": 1200.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 1474.42,
+    "sigma_h": 0.007503,
+    "model": 0.9996,
+    "market": 0.9975,
+    "bid": 0.997,
+    "ask": 0.998,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "ethereum-above-on-december-14-2026|1300.0",
+  "asset": "ETH",
+  "slug": "ethereum-above-on-december-14-2026",
+  "strike": 1300.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 1474.42,
+    "sigma_h": 0.007503,
+    "model": 0.9935,
+    "market": 0.9945,
+    "bid": 0.993,
+    "ask": 0.996,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "ethereum-above-on-december-14-2026|1400.0",
+  "asset": "ETH",
+  "slug": "ethereum-above-on-december-14-2026",
+  "strike": 1400.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 1474.42,
+    "sigma_h": 0.007503,
+    "model": 0.9491,
+    "market": 0.92,
+    "bid": 0.91,
+    "ask": 0.93,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "ethereum-above-on-december-14-2026|1500.0",
+  "asset": "ETH",
+  "slug": "ethereum-above-on-december-14-2026",
+  "strike": 1500.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 1474.42,
+    "sigma_h": 0.007503,
+    "model": 0.2665,
+    "market": 0.295,
+    "bid": 0.28,
+    "ask": 0.31,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "ethereum-above-on-december-14-2026|1600.0",
+  "asset": "ETH",
+  "slug": "ethereum-above-on-december-14-2026",
+  "strike": 1600.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 1474.42,
+    "sigma_h": 0.007503,
+    "model": 0.0204,
+    "market": 0.0215,
+    "bid": 0.011,
+    "ask": 0.032,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "ethereum-above-on-december-14-2026|1700.0",
+  "asset": "ETH",
+  "slug": "ethereum-above-on-december-14-2026",
+  "strike": 1700.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 1474.42,
+    "sigma_h": 0.007503,
+    "model": 0.004,
+    "market": 0.0035,
+    "bid": 0.002,
+    "ask": 0.005,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "ethereum-above-on-december-14-2026|1800.0",
+  "asset": "ETH",
+  "slug": "ethereum-above-on-december-14-2026",
+  "strike": 1800.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 1474.42,
+    "sigma_h": 0.007503,
+    "model": 0.0005,
+    "market": 0.002,
+    "bid": 0.001,
+    "ask": 0.003,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "ethereum-above-on-december-14-2026|1900.0",
+  "asset": "ETH",
+  "slug": "ethereum-above-on-december-14-2026",
+  "strike": 1900.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 1474.42,
+    "sigma_h": 0.007503,
+    "model": 0.0,
+    "market": 0.0015,
+    "bid": 0.001,
+    "ask": 0.002,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "solana-above-on-december-14-2026|35.0",
+  "asset": "SOL",
+  "slug": "solana-above-on-december-14-2026",
+  "strike": 35.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 57.61,
+    "sigma_h": 0.007663,
+    "model": 1.0,
+    "market": 0.9985,
+    "bid": null,
+    "ask": null,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "solana-above-on-december-14-2026|40.0",
+  "asset": "SOL",
+  "slug": "solana-above-on-december-14-2026",
+  "strike": 40.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 57.61,
+    "sigma_h": 0.007663,
+    "model": 1.0,
+    "market": 0.998,
+    "bid": 0.997,
+    "ask": 0.999,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "solana-above-on-december-14-2026|45.0",
+  "asset": "SOL",
+  "slug": "solana-above-on-december-14-2026",
+  "strike": 45.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 57.61,
+    "sigma_h": 0.007663,
+    "model": 0.9999,
+    "market": 0.9865,
+    "bid": 0.975,
+    "ask": 0.998,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "solana-above-on-december-14-2026|50.0",
+  "asset": "SOL",
+  "slug": "solana-above-on-december-14-2026",
+  "strike": 50.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 57.61,
+    "sigma_h": 0.007663,
+    "model": 0.9955,
+    "market": 0.9715,
+    "bid": 0.954,
+    "ask": 0.989,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "solana-above-on-december-14-2026|55.0",
+  "asset": "SOL",
+  "slug": "solana-above-on-december-14-2026",
+  "strike": 55.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 57.61,
+    "sigma_h": 0.007663,
+    "model": 0.9324,
+    "market": 0.88,
+    "bid": 0.87,
+    "ask": 0.89,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "solana-above-on-december-14-2026|60.0",
+  "asset": "SOL",
+  "slug": "solana-above-on-december-14-2026",
+  "strike": 60.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 57.61,
+    "sigma_h": 0.007663,
+    "model": 0.0886,
+    "market": 0.15,
+    "bid": 0.14,
+    "ask": 0.16,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "solana-above-on-december-14-2026|65.0",
+  "asset": "SOL",
+  "slug": "solana-above-on-december-14-2026",
+  "strike": 65.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 57.61,
+    "sigma_h": 0.007663,
+    "model": 0.0081,
+    "market": 0.0145,
+    "bid": 0.001,
+    "ask": 0.028,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "solana-above-on-december-14-2026|70.0",
+  "asset": "SOL",
+  "slug": "solana-above-on-december-14-2026",
+  "strike": 70.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 57.61,
+    "sigma_h": 0.007663,
+    "model": 0.0007,
+    "market": 0.013,
+    "bid": 0.001,
+    "ask": 0.025,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "solana-above-on-december-14-2026|75.0",
+  "asset": "SOL",
+  "slug": "solana-above-on-december-14-2026",
+  "strike": 75.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 57.61,
+    "sigma_h": 0.007663,
+    "model": 0.0,
+    "market": 0.002,
+    "bid": 0.001,
+    "ask": 0.003,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "solana-above-on-december-14-2026|80.0",
+  "asset": "SOL",
+  "slug": "solana-above-on-december-14-2026",
+  "strike": 80.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 57.61,
+    "sigma_h": 0.007663,
+    "model": 0.0,
+    "market": 0.002,
+    "bid": 0.001,
+    "ask": 0.003,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "solana-above-on-december-14-2026|85.0",
+  "asset": "SOL",
+  "slug": "solana-above-on-december-14-2026",
+  "strike": 85.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 57.61,
+    "sigma_h": 0.007663,
+    "model": 0.0,
+    "market": 0.002,
+    "bid": 0.001,
+    "ask": 0.003,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "xrp-above-on-december-14-2026|0.3",
+  "asset": "XRP",
+  "slug": "xrp-above-on-december-14-2026",
+  "strike": 0.3,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 0.7856,
+    "sigma_h": 0.006762,
+    "model": 1.0,
+    "market": 0.985,
+    "bid": 0.971,
+    "ask": 0.999,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "xrp-above-on-december-14-2026|0.4",
+  "asset": "XRP",
+  "slug": "xrp-above-on-december-14-2026",
+  "strike": 0.4,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 0.7856,
+    "sigma_h": 0.006762,
+    "model": 1.0,
+    "market": 0.9865,
+    "bid": 0.974,
+    "ask": 0.999,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "xrp-above-on-december-14-2026|0.5",
+  "asset": "XRP",
+  "slug": "xrp-above-on-december-14-2026",
+  "strike": 0.5,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 0.7856,
+    "sigma_h": 0.006762,
+    "model": 1.0,
+    "market": 0.9885,
+    "bid": 0.988,
+    "ask": 0.989,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "xrp-above-on-december-14-2026|0.6",
+  "asset": "XRP",
+  "slug": "xrp-above-on-december-14-2026",
+  "strike": 0.6,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 0.7856,
+    "sigma_h": 0.006762,
+    "model": 1.0,
+    "market": 0.985,
+    "bid": 0.971,
+    "ask": 0.999,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "xrp-above-on-december-14-2026|0.7",
+  "asset": "XRP",
+  "slug": "xrp-above-on-december-14-2026",
+  "strike": 0.7,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 1,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 0.7856,
+    "sigma_h": 0.006762,
+    "model": 0.9939,
+    "market": 0.9805,
+    "bid": 0.964,
+    "ask": 0.997,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "xrp-above-on-december-14-2026|0.8",
+  "asset": "XRP",
+  "slug": "xrp-above-on-december-14-2026",
+  "strike": 0.8,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 0.7856,
+    "sigma_h": 0.006762,
+    "model": 0.2336,
+    "market": 0.29,
+    "bid": 0.27,
+    "ask": 0.31,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "xrp-above-on-december-14-2026|0.9",
+  "asset": "XRP",
+  "slug": "xrp-above-on-december-14-2026",
+  "strike": 0.9,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 0.7856,
+    "sigma_h": 0.006762,
+    "model": 0.003,
+    "market": 0.015,
+    "bid": 0.001,
+    "ask": 0.029,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "xrp-above-on-december-14-2026|1.0",
+  "asset": "XRP",
+  "slug": "xrp-above-on-december-14-2026",
+  "strike": 1.0,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 0.7856,
+    "sigma_h": 0.006762,
+    "model": 0.0,
+    "market": 0.0145,
+    "bid": 0.001,
+    "ask": 0.028,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "xrp-above-on-december-14-2026|1.1",
+  "asset": "XRP",
+  "slug": "xrp-above-on-december-14-2026",
+  "strike": 1.1,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 0.7856,
+    "sigma_h": 0.006762,
+    "model": 0.0,
+    "market": 0.0145,
+    "bid": 0.001,
+    "ask": 0.028,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "xrp-above-on-december-14-2026|1.2",
+  "asset": "XRP",
+  "slug": "xrp-above-on-december-14-2026",
+  "strike": 1.2,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 0.7856,
+    "sigma_h": 0.006762,
+    "model": 0.0,
+    "market": 0.0145,
+    "bid": 0.001,
+    "ask": 0.028,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "xrp-above-on-december-14-2026|1.3",
+  "asset": "XRP",
+  "slug": "xrp-above-on-december-14-2026",
+  "strike": 1.3,
+  "T": "2026-12-14T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "24": {
+    "t": "2026-12-13T17:29+00:00",
+    "tau": 23.5,
+    "spot": 0.7856,
+    "sigma_h": 0.006762,
+    "model": 0.0,
+    "market": 0.015,
+    "bid": 0.001,
+    "ask": 0.029,
+    "src": "data-api.binance.vision"
+   }
+  }
  }
 ]
