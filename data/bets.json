@@ -1841,5 +1841,56 @@
    "11°C",
    "12°C"
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "city": "miami",
+  "label": "82–83°F",
+  "win": "78–79°F",
+  "hit": false,
+  "price": 0.8,
+  "pm": 0.834,
+  "edge": 0.034,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "80–81°F",
+   "82–83°F",
+   "84–85°F"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "city": "warsaw",
+  "label": "3°C",
+  "win": "4°C",
+  "hit": true,
+  "price": 0.88,
+  "pm": 0.882,
+  "edge": 0.002,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "2°C",
+   "3°C",
+   "4°C"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "city": "chicago",
+  "label": "36–37°F",
+  "win": "34–35°F",
+  "hit": true,
+  "price": 0.797,
+  "pm": 0.799,
+  "edge": 0.002,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "34–35°F",
+   "36–37°F",
+   "38–39°F"
+  ]
  }
 ]

@@ -10986,7 +10986,7 @@
    }
   ],
   "first": "2026-12-14T05:36+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-15T21:00+00:00",
   "kind": "corr",
   "label": "82–83°F",
@@ -11030,7 +11030,9 @@
    "max": 28,
    "hour": 12.0
   },
-  "alerts": {}
+  "alerts": {},
+  "win": "78–79°F",
+  "hit": false
  },
  {
   "city": "miami",
@@ -11134,7 +11136,19 @@
   "edge": 0.025,
   "level": "light",
   "key": "miami|2026-12-16",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-miami-on-december-16-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-miami-on-december-16-2026",
+  "live": {
+   "t": "2026-12-16T07:59+00:00",
+   "pm": 0.913,
+   "val": 0.95,
+   "state": "sell",
+   "temp": 19.4,
+   "max": 19.4,
+   "hour": 3.0
+  },
+  "alerts": {
+   "sell": "2026-12-16T07:59+00:00"
+  }
  },
  {
   "city": "houston",
@@ -11238,7 +11252,19 @@
   "edge": 0.019,
   "level": "light",
   "key": "houston|2026-12-16",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-houston-on-december-16-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-houston-on-december-16-2026",
+  "live": {
+   "t": "2026-12-16T07:59+00:00",
+   "pm": 0.694,
+   "val": 0.853,
+   "state": "sell",
+   "temp": 4.4,
+   "max": 4.4,
+   "hour": 2.0
+  },
+  "alerts": {
+   "sell": "2026-12-16T07:59+00:00"
+  }
  },
  {
   "city": "warsaw",
@@ -11308,7 +11334,7 @@
    }
   ],
   "first": "2026-12-14T23:24+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-15T15:00+00:00",
   "kind": "corr",
   "label": "3°C",
@@ -11354,7 +11380,9 @@
   },
   "alerts": {
    "sell": "2026-12-15T17:00+00:00"
-  }
+  },
+  "win": "4°C",
+  "hit": true
  },
  {
   "city": "sf",
@@ -11528,7 +11556,7 @@
    }
   ],
   "first": "2026-12-15T17:00+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-15T22:00+00:00",
   "kind": "corr",
   "label": "36–37°F",
@@ -11572,6 +11600,8 @@
    "max": -0.6,
    "hour": 11.0
   },
-  "alerts": {}
+  "alerts": {},
+  "win": "34–35°F",
+  "hit": true
  }
 ]
