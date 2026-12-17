@@ -27195,7 +27195,7 @@
   "sd": 0.86,
   "n": 18,
   "first": "2026-12-15T17:00+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "56–57°F",
   "labels": [
@@ -27211,7 +27211,9 @@
   "edge": -0.193,
   "level": "light",
   "key": "dallas|2026-12-17",
-  "tier": "test"
+  "tier": "test",
+  "win": "56–57°F",
+  "hit": true
  },
  {
   "city": "jeddah",
@@ -27501,7 +27503,7 @@
   "sd": 1.31,
   "n": 16,
   "first": "2026-12-15T17:00+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "1°C",
   "labels": [
@@ -27517,7 +27519,9 @@
   "edge": 0.009,
   "level": "light",
   "key": "moscow|2026-12-17",
-  "tier": "test"
+  "tier": "test",
+  "win": "0°C",
+  "hit": true
  },
  {
   "city": "miami",
@@ -27583,7 +27587,7 @@
   "sd": 1.24,
   "n": 18,
   "first": "2026-12-15T17:00+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "74–75°F",
   "labels": [
@@ -27599,7 +27603,9 @@
   "edge": -0.194,
   "level": "light",
   "key": "la|2026-12-17",
-  "tier": "test"
+  "tier": "test",
+  "win": "74–75°F",
+  "hit": true
  },
  {
   "city": "houston",
@@ -27609,7 +27615,7 @@
   "sd": 1.15,
   "n": 18,
   "first": "2026-12-15T17:00+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "62–63°F",
   "labels": [
@@ -27625,7 +27631,9 @@
   "edge": -0.324,
   "level": "light",
   "key": "houston|2026-12-17",
-  "tier": "test"
+  "tier": "test",
+  "win": "62–63°F",
+  "hit": true
  },
  {
   "city": "singapore",
@@ -27831,7 +27839,7 @@
   "sd": 0.98,
   "n": 18,
   "first": "2026-12-15T17:00+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "36–37°F",
   "labels": [
@@ -27847,7 +27855,9 @@
   "edge": -0.14,
   "level": "light",
   "key": "chicago|2026-12-17",
-  "tier": "test"
+  "tier": "test",
+  "win": "34–35°F",
+  "hit": true
  },
  {
   "city": "lucknow",
@@ -27885,7 +27895,7 @@
   "sd": 1.57,
   "n": 18,
   "first": "2026-12-15T17:00+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "50–51°F",
   "labels": [
@@ -27901,7 +27911,9 @@
   "edge": -0.174,
   "level": "light",
   "key": "atlanta|2026-12-17",
-  "tier": "test"
+  "tier": "test",
+  "win": "50–51°F",
+  "hit": true
  },
  {
   "city": "seattle",
