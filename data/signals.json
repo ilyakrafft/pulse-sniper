@@ -11492,13 +11492,13 @@
   "key": "sf|2026-12-17",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-san-francisco-on-december-17-2026",
   "live": {
-   "t": "2026-12-17T14:35+00:00",
-   "pm": 0.925,
-   "val": 0.82,
+   "t": "2026-12-17T19:16+00:00",
+   "pm": 0.938,
+   "val": 0.845,
    "state": "hold",
-   "temp": 10.6,
-   "max": 10.6,
-   "hour": 6.6
+   "temp": 11.7,
+   "max": 11.7,
+   "hour": 11.3
   },
   "alerts": {}
  },
@@ -11686,7 +11686,7 @@
    }
   ],
   "first": "2026-12-17T00:52+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-17T21:00+00:00",
   "kind": "corr",
   "label": "76–77°F",
@@ -11722,16 +11722,18 @@
   "key": "miami|2026-12-17",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-miami-on-december-17-2026",
   "live": {
-   "t": "2026-12-17T14:35+00:00",
-   "pm": 0.821,
-   "val": 1.005,
+   "t": "2026-12-17T19:16+00:00",
+   "pm": 0.841,
+   "val": 0.991,
    "state": "sell",
-   "temp": 22.8,
+   "temp": 21.7,
    "max": 23.3,
-   "hour": 9.6
+   "hour": 14.3
   },
   "alerts": {
    "sell": "2026-12-17T14:35+00:00"
-  }
+  },
+  "win": "74–75°F",
+  "hit": true
  }
 ]

@@ -1276,7 +1276,9 @@
    ],
    "alerts": {
     "sell": "2026-12-17T14:35+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
   }
  },
  "free_week": {},
@@ -1652,6 +1654,12 @@
    "week": "2026-W51",
    "hit": true,
    "price": 0.79
+  },
+  {
+   "date": "2026-12-17",
+   "week": "2026-W51",
+   "hit": true,
+   "price": 0.792
   }
  ],
  "last_summary": "2026-W49",
