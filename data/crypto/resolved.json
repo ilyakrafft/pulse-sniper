@@ -19054,5 +19054,89 @@
     "src": "data-api.binance.vision"
    }
   }
+ },
+ {
+  "key": "bitcoin-above-on-december-16-2026|56000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-16-2026",
+  "strike": 56000.0,
+  "T": "2026-12-16T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "6": {
+    "t": "2026-12-16T12:20+00:00",
+    "tau": 4.66,
+    "spot": 43981.0,
+    "sigma_h": 0.008009,
+    "model": 0.0,
+    "market": 0.0005,
+    "bid": null,
+    "ask": null,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "bitcoin-above-on-december-16-2026|58000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-16-2026",
+  "strike": 58000.0,
+  "T": "2026-12-16T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "6": {
+    "t": "2026-12-16T12:20+00:00",
+    "tau": 4.66,
+    "spot": 43981.0,
+    "sigma_h": 0.008009,
+    "model": 0.0,
+    "market": 0.0005,
+    "bid": null,
+    "ask": null,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "bitcoin-above-on-december-16-2026|60000.0",
+  "asset": "BTC",
+  "slug": "bitcoin-above-on-december-16-2026",
+  "strike": 60000.0,
+  "T": "2026-12-16T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "6": {
+    "t": "2026-12-16T12:20+00:00",
+    "tau": 4.66,
+    "spot": 43981.0,
+    "sigma_h": 0.008009,
+    "model": 0.0,
+    "market": 0.0005,
+    "bid": null,
+    "ask": null,
+    "src": "data-api.binance.vision"
+   }
+  }
+ },
+ {
+  "key": "ethereum-above-on-december-16-2026|2000.0",
+  "asset": "ETH",
+  "slug": "ethereum-above-on-december-16-2026",
+  "strike": 2000.0,
+  "T": "2026-12-16T17:00:00+00:00",
+  "outcome": 0,
+  "snaps": {
+   "6": {
+    "t": "2026-12-16T12:20+00:00",
+    "tau": 4.66,
+    "spot": 1369.8,
+    "sigma_h": 0.008049,
+    "model": 0.0,
+    "market": 0.0005,
+    "bid": null,
+    "ask": null,
+    "src": "data-api.binance.vision"
+   }
+  }
  }
 ]
