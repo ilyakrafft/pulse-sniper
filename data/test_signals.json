@@ -28987,7 +28987,7 @@
   "sd": 0.77,
   "n": 19,
   "first": "2026-12-17T07:08+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "10°C",
   "labels": [
@@ -29003,7 +29003,9 @@
   "edge": -0.137,
   "level": "light",
   "key": "amsterdam|2026-12-19",
-  "tier": "test"
+  "tier": "test",
+  "win": "10°C",
+  "hit": true
  },
  {
   "city": "munich",
@@ -29013,7 +29015,7 @@
   "sd": 1.86,
   "n": 19,
   "first": "2026-12-17T07:08+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "6°C",
   "labels": [
@@ -29029,7 +29031,9 @@
   "edge": -0.363,
   "level": "light",
   "key": "munich|2026-12-19",
-  "tier": "test"
+  "tier": "test",
+  "win": "2°C и ниже",
+  "hit": false
  },
  {
   "city": "chongqing",
@@ -29095,7 +29099,7 @@
   "sd": 0.53,
   "n": 17,
   "first": "2026-12-17T07:08+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "1°C",
   "labels": [
@@ -29111,7 +29115,9 @@
   "edge": -0.08,
   "level": "light",
   "key": "moscow|2026-12-19",
-  "tier": "test"
+  "tier": "test",
+  "win": "0°C",
+  "hit": true
  },
  {
   "city": "madrid",
