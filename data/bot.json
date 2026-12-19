@@ -1,86 +1,5 @@
 {
  "sent": {
-  "madrid|2026-11-27": {
-   "city": "madrid",
-   "date": "2026-11-27",
-   "label": "11°C",
-   "pm": 0.767,
-   "price": 0.75,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "10°C",
-    "11°C",
-    "12°C"
-   ],
-   "alerts": {
-    "sell": "2026-11-27T16:03+00:00"
-   },
-   "done": true,
-   "hit": true
-  },
-  "hongkong|2026-11-27": {
-   "city": "hongkong",
-   "date": "2026-11-27",
-   "label": "26°C",
-   "pm": 0.737,
-   "price": 0.71,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "25°C",
-    "26°C",
-    "27°C"
-   ],
-   "done": true,
-   "hit": true
-  },
-  "wuhan|2026-11-27": {
-   "city": "wuhan",
-   "date": "2026-11-27",
-   "label": "19°C",
-   "pm": 0.812,
-   "price": 0.8,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "18°C",
-    "19°C",
-    "20°C"
-   ],
-   "alerts": {
-    "sell": "2026-11-26T16:41+00:00"
-   },
-   "done": true,
-   "hit": true
-  },
-  "miami|2026-11-27": {
-   "city": "miami",
-   "date": "2026-11-27",
-   "label": "72–73°F",
-   "pm": 0.734,
-   "price": 0.718,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "70–71°F",
-    "72–73°F",
-    "74–75°F"
-   ],
-   "alerts": {
-    "sell": "2026-11-27T06:32+00:00"
-   },
-   "done": true,
-   "hit": true
-  },
   "wuhan|2026-11-28": {
    "city": "wuhan",
    "date": "2026-11-28",
@@ -1203,30 +1122,6 @@
  },
  "free_week": {},
  "log": [
-  {
-   "date": "2026-11-27",
-   "week": "2026-W48",
-   "hit": true,
-   "price": 0.71
-  },
-  {
-   "date": "2026-11-27",
-   "week": "2026-W48",
-   "hit": true,
-   "price": 0.8
-  },
-  {
-   "date": "2026-11-27",
-   "week": "2026-W48",
-   "hit": true,
-   "price": 0.75
-  },
-  {
-   "date": "2026-11-27",
-   "week": "2026-W48",
-   "hit": true,
-   "price": 0.718
-  },
   {
    "date": "2026-11-28",
    "week": "2026-W48",

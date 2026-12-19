@@ -28231,7 +28231,7 @@
   "sd": 1.13,
   "n": 19,
   "first": "2026-12-16T18:52+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "58–59°F",
   "labels": [
@@ -28247,7 +28247,9 @@
   "edge": -0.096,
   "level": "light",
   "key": "dallas|2026-12-18",
-  "tier": "test"
+  "tier": "test",
+  "win": "60–61°F",
+  "hit": true
  },
  {
   "city": "shenzhen",
@@ -28507,7 +28509,7 @@
   "sd": 1.7,
   "n": 19,
   "first": "2026-12-16T18:52+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "76–77°F",
   "labels": [
@@ -28523,7 +28525,9 @@
   "edge": -0.176,
   "level": "light",
   "key": "la|2026-12-18",
-  "tier": "test"
+  "tier": "test",
+  "win": "74–75°F",
+  "hit": true
  },
  {
   "city": "houston",
@@ -28533,7 +28537,7 @@
   "sd": 1.38,
   "n": 19,
   "first": "2026-12-16T18:52+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "60–61°F",
   "labels": [
@@ -28549,7 +28553,9 @@
   "edge": -0.027,
   "level": "light",
   "key": "houston|2026-12-18",
-  "tier": "test"
+  "tier": "test",
+  "win": "62–63°F",
+  "hit": true
  },
  {
   "city": "warsaw",
@@ -28559,7 +28565,7 @@
   "sd": 0.98,
   "n": 21,
   "first": "2026-12-16T18:52+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "4°C",
   "labels": [
@@ -28575,7 +28581,9 @@
   "edge": -0.114,
   "level": "light",
   "key": "warsaw|2026-12-18",
-  "tier": "test"
+  "tier": "test",
+  "win": "5°C",
+  "hit": true
  },
  {
   "city": "busan",
@@ -28779,7 +28787,7 @@
   "sd": 0.79,
   "n": 19,
   "first": "2026-12-17T00:52+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "32–33°F",
   "labels": [
@@ -28795,7 +28803,9 @@
   "edge": -0.08,
   "level": "light",
   "key": "chicago|2026-12-18",
-  "tier": "test"
+  "tier": "test",
+  "win": "34–35°F",
+  "hit": true
  },
  {
   "city": "atlanta",
@@ -29223,7 +29233,7 @@
   "sd": 1.53,
   "n": 19,
   "first": "2026-12-17T07:08+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "50–51°F",
   "labels": [
@@ -29239,7 +29249,9 @@
   "edge": -0.304,
   "level": "light",
   "key": "denver|2026-12-18",
-  "tier": "test"
+  "tier": "test",
+  "win": "50–51°F",
+  "hit": true
  },
  {
   "city": "shenzhen",
