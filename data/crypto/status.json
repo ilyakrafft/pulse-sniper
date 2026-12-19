@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-18T22:44+00:00",
+ "updated": "2026-12-19T02:04+00:00",
  "assets": {
   "BTC": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 45915.11,
-   "sigma_day_pct": 3.99
+   "spot": 47028.42,
+   "sigma_day_pct": 4.11
   },
   "ETH": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 1524.29,
-   "sigma_day_pct": 4.65
+   "spot": 1566.2,
+   "sigma_day_pct": 4.71
   },
   "SOL": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 58.01,
-   "sigma_day_pct": 4.23
+   "spot": 59.68,
+   "sigma_day_pct": 4.39
   },
   "XRP": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 0.7726,
-   "sigma_day_pct": 3.68
+   "spot": 0.7935,
+   "sigma_day_pct": 3.77
   }
  },
  "rules": {
