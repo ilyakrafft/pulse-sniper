@@ -1118,6 +1118,22 @@
    },
    "done": true,
    "hit": true
+  },
+  "warsaw|2026-12-20": {
+   "city": "warsaw",
+   "date": "2026-12-20",
+   "label": "9°C",
+   "pm": 0.79,
+   "price": 0.757,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "8°C",
+    "9°C",
+    "10°C"
+   ]
   }
  },
  "free_week": {},
