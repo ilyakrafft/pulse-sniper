@@ -28483,7 +28483,7 @@
   "sd": 1.28,
   "n": 19,
   "first": "2026-12-16T18:52+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "60–61°F",
   "labels": [
@@ -28499,7 +28499,9 @@
   "edge": 0.067,
   "level": "mid",
   "key": "sf|2026-12-18",
-  "tier": "test"
+  "tier": "test",
+  "win": "56–57°F",
+  "hit": false
  },
  {
   "city": "la",
@@ -28677,7 +28679,7 @@
   "sd": 0.51,
   "n": 19,
   "first": "2026-12-16T18:52+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "50–51°F",
   "labels": [
@@ -28693,7 +28695,9 @@
   "edge": -0.109,
   "level": "light",
   "key": "seattle|2026-12-18",
-  "tier": "test"
+  "tier": "test",
+  "win": "48–49°F",
+  "hit": true
  },
  {
   "city": "munich",
@@ -29289,7 +29293,7 @@
   "sd": 1.77,
   "n": 17,
   "first": "2026-12-17T14:35+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "17°C",
   "labels": [
@@ -29305,7 +29309,9 @@
   "edge": -0.159,
   "level": "light",
   "key": "shenzhen|2026-12-19",
-  "tier": "test"
+  "tier": "test",
+  "win": "16°C",
+  "hit": true
  },
  {
   "city": "hongkong",
@@ -29315,7 +29321,7 @@
   "sd": 1.73,
   "n": 17,
   "first": "2026-12-17T14:35+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "19°C",
   "labels": [
@@ -29331,7 +29337,9 @@
   "edge": -0.176,
   "level": "light",
   "key": "hongkong|2026-12-19",
-  "tier": "test"
+  "tier": "test",
+  "win": "21°C",
+  "hit": false
  },
  {
   "city": "busan",
