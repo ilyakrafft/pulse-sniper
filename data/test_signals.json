@@ -28847,7 +28847,7 @@
   "sd": 1.54,
   "n": 17,
   "first": "2026-12-17T07:08+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "33°C",
   "labels": [
@@ -28863,7 +28863,9 @@
   "edge": -0.174,
   "level": "light",
   "key": "jeddah|2026-12-19",
-  "tier": "test"
+  "tier": "test",
+  "win": "34°C",
+  "hit": true
  },
  {
   "city": "london",
@@ -28873,7 +28875,7 @@
   "sd": 0.59,
   "n": 19,
   "first": "2026-12-17T07:08+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "11°C",
   "labels": [
@@ -28889,7 +28891,9 @@
   "edge": -0.109,
   "level": "light",
   "key": "london|2026-12-19",
-  "tier": "test"
+  "tier": "test",
+  "win": "10°C",
+  "hit": true
  },
  {
   "city": "paris",
@@ -28899,7 +28903,7 @@
   "sd": 0.93,
   "n": 19,
   "first": "2026-12-17T07:08+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "12°C",
   "labels": [
@@ -28915,7 +28919,9 @@
   "edge": -0.192,
   "level": "light",
   "key": "paris|2026-12-19",
-  "tier": "test"
+  "tier": "test",
+  "win": "12°C",
+  "hit": true
  },
  {
   "city": "telaviv",
@@ -28925,7 +28931,7 @@
   "sd": 1.32,
   "n": 17,
   "first": "2026-12-17T07:08+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "18°C",
   "labels": [
@@ -28941,7 +28947,9 @@
   "edge": -0.185,
   "level": "light",
   "key": "telaviv|2026-12-19",
-  "tier": "test"
+  "tier": "test",
+  "win": "18°C",
+  "hit": true
  },
  {
   "city": "helsinki",
@@ -29059,7 +29067,7 @@
   "sd": 1.01,
   "n": 20,
   "first": "2026-12-17T07:08+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "8°C",
   "labels": [
@@ -29075,7 +29083,9 @@
   "edge": -0.258,
   "level": "light",
   "key": "milan|2026-12-19",
-  "tier": "test"
+  "tier": "test",
+  "win": "8°C",
+  "hit": true
  },
  {
   "city": "moscow",
@@ -29111,7 +29121,7 @@
   "sd": 0.86,
   "n": 19,
   "first": "2026-12-17T07:08+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "14°C",
   "labels": [
@@ -29127,7 +29137,9 @@
   "edge": -0.188,
   "level": "light",
   "key": "madrid|2026-12-19",
-  "tier": "test"
+  "tier": "test",
+  "win": "14°C",
+  "hit": true
  },
  {
   "city": "singapore",
@@ -29193,7 +29205,7 @@
   "sd": 1.35,
   "n": 19,
   "first": "2026-12-17T07:08+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "8°C",
   "labels": [
@@ -29209,7 +29221,9 @@
   "edge": -0.225,
   "level": "light",
   "key": "warsaw|2026-12-19",
-  "tier": "test"
+  "tier": "test",
+  "win": "9°C",
+  "hit": true
  },
  {
   "city": "chengdu",
@@ -30395,6 +30409,84 @@
   "edge": -0.304,
   "level": "light",
   "key": "lucknow|2026-12-21",
+  "tier": "test"
+ },
+ {
+  "city": "hongkong",
+  "date": "2026-12-21",
+  "mu": 15.91,
+  "sigma": 1.09,
+  "sd": 0.9,
+  "n": 17,
+  "first": "2026-12-19T15:49+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "16°C",
+  "labels": [
+   "15°C",
+   "16°C",
+   "17°C"
+  ],
+  "lo": 14.5,
+  "hi": 17.5,
+  "price": 0.98,
+  "pm": 0.873,
+  "pm_model": 0.831,
+  "edge": -0.107,
+  "level": "light",
+  "key": "hongkong|2026-12-21",
+  "tier": "test"
+ },
+ {
+  "city": "warsaw",
+  "date": "2026-12-21",
+  "mu": 9.94,
+  "sigma": 1.16,
+  "sd": 1.16,
+  "n": 20,
+  "first": "2026-12-19T15:49+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "10°C",
+  "labels": [
+   "9°C",
+   "10°C",
+   "11°C"
+  ],
+  "lo": 8.5,
+  "hi": 11.5,
+  "price": 0.85,
+  "pm": 0.807,
+  "pm_model": 0.805,
+  "edge": -0.043,
+  "level": "light",
+  "key": "warsaw|2026-12-21",
+  "tier": "test"
+ },
+ {
+  "city": "busan",
+  "date": "2026-12-21",
+  "mu": 7.34,
+  "sigma": 1.16,
+  "sd": 0.79,
+  "n": 17,
+  "first": "2026-12-19T15:49+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "7°C",
+  "labels": [
+   "6°C",
+   "7°C",
+   "8°C"
+  ],
+  "lo": 5.5,
+  "hi": 8.5,
+  "price": 0.99,
+  "pm": 0.845,
+  "pm_model": 0.786,
+  "edge": -0.145,
+  "level": "light",
+  "key": "busan|2026-12-21",
   "tier": "test"
  }
 ]
