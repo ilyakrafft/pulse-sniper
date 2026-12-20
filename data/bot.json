@@ -1053,6 +1053,22 @@
    "alerts": {
     "sell": "2026-12-20T01:49+00:00"
    }
+  },
+  "hongkong|2026-12-21": {
+   "city": "hongkong",
+   "date": "2026-12-21",
+   "label": "16°C",
+   "pm": 0.851,
+   "price": 0.836,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "15°C",
+    "16°C",
+    "17°C"
+   ]
   }
  },
  "free_week": {},
@@ -1370,7 +1386,7 @@
    "price": 0.77
   }
  ],
- "last_summary": "2026-W49",
+ "last_summary": "2026-W51",
  "offset": 418675145,
  "members": [
   "12b3338af259"
