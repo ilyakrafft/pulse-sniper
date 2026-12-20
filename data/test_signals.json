@@ -29749,7 +29749,7 @@
   "sd": 1.04,
   "n": 18,
   "first": "2026-12-18T08:42+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "10°C",
   "labels": [
@@ -29765,7 +29765,9 @@
   "edge": -0.112,
   "level": "light",
   "key": "tokyo|2026-12-20",
-  "tier": "test"
+  "tier": "test",
+  "win": "11°C",
+  "hit": true
  },
  {
   "city": "warsaw",
@@ -29827,7 +29829,7 @@
   "sd": 0.62,
   "n": 20,
   "first": "2026-12-18T15:42+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "9°C",
   "labels": [
@@ -29843,7 +29845,9 @@
   "edge": -0.079,
   "level": "light",
   "key": "london|2026-12-20",
-  "tier": "test"
+  "tier": "test",
+  "win": "9°C",
+  "hit": true
  },
  {
   "city": "munich",
