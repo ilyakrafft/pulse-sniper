@@ -29575,7 +29575,7 @@
   "sd": 0.62,
   "n": 19,
   "first": "2026-12-18T08:42+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "3°C",
   "labels": [
@@ -29591,7 +29591,9 @@
   "edge": -0.078,
   "level": "light",
   "key": "helsinki|2026-12-20",
-  "tier": "test"
+  "tier": "test",
+  "win": "3°C",
+  "hit": true
  },
  {
   "city": "amsterdam",
@@ -29907,7 +29909,7 @@
   "sd": 0.54,
   "n": 17,
   "first": "2026-12-18T15:42+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "1°C",
   "labels": [
@@ -29923,7 +29925,9 @@
   "edge": -0.106,
   "level": "light",
   "key": "moscow|2026-12-20",
-  "tier": "test"
+  "tier": "test",
+  "win": "0°C",
+  "hit": true
  },
  {
   "city": "busan",
