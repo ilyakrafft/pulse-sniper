@@ -934,17 +934,25 @@ input[type="email"] { font: inherit; color: var(--fg); background: var(--surface
     var c = calcState(), bets = (state.bets || []).filter(function (r) { return r.price > 0 && r.price < 1; });
     if (c.rule === "rule") bets = bets.filter(function (r) { return r.price >= 0.70 && r.price <= 0.90; });
     bets = bets.filter(function (r) { var k = isoD(r.dt); return (!c.from || k >= c.from) && (!c.to || k <= c.to); }).sort(function (a, b) { return a.dt - b.dt; });
-    var S = Math.max(1, +c.stake || 0), pnl = 0, wins = 0, peak = 0, low = 0, run = 0;
+    var S = Math.max(1, +c.stake || 0), pnl = 0, wins = 0, peak = 0, low = 0, run = 0, curve = [0], byC = {};
     bets.forEach(function (r) {
-      var fee = c.fee ? S * 0.01 : 0, g = r.hit ? S * (1 / r.price - 1) : -S;
-      pnl += g - fee; if (r.hit) wins++; run += g - fee; peak = Math.max(peak, run); low = Math.min(low, run - peak);
+      var fee = c.fee ? S * 0.01 : 0, g = r.hit ? S * (1 / r.price - 1) : -S, net = g - fee;
+      pnl += net; if (r.hit) wins++; run += net; peak = Math.max(peak, run); low = Math.min(low, run - peak); curve.push(run);
+      var o = byC[r.c] = byC[r.c] || { n: 0, h: 0, p: 0 }; o.n++; if (r.hit) o.h++; o.p += net;
     });
-    var spent = S * bets.length;
+    var spent = S * bets.length, W = 340, H = 110, mx = Math.max.apply(null, curve.concat([1])), mn = Math.min.apply(null, curve.concat([-1])), rg = mx - mn || 1;
+    var X = function (i) { return 4 + i * (W - 8) / Math.max(1, curve.length - 1); }, Y = function (v) { return 6 + (mx - v) / rg * (H - 12); };
+    var line = curve.map(function (v, i) { return (i ? "L" : "M") + X(i).toFixed(1) + "," + Y(v).toFixed(1); }).join(" ");
+    var chart = bets.length > 1 ? '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;margin:8px 0 2px" role="img" aria-label="Накопленный итог"><line x1="0" x2="' + W + '" y1="' + Y(0) + '" y2="' + Y(0) + '" stroke="currentColor" stroke-opacity=".25" stroke-dasharray="3 4"/><path d="' + line + '" fill="none" stroke="' + (pnl >= 0 ? "#2bd67b" : "#ff5a5f") + '" stroke-width="2.2" stroke-linejoin="round"/></svg><p class="sub" style="margin:0 0 6px">Накопленный итог по дням закрытия. Пунктир это ноль.</p>' : "";
+    var cities = Object.keys(byC).filter(function (k) { return byC[k].n >= 3; }).sort(function (a, b) { return byC[b].p / byC[b].n - byC[a].p / byC[a].n; });
+    var cRow = function (id) { var o = byC[id], cc = cityById(id); return '<div class="mk-stat"><span>' + (cc ? cc.name : esc(id)) + ' · ' + o.h + ' из ' + o.n + '</span><b>' + (o.p >= 0 ? "+" : "") + usd(o.p) + '</b></div>'; };
+    var best = cities.slice(0, 3), worst = cities.length > 6 ? cities.slice(-3) : [];
+    var cityBlock = cities.length ? '<p class="sub" style="margin:10px 0 0"><b>Лучшие города</b> (от 3 сигналов)</p>' + best.map(cRow).join("") + (worst.length ? '<p class="sub" style="margin:10px 0 0"><b>Слабые города</b></p>' + worst.map(cRow).join("") : "") : "";
     return '<div class="mk-stat"><span>Сигналов закрыто</span><b>' + bets.length + '</b></div>' +
-      '<div class="mk-stat"><span>Сыграло</span><b>' + wins + ' из ' + bets.length + '</b></div>' +
+      '<div class="mk-stat"><span>Сыграло</span><b>' + wins + ' из ' + bets.length + (bets.length ? " (" + Math.round(wins / bets.length * 100) + "%)" : "") + '</b></div>' +
       '<div class="mk-stat"><span>Всего поставлено</span><b>' + usd(spent) + '</b></div>' +
       '<div class="mk-stat"><span>Итог</span><b style="color:' + (pnl >= 0 ? "var(--ok,#2bd67b)" : "var(--bad,#ff5a5f)") + '">' + (pnl >= 0 ? "+" : "") + usd(pnl) + (spent ? " (" + (pnl >= 0 ? "+" : MINUS) + Math.abs(Math.round(pnl / spent * 100)) + "%)" : "") + '</b></div>' +
-      '<div class="mk-stat"><span>Самая большая просадка</span><b>' + usd(low) + '</b></div>';
+      '<div class="mk-stat"><span>Самая большая просадка</span><b>' + usd(low) + '</b></div>' + chart + cityBlock;
   }
   function calcCard() {
     var c = calcState(), ds = (state.bets || []).map(function (r) { return isoD(r.dt); }).sort(), a = ds[0] || "", b = ds[ds.length - 1] || "";
