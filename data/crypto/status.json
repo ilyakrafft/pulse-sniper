@@ -1,26 +1,80 @@
 {
- "updated": "2026-12-20T20:35+00:00",
- "assets": {},
- "rules": {},
+ "updated": "2026-12-21T00:22+00:00",
+ "assets": {
+  "BTC": {
+   "ok": true,
+   "source": "data-api.binance.vision",
+   "spot": 46273.89,
+   "sigma_day_pct": 3.83
+  },
+  "ETH": {
+   "ok": true,
+   "source": "data-api.binance.vision",
+   "spot": 1533.41,
+   "sigma_day_pct": 4.15
+  },
+  "SOL": {
+   "ok": true,
+   "source": "data-api.binance.vision",
+   "spot": 59.2,
+   "sigma_day_pct": 4.21
+  },
+  "XRP": {
+   "ok": true,
+   "source": "data-api.binance.vision",
+   "spot": 0.7744,
+   "sigma_day_pct": 3.55
+  }
+ },
+ "rules": {
+  "bitcoin": {
+   "slug": "bitcoin-above-on-december-21-2026",
+   "end_gamma": "2026-12-21T17:00:00Z",
+   "end_assumed": "2026-12-21T17:00:00+00:00",
+   "resolutionSource": "https://www.binance.com/en/trade/BTC_USDT",
+   "text": "This market will resolve to \"Yes\" if the Binance 1 minute candle for BTC/USDT closing at 12:00 in the ET timezone (noon) on the date specified in the title has a final \"Close\" price higher than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/BTC_USDT with \"1m\" and \"Candles\" selected on the top bar.\n\nPlease note that this market is about the price according to Binance BTC/USDT, not according to other exchanges or trading pairs.\n\nPrice precision is determined by the number of decimal places in the source."
+  },
+  "ethereum": {
+   "slug": "ethereum-above-on-december-21-2026",
+   "end_gamma": "2026-12-21T17:00:00Z",
+   "end_assumed": "2026-12-21T17:00:00+00:00",
+   "resolutionSource": "https://www.binance.com/en/trade/ETH_USDT",
+   "text": "This market will resolve to \"Yes\" if the Binance 1 minute candle for ETH/USDT closing at 12:00 in the ET timezone (noon) on the date specified in the title has a final \"Close\" price higher than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the ETH/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/ETH_USDT with \"1m\" and \"Candles\" selected on the top bar.\n\nPlease note that this market is about the price according to Binance ETH/USDT, not according to other exchanges or trading pairs.\n\nPrice precision is determined by the number of decimal places in the source."
+  },
+  "solana": {
+   "slug": "solana-above-on-december-21-2026",
+   "end_gamma": "2026-12-21T17:00:00Z",
+   "end_assumed": "2026-12-21T17:00:00+00:00",
+   "resolutionSource": "https://www.binance.com/en/trade/SOL_USDT",
+   "text": "This market will resolve to \"Yes\" if the Binance 1 minute candle for SOL/USDT closing at 12:00 in the ET timezone (noon) on the date specified in the title has a final \"Close\" price higher than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the SOL/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/SOL_USDT with \"1m\" and \"Candles\" selected on the top bar.\n\nPlease note that this market is about the price according to Binance SOL/USDT, not according to other exchanges or trading pairs.\n\nPrice precision is determined by the number of decimal places in the source."
+  },
+  "xrp": {
+   "slug": "xrp-above-on-december-21-2026",
+   "end_gamma": "2026-12-21T17:00:00Z",
+   "end_assumed": "2026-12-21T17:00:00+00:00",
+   "resolutionSource": "https://www.binance.com/en/trade/XRP_USDT",
+   "text": "This market will resolve to \"Yes\" if the Binance 1 minute candle for XRP/USDT closing at 12:00 in the ET timezone (noon) on the date specified in the title has a final \"Close\" price higher than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the XRP/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/XRP_USDT with \"1m\" and \"Candles\" selected on the top bar.\n\nPlease note that this market is about the price according to Binance XRP/USDT, not according to other exchanges or trading pairs.\n\nPrice precision is determined by the number of decimal places in the source."
+  }
+ },
  "dropped": 0,
  "errors": [],
- "found_events": 0,
- "pending": 88,
- "resolved": 792,
+ "found_events": 40,
+ "pending": 44,
+ "resolved": 836,
  "scores": {
   "24": {
-   "n": 616,
-   "events": 56,
-   "brier_model": 0.0259,
-   "brier_market": 0.0264,
+   "n": 660,
+   "events": 60,
+   "brier_model": 0.0251,
+   "brier_market": 0.0255,
    "bets": 26,
    "roi": 0.145
   },
   "6": {
-   "n": 572,
-   "events": 52,
-   "brier_model": 0.0167,
-   "brier_market": 0.016,
+   "n": 616,
+   "events": 56,
+   "brier_model": 0.0161,
+   "brier_market": 0.0154,
    "bets": 34,
    "roi": -0.063
   }
