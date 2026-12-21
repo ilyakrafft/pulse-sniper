@@ -988,7 +988,9 @@
     "15°C",
     "16°C",
     "17°C"
-   ]
+   ],
+   "done": true,
+   "hit": true
   }
  },
  "free_week": {},
@@ -1286,6 +1288,12 @@
    "week": "2026-W51",
    "hit": true,
    "price": 0.757
+  },
+  {
+   "date": "2026-12-21",
+   "week": "2026-W52",
+   "hit": true,
+   "price": 0.836
   }
  ],
  "last_summary": "2026-W51",

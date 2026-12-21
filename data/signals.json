@@ -10063,7 +10063,7 @@
    }
   ],
   "first": "2026-12-20T18:46+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-21T08:00+00:00",
   "kind": "corr",
   "label": "16°C",
@@ -10097,6 +10097,8 @@
   "edge": 0.015,
   "level": "light",
   "key": "hongkong|2026-12-21",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-hong-kong-on-december-21-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-hong-kong-on-december-21-2026",
+  "win": "15°C",
+  "hit": true
  }
 ]

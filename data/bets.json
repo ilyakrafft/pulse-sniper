@@ -1977,5 +1977,22 @@
    "9°C",
    "10°C"
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "city": "hongkong",
+  "label": "16°C",
+  "win": "15°C",
+  "hit": true,
+  "price": 0.836,
+  "pm": 0.851,
+  "edge": 0.015,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "15°C",
+   "16°C",
+   "17°C"
+  ]
  }
 ]
