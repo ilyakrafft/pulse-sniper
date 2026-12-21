@@ -1960,5 +1960,22 @@
    "58–59°F",
    "60–61°F"
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "city": "warsaw",
+  "label": "9°C",
+  "win": "10°C",
+  "hit": true,
+  "price": 0.757,
+  "pm": 0.79,
+  "edge": 0.033,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "8°C",
+   "9°C",
+   "10°C"
+  ]
  }
 ]

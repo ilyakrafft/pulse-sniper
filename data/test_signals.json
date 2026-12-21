@@ -29799,7 +29799,7 @@
   "sd": 1.06,
   "n": 19,
   "first": "2026-12-18T08:42+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "9°C",
   "labels": [
@@ -29815,7 +29815,9 @@
   "edge": -0.123,
   "level": "light",
   "key": "warsaw|2026-12-20",
-  "tier": "test"
+  "tier": "test",
+  "win": "10°C",
+  "hit": true
  },
  {
   "city": "chengdu",
