@@ -30079,7 +30079,7 @@
   "sd": 0.73,
   "n": 19,
   "first": "2026-12-19T10:39+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "9°C",
   "labels": [
@@ -30095,7 +30095,9 @@
   "edge": -0.072,
   "level": "light",
   "key": "london|2026-12-21",
-  "tier": "test"
+  "tier": "test",
+  "win": "9°C",
+  "hit": true
  },
  {
   "city": "paris",
@@ -30161,7 +30163,7 @@
   "sd": 1.14,
   "n": 19,
   "first": "2026-12-19T10:39+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "4°C",
   "labels": [
@@ -30177,7 +30179,9 @@
   "edge": -0.08,
   "level": "light",
   "key": "helsinki|2026-12-21",
-  "tier": "test"
+  "tier": "test",
+  "win": "5°C",
+  "hit": true
  },
  {
   "city": "amsterdam",
@@ -30299,7 +30303,7 @@
   "sd": 0.57,
   "n": 17,
   "first": "2026-12-19T10:39+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "2°C",
   "labels": [
@@ -30315,7 +30319,9 @@
   "edge": -0.104,
   "level": "light",
   "key": "moscow|2026-12-21",
-  "tier": "test"
+  "tier": "test",
+  "win": "1°C",
+  "hit": true
  },
  {
   "city": "madrid",
@@ -30863,7 +30869,7 @@
   "sd": 0.72,
   "n": 21,
   "first": "2026-12-20T14:22+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "5°C",
   "labels": [
@@ -30879,7 +30885,9 @@
   "edge": -0.087,
   "level": "light",
   "key": "helsinki|2026-12-22",
-  "tier": "test"
+  "tier": "test",
+  "win": "5°C",
+  "hit": true
  },
  {
   "city": "hongkong",
@@ -31581,6 +31589,32 @@
   "edge": -0.151,
   "level": "light",
   "key": "wuhan|2026-12-23",
+  "tier": "test"
+ },
+ {
+  "city": "lucknow",
+  "date": "2026-12-23",
+  "mu": 23.9,
+  "sigma": 1.68,
+  "sd": 1.87,
+  "n": 17,
+  "first": "2026-12-22T00:24+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "23°C",
+  "labels": [
+   "22°C",
+   "23°C",
+   "24°C"
+  ],
+  "lo": 21.5,
+  "hi": 24.5,
+  "price": 0.74,
+  "pm": 0.607,
+  "pm_model": 0.562,
+  "edge": -0.133,
+  "level": "light",
+  "key": "lucknow|2026-12-23",
   "tier": "test"
  }
 ]

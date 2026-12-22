@@ -1,89 +1,5 @@
 {
  "sent": {
-  "telaviv|2026-11-30": {
-   "city": "telaviv",
-   "date": "2026-11-30",
-   "label": "25°C",
-   "pm": 0.773,
-   "price": 0.772,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "24°C",
-    "25°C",
-    "26°C"
-   ],
-   "alerts": {
-    "sell": "2026-11-30T09:32+00:00"
-   },
-   "done": true,
-   "hit": true
-  },
-  "munich|2026-11-30": {
-   "city": "munich",
-   "date": "2026-11-30",
-   "label": "3°C",
-   "pm": 0.737,
-   "price": 0.711,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "2°C",
-    "3°C",
-    "4°C"
-   ],
-   "alerts": {
-    "weak": "2026-11-30T10:51+00:00"
-   },
-   "done": true,
-   "hit": false
-  },
-  "chongqing|2026-11-30": {
-   "city": "chongqing",
-   "date": "2026-11-30",
-   "label": "20°C",
-   "pm": 0.729,
-   "price": 0.71,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "19°C",
-    "20°C",
-    "21°C"
-   ],
-   "alerts": {
-    "sell": "2026-11-29T16:50+00:00"
-   },
-   "done": true,
-   "hit": true
-  },
-  "la|2026-11-30": {
-   "city": "la",
-   "date": "2026-11-30",
-   "label": "70–71°F",
-   "pm": 0.72,
-   "price": 0.703,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "68–69°F",
-    "70–71°F",
-    "72–73°F"
-   ],
-   "alerts": {
-    "sell": "2026-11-30T21:59+00:00"
-   },
-   "done": true,
-   "hit": true
-  },
   "shenzhen|2026-12-01": {
    "city": "shenzhen",
    "date": "2026-12-01",
@@ -995,30 +911,6 @@
  },
  "free_week": {},
  "log": [
-  {
-   "date": "2026-11-30",
-   "week": "2026-W49",
-   "hit": true,
-   "price": 0.71
-  },
-  {
-   "date": "2026-11-30",
-   "week": "2026-W49",
-   "hit": true,
-   "price": 0.772
-  },
-  {
-   "date": "2026-11-30",
-   "week": "2026-W49",
-   "hit": false,
-   "price": 0.711
-  },
-  {
-   "date": "2026-11-30",
-   "week": "2026-W49",
-   "hit": true,
-   "price": 0.703
-  },
   {
    "date": "2026-12-01",
    "week": "2026-W49",
