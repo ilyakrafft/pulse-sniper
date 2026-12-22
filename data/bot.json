@@ -907,6 +907,39 @@
    ],
    "done": true,
    "hit": true
+  },
+  "moscow|2026-12-24": {
+   "city": "moscow",
+   "date": "2026-12-24",
+   "label": "2°C",
+   "pm": 0.817,
+   "price": 0.801,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "1°C",
+    "2°C",
+    "3°C"
+   ]
+  },
+  "tokyo|2026-12-23": {
+   "city": "tokyo",
+   "date": "2026-12-23",
+   "label": "13°C",
+   "pm": 0.763,
+   "price": 0.76,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "12°C",
+    "13°C",
+    "14°C"
+   ],
+   "alerts": {}
   }
  },
  "free_week": {},

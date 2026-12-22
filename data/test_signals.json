@@ -30975,7 +30975,7 @@
   "sd": 0.95,
   "n": 17,
   "first": "2026-12-20T14:22+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "3°C",
   "labels": [
@@ -30991,7 +30991,9 @@
   "edge": -0.128,
   "level": "light",
   "key": "moscow|2026-12-22",
-  "tier": "test"
+  "tier": "test",
+  "win": "3°C",
+  "hit": true
  },
  {
   "city": "madrid",
@@ -31029,7 +31031,7 @@
   "sd": 0.88,
   "n": 20,
   "first": "2026-12-20T14:22+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "7°C",
   "labels": [
@@ -31045,7 +31047,9 @@
   "edge": -0.148,
   "level": "light",
   "key": "warsaw|2026-12-22",
-  "tier": "test"
+  "tier": "test",
+  "win": "7°C",
+  "hit": true
  },
  {
   "city": "lucknow",
@@ -32117,6 +32121,32 @@
   "edge": -0.113,
   "level": "light",
   "key": "busan|2026-12-24",
+  "tier": "test"
+ },
+ {
+  "city": "lucknow",
+  "date": "2026-12-24",
+  "mu": 24.68,
+  "sigma": 1.71,
+  "sd": 1.91,
+  "n": 16,
+  "first": "2026-12-22T20:47+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "24°C",
+  "labels": [
+   "23°C",
+   "24°C",
+   "25°C"
+  ],
+  "lo": 22.5,
+  "hi": 25.5,
+  "price": 0.61,
+  "pm": 0.587,
+  "pm_model": 0.584,
+  "edge": -0.023,
+  "level": "light",
+  "key": "lucknow|2026-12-24",
   "tier": "test"
  }
 ]
