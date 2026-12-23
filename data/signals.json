@@ -9378,14 +9378,16 @@
   "key": "tokyo|2026-12-23",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-tokyo-on-december-23-2026",
   "live": {
-   "t": "2026-12-23T01:15+00:00",
-   "pm": 0.786,
-   "val": 0.693,
-   "state": "hold",
-   "temp": 9,
-   "max": 9,
-   "hour": 10.2
+   "t": "2026-12-23T07:47+00:00",
+   "pm": 0.001,
+   "val": 0.004,
+   "state": "weak",
+   "temp": 10,
+   "max": 10,
+   "hour": 16.8
   },
-  "alerts": {}
+  "alerts": {
+   "weak": "2026-12-23T07:47+00:00"
+  }
  }
 ]
