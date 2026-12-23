@@ -1,85 +1,5 @@
 {
  "sent": {
-  "shenzhen|2026-12-01": {
-   "city": "shenzhen",
-   "date": "2026-12-01",
-   "label": "27°C",
-   "pm": 0.75,
-   "price": 0.738,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "26°C",
-    "27°C",
-    "28°C"
-   ],
-   "alerts": {
-    "sell": "2026-11-30T16:07+00:00",
-    "weak": "2026-12-01T07:23+00:00"
-   },
-   "done": true,
-   "hit": false
-  },
-  "chengdu|2026-12-01": {
-   "city": "chengdu",
-   "date": "2026-12-01",
-   "label": "19°C",
-   "pm": 0.701,
-   "price": 0.7,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "18°C",
-    "19°C",
-    "20°C"
-   ],
-   "alerts": {},
-   "done": true,
-   "hit": false
-  },
-  "hongkong|2026-12-01": {
-   "city": "hongkong",
-   "date": "2026-12-01",
-   "label": "24°C",
-   "pm": 0.798,
-   "price": 0.796,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "23°C",
-    "24°C",
-    "25°C"
-   ],
-   "done": true,
-   "hit": true
-  },
-  "telaviv|2026-12-01": {
-   "city": "telaviv",
-   "date": "2026-12-01",
-   "label": "21°C",
-   "pm": 0.751,
-   "price": 0.741,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "20°C",
-    "21°C",
-    "22°C"
-   ],
-   "alerts": {
-    "sell": "2026-12-01T10:15+00:00"
-   },
-   "done": true,
-   "hit": true
-  },
   "london|2026-12-02": {
    "city": "london",
    "date": "2026-12-02",
@@ -944,30 +864,6 @@
  },
  "free_week": {},
  "log": [
-  {
-   "date": "2026-12-01",
-   "week": "2026-W49",
-   "hit": true,
-   "price": 0.796
-  },
-  {
-   "date": "2026-12-01",
-   "week": "2026-W49",
-   "hit": false,
-   "price": 0.738
-  },
-  {
-   "date": "2026-12-01",
-   "week": "2026-W49",
-   "hit": false,
-   "price": 0.7
-  },
-  {
-   "date": "2026-12-01",
-   "week": "2026-W49",
-   "hit": true,
-   "price": 0.741
-  },
   {
    "date": "2026-12-02",
    "week": "2026-W49",

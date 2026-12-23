@@ -31533,7 +31533,7 @@
   "sd": 0.86,
   "n": 17,
   "first": "2026-12-21T17:50+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "3°C",
   "labels": [
@@ -31549,7 +31549,9 @@
   "edge": -0.139,
   "level": "light",
   "key": "moscow|2026-12-23",
-  "tier": "test"
+  "tier": "test",
+  "win": "3°C",
+  "hit": true
  },
  {
   "city": "warsaw",
@@ -31559,7 +31561,7 @@
   "sd": 0.57,
   "n": 20,
   "first": "2026-12-21T17:50+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "6°C",
   "labels": [
@@ -31575,7 +31577,9 @@
   "edge": -0.085,
   "level": "light",
   "key": "warsaw|2026-12-23",
-  "tier": "test"
+  "tier": "test",
+  "win": "6°C",
+  "hit": true
  },
  {
   "city": "busan",
@@ -32147,6 +32151,32 @@
   "edge": -0.023,
   "level": "light",
   "key": "lucknow|2026-12-24",
+  "tier": "test"
+ },
+ {
+  "city": "telaviv",
+  "date": "2026-12-24",
+  "mu": 27.16,
+  "sigma": 1.52,
+  "sd": 1.66,
+  "n": 17,
+  "first": "2026-12-23T01:15+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "27°C",
+  "labels": [
+   "26°C",
+   "27°C",
+   "28°C"
+  ],
+  "lo": 25.5,
+  "hi": 28.5,
+  "price": 0.713,
+  "pm": 0.665,
+  "pm_model": 0.675,
+  "edge": -0.048,
+  "level": "light",
+  "key": "telaviv|2026-12-24",
   "tier": "test"
  }
 ]
