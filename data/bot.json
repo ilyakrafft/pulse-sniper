@@ -861,7 +861,9 @@
    ],
    "alerts": {
     "weak": "2026-12-23T07:47+00:00"
-   }
+   },
+   "done": true,
+   "hit": false
   }
  },
  "free_week": {},
@@ -1117,6 +1119,12 @@
    "week": "2026-W52",
    "hit": true,
    "price": 0.836
+  },
+  {
+   "date": "2026-12-23",
+   "week": "2026-W52",
+   "hit": false,
+   "price": 0.76
   }
  ],
  "last_summary": "2026-W51",
