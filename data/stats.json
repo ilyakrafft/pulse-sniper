@@ -35490,5 +35490,35 @@
    "jma_msm": 12.1,
    "ens": 11.62
   }
+ },
+ {
+  "date": "2026-12-23",
+  "city": "munich",
+  "k": 5,
+  "p": 0.801,
+  "actual": 6,
+  "hit": true,
+  "v": {
+   "ecmwf_ifs025": 4.3,
+   "ecmwf_aifs025_single": 4.7,
+   "icon_seamless": 5.4,
+   "gfs_seamless": 3.7,
+   "ukmo_seamless": 5.3,
+   "meteofrance_seamless": 5.1,
+   "gem_seamless": 4.7,
+   "jma_seamless": 4.1,
+   "cma_grapes_global": 1.9,
+   "ecmwf_ifs": 4.1,
+   "gfs_global": 3.7,
+   "gem_global": 4.7,
+   "ukmo_global_deterministic_10km": 5.3,
+   "meteofrance_arpege_world": 4.6,
+   "jma_gsm": 4.1,
+   "icon_d2": 5.2,
+   "icon_eu": 4.9,
+   "meteofrance_arpege_europe": 4.5,
+   "dmi_harmonie_arome_europe": 4.8,
+   "ens": 4.49
+  }
  }
 ]

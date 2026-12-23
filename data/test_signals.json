@@ -31225,7 +31225,7 @@
   "sd": 0.76,
   "n": 19,
   "first": "2026-12-21T07:49+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "5°C",
   "labels": [
@@ -31241,7 +31241,9 @@
   "edge": -0.192,
   "level": "light",
   "key": "munich|2026-12-23",
-  "tier": "test"
+  "tier": "test",
+  "win": "6°C",
+  "hit": true
  },
  {
   "city": "chongqing",
