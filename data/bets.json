@@ -2011,5 +2011,22 @@
    "13°C",
    "14°C"
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "city": "moscow",
+  "label": "2°C",
+  "win": "1°C",
+  "hit": true,
+  "price": 0.801,
+  "pm": 0.817,
+  "edge": 0.016,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "1°C",
+   "2°C",
+   "3°C"
+  ]
  }
 ]
