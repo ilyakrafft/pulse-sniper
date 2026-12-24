@@ -8930,7 +8930,19 @@
   "edge": 0.06,
   "level": "mid",
   "key": "moscow|2026-12-25",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-moscow-on-december-25-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-moscow-on-december-25-2026",
+  "live": {
+   "t": "2026-12-24T21:27+00:00",
+   "pm": 0.95,
+   "val": 1.01,
+   "state": "sell",
+   "temp": -1,
+   "max": -1,
+   "hour": 0.5
+  },
+  "alerts": {
+   "sell": "2026-12-24T21:27+00:00"
+  }
  },
  {
   "city": "wuhan",
@@ -9036,13 +9048,13 @@
   "key": "wuhan|2026-12-25",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-wuhan-on-december-25-2026",
   "live": {
-   "t": "2026-12-24T16:22+00:00",
-   "pm": 0.842,
-   "val": 0.712,
+   "t": "2026-12-24T21:27+00:00",
+   "pm": 0.861,
+   "val": 0.722,
    "state": "hold",
-   "temp": 5,
-   "max": 5,
-   "hour": 0.4
+   "temp": 2,
+   "max": 6,
+   "hour": 5.5
   },
   "alerts": {}
  },

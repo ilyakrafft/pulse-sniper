@@ -31731,7 +31731,7 @@
   "sd": 0.66,
   "n": 19,
   "first": "2026-12-22T06:59+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "14°C",
   "labels": [
@@ -31747,7 +31747,9 @@
   "edge": -0.162,
   "level": "light",
   "key": "london|2026-12-24",
-  "tier": "test"
+  "tier": "test",
+  "win": "14°C",
+  "hit": true
  },
  {
   "city": "paris",
@@ -31757,7 +31759,7 @@
   "sd": 1.2,
   "n": 19,
   "first": "2026-12-22T06:59+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "11°C",
   "labels": [
@@ -31773,7 +31775,9 @@
   "edge": -0.174,
   "level": "light",
   "key": "paris|2026-12-24",
-  "tier": "test"
+  "tier": "test",
+  "win": "11°C",
+  "hit": true
  },
  {
   "city": "munich",
