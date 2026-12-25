@@ -764,7 +764,8 @@
     "4°C",
     "5°C",
     "6°C"
-   ]
+   ],
+   "alerts": {}
   },
   "helsinki|2026-12-25": {
    "city": "helsinki",
@@ -781,7 +782,9 @@
     "3°C",
     "4°C"
    ],
-   "alerts": {}
+   "alerts": {},
+   "done": true,
+   "hit": true
   }
  },
  "free_week": {},
@@ -1013,6 +1016,12 @@
    "week": "2026-W52",
    "hit": false,
    "price": 0.752
+  },
+  {
+   "date": "2026-12-25",
+   "week": "2026-W52",
+   "hit": true,
+   "price": 0.861
   }
  ],
  "last_summary": "2026-W51",

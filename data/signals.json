@@ -8706,7 +8706,17 @@
   "edge": 0.011,
   "level": "light",
   "key": "wuhan|2026-12-26",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-wuhan-on-december-26-2026"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-wuhan-on-december-26-2026",
+  "live": {
+   "t": "2026-12-25T16:28+00:00",
+   "pm": 0.862,
+   "val": 0.68,
+   "state": "hold",
+   "temp": 1,
+   "max": 1,
+   "hour": 0.5
+  },
+  "alerts": {}
  },
  {
   "city": "helsinki",
@@ -8776,7 +8786,7 @@
    }
   ],
   "first": "2026-12-25T01:43+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-25T14:00+00:00",
   "kind": "corr",
   "label": "3°C",
@@ -8812,14 +8822,18 @@
   "key": "helsinki|2026-12-25",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-helsinki-on-december-25-2026",
   "live": {
-   "t": "2026-12-25T08:54+00:00",
-   "pm": 0.854,
-   "val": 0.861,
-   "state": "hold",
-   "temp": 3,
-   "max": 3,
-   "hour": 10.9
+   "t": "2026-12-25T16:28+00:00",
+   "pm": 0.865,
+   "val": 0.952,
+   "state": "sell",
+   "temp": 4,
+   "max": 4,
+   "hour": 18.5
   },
-  "alerts": {}
+  "alerts": {
+   "sell": "2026-12-25T16:28+00:00"
+  },
+  "win": "4°C",
+  "hit": true
  }
 ]

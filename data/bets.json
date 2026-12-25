@@ -2062,5 +2062,22 @@
    "8°C",
    "9°C"
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "city": "helsinki",
+  "label": "3°C",
+  "win": "4°C",
+  "hit": true,
+  "price": 0.861,
+  "pm": 0.867,
+  "edge": 0.006,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "2°C",
+   "3°C",
+   "4°C"
+  ]
  }
 ]
