@@ -2045,5 +2045,22 @@
    "0°C",
    "1°C"
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "city": "wuhan",
+  "label": "8°C",
+  "win": "10°C",
+  "hit": false,
+  "price": 0.752,
+  "pm": 0.765,
+  "edge": 0.013,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "7°C",
+   "8°C",
+   "9°C"
+  ]
  }
 ]
