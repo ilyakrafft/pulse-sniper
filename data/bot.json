@@ -785,6 +785,23 @@
    "alerts": {},
    "done": true,
    "hit": true
+  },
+  "moscow|2026-12-26": {
+   "city": "moscow",
+   "date": "2026-12-26",
+   "label": "-1°C",
+   "pm": 0.856,
+   "price": 0.828,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "-2°C",
+    "-1°C",
+    "0°C"
+   ],
+   "alerts": {}
   }
  },
  "free_week": {},
