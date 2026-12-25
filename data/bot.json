@@ -1,65 +1,5 @@
 {
  "sent": {
-  "nyc|2026-12-03": {
-   "city": "nyc",
-   "date": "2026-12-03",
-   "label": "54–55°F",
-   "pm": 0.797,
-   "price": 0.76,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "52–53°F",
-    "54–55°F",
-    "56–57°F"
-   ],
-   "alerts": {
-    "sell": "2026-12-03T06:22+00:00"
-   },
-   "done": true,
-   "hit": true
-  },
-  "hongkong|2026-12-03": {
-   "city": "hongkong",
-   "date": "2026-12-03",
-   "label": "27°C",
-   "pm": 0.762,
-   "price": 0.76,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "26°C",
-    "27°C",
-    "28°C"
-   ],
-   "done": true,
-   "hit": true
-  },
-  "paris|2026-12-03": {
-   "city": "paris",
-   "date": "2026-12-03",
-   "label": "10°C",
-   "pm": 0.807,
-   "price": 0.77,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "9°C",
-    "10°C",
-    "11°C"
-   ],
-   "alerts": {
-    "sell": "2026-12-03T06:22+00:00"
-   },
-   "done": true,
-   "hit": false
-  },
   "warsaw|2026-12-04": {
    "city": "warsaw",
    "date": "2026-12-04",
@@ -98,27 +38,6 @@
    ],
    "alerts": {
     "sell": "2026-12-04T01:17+00:00"
-   },
-   "done": true,
-   "hit": true
-  },
-  "warsaw|2026-12-03": {
-   "city": "warsaw",
-   "date": "2026-12-03",
-   "label": "3°C",
-   "pm": 0.782,
-   "price": 0.778,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "2°C",
-    "3°C",
-    "4°C"
-   ],
-   "alerts": {
-    "weak": "2026-12-03T14:13+00:00"
    },
    "done": true,
    "hit": true
@@ -808,7 +727,9 @@
    ],
    "alerts": {
     "sell": "2026-12-24T21:27+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
   },
   "wuhan|2026-12-25": {
    "city": "wuhan",
@@ -842,34 +763,27 @@
     "5°C",
     "6°C"
    ]
+  },
+  "helsinki|2026-12-25": {
+   "city": "helsinki",
+   "date": "2026-12-25",
+   "label": "3°C",
+   "pm": 0.867,
+   "price": 0.861,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "2°C",
+    "3°C",
+    "4°C"
+   ],
+   "alerts": {}
   }
  },
  "free_week": {},
  "log": [
-  {
-   "date": "2026-12-03",
-   "week": "2026-W49",
-   "hit": true,
-   "price": 0.76
-  },
-  {
-   "date": "2026-12-03",
-   "week": "2026-W49",
-   "hit": false,
-   "price": 0.77
-  },
-  {
-   "date": "2026-12-03",
-   "week": "2026-W49",
-   "hit": true,
-   "price": 0.778
-  },
-  {
-   "date": "2026-12-03",
-   "week": "2026-W49",
-   "hit": true,
-   "price": 0.76
-  },
   {
    "date": "2026-12-04",
    "week": "2026-W49",
@@ -1085,6 +999,12 @@
    "week": "2026-W52",
    "hit": true,
    "price": 0.801
+  },
+  {
+   "date": "2026-12-25",
+   "week": "2026-W52",
+   "hit": true,
+   "price": 0.757
   }
  ],
  "last_summary": "2026-W51",

@@ -2028,5 +2028,22 @@
    "2°C",
    "3°C"
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "city": "moscow",
+  "label": "0°C",
+  "win": "-1°C",
+  "hit": true,
+  "price": 0.757,
+  "pm": 0.817,
+  "edge": 0.06,
+  "level": "mid",
+  "kind": "corr",
+  "labels": [
+   "-1°C",
+   "0°C",
+   "1°C"
+  ]
  }
 ]
