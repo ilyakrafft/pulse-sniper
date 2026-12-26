@@ -33103,7 +33103,7 @@
   "sd": 1.32,
   "n": 17,
   "first": "2026-12-24T08:43+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "-2°C",
   "labels": [
@@ -33119,7 +33119,9 @@
   "edge": -0.313,
   "level": "light",
   "key": "moscow|2026-12-26",
-  "tier": "test"
+  "tier": "test",
+  "win": "-2°C",
+  "hit": true
  },
  {
   "city": "madrid",
@@ -34333,6 +34335,32 @@
   "edge": -0.147,
   "level": "light",
   "key": "lucknow|2026-12-27",
+  "tier": "test"
+ },
+ {
+  "city": "moscow",
+  "date": "2026-12-28",
+  "mu": -1.08,
+  "sigma": 1.09,
+  "sd": 1.08,
+  "n": 17,
+  "first": "2026-12-26T23:35+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "-1°C",
+  "labels": [
+   "-2°C",
+   "-1°C",
+   "0°C"
+  ],
+  "lo": -2.5,
+  "hi": 0.5,
+  "price": 0.91,
+  "pm": 0.845,
+  "pm_model": 0.831,
+  "edge": -0.065,
+  "level": "light",
+  "key": "moscow|2026-12-28",
   "tier": "test"
  }
 ]

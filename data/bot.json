@@ -724,7 +724,26 @@
    ],
    "alerts": {
     "sell": "2026-12-26T08:31+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
+  },
+  "wuhan|2026-12-27": {
+   "city": "wuhan",
+   "date": "2026-12-27",
+   "label": "8°C",
+   "pm": 0.772,
+   "price": 0.759,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "7°C",
+    "8°C",
+    "9°C"
+   ],
+   "alerts": {}
   }
  },
  "free_week": {},
@@ -944,6 +963,12 @@
    "week": "2026-W52",
    "hit": true,
    "price": 0.78
+  },
+  {
+   "date": "2026-12-26",
+   "week": "2026-W52",
+   "hit": true,
+   "price": 0.828
   }
  ],
  "last_summary": "2026-W51",
