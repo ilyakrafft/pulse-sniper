@@ -32935,7 +32935,7 @@
   "sd": 0.74,
   "n": 19,
   "first": "2026-12-24T08:43+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "6°C",
   "labels": [
@@ -32951,7 +32951,9 @@
   "edge": -0.21,
   "level": "light",
   "key": "helsinki|2026-12-26",
-  "tier": "test"
+  "tier": "test",
+  "win": "6°C",
+  "hit": true
  },
  {
   "city": "amsterdam",
@@ -33127,7 +33129,7 @@
   "sd": 1.54,
   "n": 19,
   "first": "2026-12-24T08:43+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "15°C",
   "labels": [
@@ -33143,7 +33145,9 @@
   "edge": -0.187,
   "level": "light",
   "key": "madrid|2026-12-26",
-  "tier": "test"
+  "tier": "test",
+  "win": "16°C",
+  "hit": true
  },
  {
   "city": "singapore",
@@ -33209,7 +33213,7 @@
   "sd": 0.79,
   "n": 19,
   "first": "2026-12-24T08:43+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "5°C",
   "labels": [
@@ -33225,7 +33229,9 @@
   "edge": -0.054,
   "level": "light",
   "key": "warsaw|2026-12-26",
-  "tier": "test"
+  "tier": "test",
+  "win": "4°C",
+  "hit": true
  },
  {
   "city": "busan",
