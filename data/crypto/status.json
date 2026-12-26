@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-26T09:49+00:00",
+ "updated": "2026-12-26T16:18+00:00",
  "assets": {
   "BTC": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 48948.02,
-   "sigma_day_pct": 3.17
+   "spot": 49364.54,
+   "sigma_day_pct": 3.07
   },
   "ETH": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 1563.77,
-   "sigma_day_pct": 3.31
+   "spot": 1576.33,
+   "sigma_day_pct": 3.16
   },
   "SOL": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 59.87,
-   "sigma_day_pct": 3.27
+   "spot": 60.02,
+   "sigma_day_pct": 3.14
   },
   "XRP": {
    "ok": true,
    "source": "data-api.binance.vision",
-   "spot": 0.8029,
-   "sigma_day_pct": 3.11
+   "spot": 0.8042,
+   "sigma_day_pct": 2.98
   }
  },
  "rules": {
@@ -59,7 +59,7 @@
  "dropped": 0,
  "errors": [],
  "found_events": 40,
- "pending": 44,
+ "pending": 88,
  "resolved": 924,
  "scores": {
   "24": {
