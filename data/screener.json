@@ -1,188 +1,188 @@
 {
- "updated": "2026-12-27T07:07+00:00",
+ "updated": "2026-12-27T14:28+00:00",
  "cats": {
   "politics": [
    {
-    "title": "Will the U.S. invade Cuba in 2026?",
-    "slug": "will-the-us-invade-cuba-in-2026",
-    "end": "2027-01-01T04:59:00Z",
-    "vol24": 849921,
-    "n": 1,
-    "q": "Will the U.S. invade Cuba in 2026?",
-    "yes": 0.057
-   },
-   {
-    "title": "Presidential Election Winner 2028",
-    "slug": "presidential-election-winner-2028",
+    "title": "Democratic Presidential Nominee 2028",
+    "slug": "democratic-presidential-nominee-2028",
     "end": "2028-11-08T04:59:00Z",
-    "vol24": 687879,
+    "vol24": 1274525,
     "n": 128,
-    "q": "LeBron James",
+    "q": "Oprah Winfrey",
     "yes": 0.001
    },
    {
     "title": "French Presidential Election Winner",
     "slug": "next-french-presidential-election",
     "end": "2027-04-19T03:59:00Z",
-    "vol24": 653950,
+    "vol24": 699437,
     "n": 128,
     "q": "David Lisnard",
     "yes": 0.293
    },
    {
-    "title": "Democratic Presidential Nominee 2028",
-    "slug": "democratic-presidential-nominee-2028",
+    "title": "Will the U.S. invade Cuba in 2026?",
+    "slug": "will-the-us-invade-cuba-in-2026",
+    "end": "2027-01-01T04:59:00Z",
+    "vol24": 561843,
+    "n": 1,
+    "q": "Will the U.S. invade Cuba in 2026?",
+    "yes": 0.048
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "slug": "presidential-election-winner-2028",
     "end": "2028-11-08T04:59:00Z",
-    "vol24": 532687,
+    "vol24": 295363,
     "n": 128,
-    "q": "Oprah Winfrey",
+    "q": "LeBron James",
     "yes": 0.001
    },
    {
-    "title": "Republican Presidential Nominee 2028",
-    "slug": "republican-presidential-nominee-2028",
-    "end": "2028-11-08T04:59:00Z",
-    "vol24": 407657,
-    "n": 128,
-    "q": "Byron Donalds",
+    "title": "Trump out as President before 2027?",
+    "slug": "trump-out-as-president-before-2027",
+    "end": "2027-01-01T04:59:00Z",
+    "vol24": 269456,
+    "n": 1,
+    "q": "Trump out as President before 2027?",
     "yes": 0.003
    },
    {
     "title": "Putin out as President of Russia by...?",
     "slug": "putin-out-before-2027",
     "end": "2027-07-01T03:59:00Z",
-    "vol24": 327373,
+    "vol24": 265833,
     "n": 3,
     "q": "December 31, 2026",
+    "yes": 0.003
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "end": "2027-01-01T04:59:00Z",
+    "vol24": 252917,
+    "n": 1,
+    "q": "Will the Iranian regime fall before 2027?",
     "yes": 0.003
    },
    {
     "title": "Elon Musk # tweets December 22 - December 29, 2026?",
     "slug": "elon-musk-of-tweets-december-22-december-29-2026",
     "end": "2026-12-29T17:00:00Z",
-    "vol24": 240986,
+    "vol24": 252639,
     "n": 17,
     "q": "280-299",
     "yes": 0.002
    },
    {
-    "title": "Will the Iranian regime fall before 2027?",
-    "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
-    "end": "2027-01-01T04:59:00Z",
-    "vol24": 151038,
-    "n": 1,
-    "q": "Will the Iranian regime fall before 2027?",
+    "title": "Republican Presidential Nominee 2028",
+    "slug": "republican-presidential-nominee-2028",
+    "end": "2028-11-08T04:59:00Z",
+    "vol24": 187699,
+    "n": 128,
+    "q": "Byron Donalds",
     "yes": 0.003
    },
    {
-    "title": "Cuba leader Miguel Diaz-Canel in US custody by...?",
-    "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30",
-    "end": "2028-01-01T04:59:00Z",
-    "vol24": 144209,
-    "n": 4,
-    "q": "December 31",
-    "yes": 0.044
-   },
-   {
-    "title": "US-Iran effective ceasefire continues through...?",
-    "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-    "end": "2027-02-01T04:59:00Z",
-    "vol24": 138124,
-    "n": 5,
-    "q": "December 31, 2026",
-    "yes": 0.86
+    "title": "Will the U.S. invade Iran before 2027?",
+    "slug": "will-the-us-invade-iran-before-2027",
+    "end": "2027-01-01T04:59:00Z",
+    "vol24": 185013,
+    "n": 1,
+    "q": "Will the U.S. invade Iran before 2027?",
+    "yes": 0.004
    }
   ],
   "sports": [
    {
-    "title": "Suns vs. Mavericks",
-    "slug": "nba-phx-dal-2026-12-26",
-    "end": "2026-12-27T01:00:00Z",
-    "vol24": 1737401,
-    "n": 1,
-    "q": "Cooper Flagg: Rebounds O/U 6.5",
-    "yes": 0.175
-   },
-   {
-    "title": "Patriots vs. Jets",
-    "slug": "nfl-ne-nyj-2026-12-27",
-    "end": "2026-12-27T18:00:00Z",
-    "vol24": 311281,
-    "n": 299,
-    "q": "Spread -2.5",
-    "yes": 0.525
-   },
-   {
-    "title": "Panthers vs. Steelers",
-    "slug": "nfl-car-pit-2026-12-27",
-    "end": "2026-12-27T05:00:00Z",
-    "vol24": 211968,
-    "n": 298,
-    "q": "Spread -2.5",
-    "yes": 0.545
-   },
-   {
-    "title": "Thunder vs. Rockets",
-    "slug": "nba-okc-hou-2026-12-27",
-    "end": "2026-12-27T20:30:00Z",
-    "vol24": 197066,
-    "n": 291,
-    "q": "Thunder vs. Rockets",
-    "yes": 0.105
-   },
-   {
     "title": "Coventry City FC vs. Chelsea FC",
     "slug": "epl-cov-che-2026-12-27",
     "end": "2026-12-27T14:00:00Z",
-    "vol24": 178534,
+    "vol24": 865415,
     "n": 3,
     "q": "Chelsea FC",
-    "yes": 0.585
+    "yes": 0.775
    },
    {
-    "title": "EPL: 2027 Champion",
-    "slug": "epl-2027-champion-20260701200428749",
-    "end": "2027-06-15T03:59:00Z",
-    "vol24": 167960,
-    "n": 24,
-    "q": "Manchester City",
-    "yes": 0.079
+    "title": "Dota 2: Xtreme Gaming vs Team Tidebound (BO5) - ESL Challenger China Playoffs",
+    "slug": "dota2-xtreme-tt2-2026-12-27",
+    "end": "2026-12-27T15:00:00Z",
+    "vol24": 735548,
+    "n": 6,
+    "q": "Match Winner",
+    "yes": 1.0
    },
    {
-    "title": "W35 Pune: Victoria Milovanova vs Sahaja Yamalapalli",
-    "slug": "itf-milova2-yamala1-2026-12-27",
-    "end": "2027-01-03T04:30:00Z",
-    "vol24": 159937,
-    "n": 1,
-    "q": "W35 Pune: Victoria Milovanova vs Sahaja Yamalapalli",
-    "yes": 0.285
+    "title": "49ers vs. Chiefs",
+    "slug": "nfl-sf-kc-2026-12-27",
+    "end": "2026-12-27T21:25:00Z",
+    "vol24": 725351,
+    "n": 298,
+    "q": "O/U 46.5",
+    "yes": 0.535
    },
    {
     "title": "Coventry City FC vs. Chelsea FC - More Markets",
     "slug": "epl-cov-che-2026-12-27-more-markets",
     "end": "2026-12-27T14:00:00Z",
-    "vol24": 150438,
-    "n": 50,
+    "vol24": 707209,
+    "n": 48,
     "q": "O/U 2.5",
-    "yes": 0.585
+    "yes": 0.655
    },
    {
-    "title": "Buccaneers vs. Falcons",
-    "slug": "nfl-tb-atl-2026-12-27",
-    "end": "2026-12-27T05:00:00Z",
-    "vol24": 147736,
+    "title": "Patriots vs. Jets",
+    "slug": "nfl-ne-nyj-2026-12-27",
+    "end": "2026-12-27T18:00:00Z",
+    "vol24": 468549,
     "n": 299,
-    "q": "Buccaneers vs. Falcons",
-    "yes": 0.615
+    "q": "Patriots vs. Jets",
+    "yes": 0.445
    },
    {
-    "title": "Pro Football: 2027 Champion",
-    "slug": "pro-football-2027-champion-20260729185915366",
-    "end": "2027-04-01T03:59:00Z",
-    "vol24": 143537,
-    "n": 19,
-    "q": "Carolina Panthers",
-    "yes": 0.015
+    "title": "Dota 2: Yellow Submarine vs RISE (BO3) - EPL Masters Playoffs",
+    "slug": "dota2-yes-rise1-2026-12-27",
+    "end": "2026-12-27T19:00:00Z",
+    "vol24": 467829,
+    "n": 5,
+    "q": "Game 1 Winner",
+    "yes": 1.0
+   },
+   {
+    "title": "Dota 2: Zero Tenacity vs MODUS (BO3) - CIS Battle Playoffs",
+    "slug": "dota2-z10-modus-2026-12-27",
+    "end": "2026-12-27T17:00:00Z",
+    "vol24": 456935,
+    "n": 4,
+    "q": "Match Winner",
+    "yes": 1.0
+   },
+   {
+    "title": "Manchester United FC vs. Nottingham Forest FC",
+    "slug": "epl-mun-not-2026-12-27",
+    "end": "2026-12-27T16:30:00Z",
+    "vol24": 377041,
+    "n": 3,
+    "q": "Manchester United FC",
+    "yes": 0.465
+   },
+   {
+    "title": "Heart of Midlothian FC vs. Hibernian FC",
+    "slug": "scop-hmi-hib-2026-12-27",
+    "end": "2026-12-27T12:00:00Z",
+    "vol24": 368352,
+    "n": 3,
+    "q": "Heart of Midlothian FC",
+    "yes": 1.0
+   },
+   {
+    "title": "Thunder vs. Rockets",
+    "slug": "nba-okc-hou-2026-12-27",
+    "end": "2026-12-27T20:30:00Z",
+    "vol24": 351421,
+    "n": 468,
+    "q": "Thunder vs. Rockets",
+    "yes": 0.095
    }
   ],
   "crypto": [
@@ -190,91 +190,91 @@
     "title": "Will Satoshi move any Bitcoin by...?",
     "slug": "will-satoshi-move-any-bitcoin-in-2026",
     "end": "2028-01-01T04:59:00Z",
-    "vol24": 390932,
+    "vol24": 512521,
     "n": 3,
     "q": "December 31, 2026",
     "yes": 0.007
    },
    {
-    "title": "What price will Bitcoin hit in December?",
-    "slug": "what-price-will-bitcoin-hit-in-december-2026",
-    "end": "2027-01-01T05:00:00Z",
-    "vol24": 207830,
-    "n": 23,
-    "q": "↓ 40,000",
-    "yes": 0.029
-   },
-   {
-    "title": "What price will Bitcoin hit in 2026?",
-    "slug": "what-price-will-bitcoin-hit-before-2027",
-    "end": "2027-01-01T05:00:00Z",
-    "vol24": 175479,
-    "n": 29,
-    "q": "↓ 40,000",
-    "yes": 0.029
-   },
-   {
     "title": "Bitcoin above ___ on December 27?",
     "slug": "bitcoin-above-on-december-27-2026",
     "end": "2026-12-27T17:00:00Z",
-    "vol24": 166723,
+    "vol24": 337520,
     "n": 11,
     "q": "50,000",
-    "yes": 0.17
+    "yes": 0.26
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "slug": "what-price-will-bitcoin-hit-in-december-2026",
+    "end": "2027-01-01T05:00:00Z",
+    "vol24": 281068,
+    "n": 22,
+    "q": "↓ 40,000",
+    "yes": 0.021
    },
    {
     "title": "What price will Bitcoin hit December 21-27?",
     "slug": "what-price-will-bitcoin-hit-december-21-27-2026",
     "end": "2026-12-28T05:00:00Z",
-    "vol24": 162387,
-    "n": 15,
+    "vol24": 234333,
+    "n": 14,
     "q": "↑ 52,000",
-    "yes": 0.059
+    "yes": 0.071
    },
    {
-    "title": "Clarity Act (H.R.3633) signed into law in 2026?",
-    "slug": "clarity-act-signed-into-law-in-2026",
+    "title": "What price will Bitcoin hit in 2026?",
+    "slug": "what-price-will-bitcoin-hit-before-2027",
     "end": "2027-01-01T05:00:00Z",
-    "vol24": 66653,
-    "n": 1,
-    "q": "Clarity Act (H.R.3633) signed into law in 2026?",
-    "yes": 0.004
+    "vol24": 206253,
+    "n": 29,
+    "q": "↓ 40,000",
+    "yes": 0.019
    },
    {
-    "title": "Will Variational launch a token by ___ ?",
-    "slug": "will-variational-launch-a-token-in-2025",
-    "end": "2027-01-01T04:59:00Z",
-    "vol24": 54463,
-    "n": 1,
-    "q": "December 31, 2026",
-    "yes": 0.002
-   },
-   {
-    "title": "What price will Ethereum hit in 2026?",
-    "slug": "what-price-will-ethereum-hit-before-2027",
-    "end": "2027-01-01T05:00:00Z",
-    "vol24": 38860,
-    "n": 22,
-    "q": "↓ 1,000",
-    "yes": 0.011
-   },
-   {
-    "title": "Variational FDV above ___ one day after launch?",
-    "slug": "variational-fdv-above-one-day-after-launch",
-    "end": "2028-01-01T05:00:00Z",
-    "vol24": 38802,
-    "n": 11,
-    "q": "$1B",
-    "yes": 0.36
+    "title": "What price will Bitcoin hit on December 27?",
+    "slug": "what-price-will-bitcoin-hit-on-december-27-2026",
+    "end": "2026-12-28T05:00:00Z",
+    "vol24": 150996,
+    "n": 15,
+    "q": "↓ 49,000",
+    "yes": 0.47
    },
    {
     "title": "Ethereum above ___ on December 27?",
     "slug": "ethereum-above-on-december-27-2026",
     "end": "2026-12-27T17:00:00Z",
-    "vol24": 37953,
+    "vol24": 73435,
     "n": 11,
-    "q": "1,500",
-    "yes": 0.995
+    "q": "1,600",
+    "yes": 0.37
+   },
+   {
+    "title": "Bitcoin price on December 27?",
+    "slug": "bitcoin-price-on-december-27-2026",
+    "end": "2026-12-27T17:00:00Z",
+    "vol24": 68025,
+    "n": 11,
+    "q": "48,000-50,000",
+    "yes": 0.73
+   },
+   {
+    "title": "Bitcoin Up or Down on December 27?",
+    "slug": "btc-updown-1d-1798304400",
+    "end": "2026-12-27T17:00:00Z",
+    "vol24": 54400,
+    "n": 1,
+    "q": "Bitcoin Up or Down on December 27?",
+    "yes": 0.83
+   },
+   {
+    "title": "Variational FDV above ___ one day after launch?",
+    "slug": "variational-fdv-above-one-day-after-launch",
+    "end": "2028-01-01T05:00:00Z",
+    "vol24": 54162,
+    "n": 11,
+    "q": "$1B",
+    "yes": 0.36
    }
   ],
   "economy": [
@@ -282,183 +282,183 @@
     "title": "Fed Decision in January?",
     "slug": "fed-decision-in-january-20260729233815502",
     "end": "2027-01-28T04:59:00Z",
-    "vol24": 396631,
+    "vol24": 763852,
     "n": 5,
     "q": "25 bps increase",
-    "yes": 0.885
+    "yes": 0.905
    },
    {
     "title": "Strait of Hormuz traffic returns to normal by December 31?",
     "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
     "end": "2027-01-01T04:59:00Z",
-    "vol24": 65458,
+    "vol24": 121186,
     "n": 2,
     "q": "Strait of Hormuz traffic returns to normal by December 31?",
     "yes": 0.003
    },
    {
+    "title": "Fed Decision in March?",
+    "slug": "fed-decision-in-march-2027",
+    "end": "2027-03-18T03:59:00Z",
+    "vol24": 65678,
+    "n": 5,
+    "q": "25 bps increase",
+    "yes": 0.635
+   },
+   {
     "title": "How many Fed rate cuts in 2026?",
     "slug": "how-many-fed-rate-cuts-in-2026",
     "end": "2027-01-01T04:59:00Z",
-    "vol24": 37014,
+    "vol24": 32721,
     "n": 13,
     "q": "0 (0 bps)",
     "yes": 0.999
    },
    {
-    "title": "Bab el-Mandeb Strait effectively closed by...?",
-    "slug": "bab-el-mandeb-strait-effectively-closed-by",
-    "end": "2027-01-01T04:59:00Z",
-    "vol24": 27461,
-    "n": 1,
-    "q": "December 31",
-    "yes": 0.004
+    "title": "ECB Interest Rates: February 2027",
+    "slug": "ecb-interest-rates-february-2027",
+    "end": "2027-02-04T23:59:00Z",
+    "vol24": 24331,
+    "n": 5,
+    "q": "No Change",
+    "yes": 0.91
    },
    {
     "title": "Canadian unwrought aluminum duty rate on December 31, 2027?",
     "slug": "section-232-rate-on-canadian-primary-aluminum",
     "end": "2027-12-31T05:01:00Z",
-    "vol24": 25413,
+    "vol24": 22787,
     "n": 6,
     "q": ">40-50%",
-    "yes": 0.44
+    "yes": 0.455
    },
    {
-    "title": "Fed Decision in March?",
-    "slug": "fed-decision-in-march-2027",
-    "end": "2027-03-18T03:59:00Z",
-    "vol24": 23899,
-    "n": 5,
-    "q": "25 bps increase",
-    "yes": 0.615
+    "title": "Largest company end of January 2027?",
+    "slug": "largest-company-end-of-january-2027",
+    "end": "2027-02-01T04:59:00Z",
+    "vol24": 20132,
+    "n": 10,
+    "q": "Apple",
+    "yes": 0.935
    },
    {
-    "title": "ECB Interest Rates: February 2027",
-    "slug": "ecb-interest-rates-february-2027",
-    "end": "2027-02-04T23:59:00Z",
-    "vol24": 21382,
-    "n": 5,
-    "q": "No Change",
-    "yes": 0.895
+    "title": "Which companies will the US take a stake in by December 31, 2027?",
+    "slug": "which-companies-will-the-us-take-a-stake-in-by-december-31-2027",
+    "end": "2028-01-01T04:59:00Z",
+    "vol24": 17887,
+    "n": 17,
+    "q": "Nvidia",
+    "yes": 0.265
+   },
+   {
+    "title": "Largest company end of 2027?",
+    "slug": "largest-company-end-of-december-2027",
+    "end": "2028-01-01T04:59:00Z",
+    "vol24": 14612,
+    "n": 14,
+    "q": "Apple",
+    "yes": 0.465
    },
    {
     "title": "Central Bank of Chile Decision in March?",
     "slug": "central-bank-of-chile-decision-in-march-2027",
     "end": "2027-03-30T23:59:00Z",
-    "vol24": 21325,
+    "vol24": 12854,
     "n": 5,
     "q": "No Change",
-    "yes": 0.475
-   },
-   {
-    "title": "How many Fed rate cuts in 2027?",
-    "slug": "how-many-fed-rate-cuts-in-2027",
-    "end": "2028-01-01T04:59:00Z",
-    "vol24": 20788,
-    "n": 13,
-    "q": "0",
-    "yes": 0.465
-   },
-   {
-    "title": "Bank of England Decision in April?",
-    "slug": "bank-of-england-decision-in-april-2027",
-    "end": "2027-04-29T23:59:00Z",
-    "vol24": 20233,
-    "n": 5,
-    "q": "No Change",
-    "yes": 0.555
+    "yes": 0.405
    }
   ],
   "esports": [
    {
-    "title": "Counter-Strike: Wept Xyloid Melancholy vs Beast Gaming (BO3) - VOID Masters Group B",
-    "slug": "cs2-wxm-bg4-2026-12-27",
-    "end": "2026-12-27T11:50:00Z",
-    "vol24": 115670,
-    "n": 4,
-    "q": "Map 1 Winner",
-    "yes": 1.0
-   },
-   {
     "title": "Dota 2: Xtreme Gaming vs Team Tidebound (BO5) - ESL Challenger China Playoffs",
     "slug": "dota2-xtreme-tt2-2026-12-27",
     "end": "2026-12-27T15:00:00Z",
-    "vol24": 28441,
-    "n": 8,
+    "vol24": 735548,
+    "n": 6,
     "q": "Match Winner",
-    "yes": 0.855
+    "yes": 1.0
    },
    {
-    "title": "Dota 2: Legends Gaming vs V (BO3) - Esports Pro Circuit  Decider Stage B",
-    "slug": "dota2-legend1-v2-2026-12-27",
-    "end": "2026-12-28T00:00:00Z",
-    "vol24": 16623,
-    "n": 4,
-    "q": "Match Winner",
-    "yes": 0.54
-   },
-   {
-    "title": "Counter-Strike: LUNTIKI vs Team Nemesis (BO3) - CyberClash Playoffs",
-    "slug": "cs2-lun-nem-2026-12-27",
-    "end": "2026-12-27T18:00:00Z",
-    "vol24": 12028,
+    "title": "Dota 2: Yellow Submarine vs RISE (BO3) - EPL Masters Playoffs",
+    "slug": "dota2-yes-rise1-2026-12-27",
+    "end": "2026-12-27T19:00:00Z",
+    "vol24": 467829,
     "n": 5,
-    "q": "Match Winner",
-    "yes": 0.365
-   },
-   {
-    "title": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit  Decider Stage B",
-    "slug": "dota2-pandil-trolld-2026-12-27",
-    "end": "2026-12-27T21:00:00Z",
-    "vol24": 10725,
-    "n": 4,
-    "q": "Match Winner",
-    "yes": 0.305
-   },
-   {
-    "title": "Valorant: FUT Esports vs Eternal Fire (BO5) - TESFED Turkish Cup Playoffs",
-    "slug": "val-fut1-ef-2026-12-27",
-    "end": "2026-12-27T17:30:00Z",
-    "vol24": 8395,
-    "n": 14,
-    "q": "Match Winner",
-    "yes": 0.715
-   },
-   {
-    "title": "Dota 2: Spirit Academy vs ggsel (BO3) - CIS Battle Playoffs",
-    "slug": "dota2-spirit1-ggs-2026-12-27",
-    "end": "2026-12-27T23:00:00Z",
-    "vol24": 6879,
-    "n": 5,
-    "q": "Game Handicap: TS.A (-1.5) vs ggsel (+1.5)",
-    "yes": 0.59
-   },
-   {
-    "title": "Dota 2: Legends Gaming vs Yellow Submarine (BO3) - CIS Battle Playoffs",
-    "slug": "dota2-legend1-yes-2026-12-27",
-    "end": "2026-12-27T14:00:00Z",
-    "vol24": 5275,
-    "n": 5,
-    "q": "Match Winner",
-    "yes": 0.125
+    "q": "Game 1 Winner",
+    "yes": 1.0
    },
    {
     "title": "Dota 2: Zero Tenacity vs MODUS (BO3) - CIS Battle Playoffs",
     "slug": "dota2-z10-modus-2026-12-27",
     "end": "2026-12-27T17:00:00Z",
-    "vol24": 5089,
-    "n": 5,
-    "q": "Match Winner",
-    "yes": 0.495
-   },
-   {
-    "title": "Counter-Strike: Team Shadowkek vs Team chopper (BO3) - BetBoom Streamers Battle Playoffs",
-    "slug": "cs2-shad-cho2-2026-12-27",
-    "end": "2026-12-27T15:00:00Z",
-    "vol24": 3944,
+    "vol24": 456935,
     "n": 4,
     "q": "Match Winner",
-    "yes": 0.41
+    "yes": 1.0
+   },
+   {
+    "title": "Counter-Strike: LUNTIKI vs Team Nemesis (BO3) - CyberClash Playoffs",
+    "slug": "cs2-lun-nem-2026-12-27",
+    "end": "2026-12-27T19:10:00Z",
+    "vol24": 150457,
+    "n": 6,
+    "q": "Match Winner",
+    "yes": 0.585
+   },
+   {
+    "title": "Valorant: FUT Esports vs Eternal Fire (BO5) - TESFED Turkish Cup Playoffs",
+    "slug": "val-fut1-ef-2026-12-27",
+    "end": "2026-12-27T18:00:00Z",
+    "vol24": 117455,
+    "n": 23,
+    "q": "Match Winner",
+    "yes": 0.915
+   },
+   {
+    "title": "Dota 2: Daxak Club vs NS Club (BO3) - Winline Star Series Playoffs",
+    "slug": "dota2-daxakc-nsclub-2026-12-27",
+    "end": "2026-12-27T19:00:00Z",
+    "vol24": 70786,
+    "n": 4,
+    "q": "Game 1 Winner",
+    "yes": 1.0
+   },
+   {
+    "title": "Dota 2: potn9ki vs Team Synapse (BO3) - Esports Pro Circuit  Decider stage A",
+    "slug": "dota2-p-synaps-2026-12-27",
+    "end": "2026-12-27T18:15:00Z",
+    "vol24": 45135,
+    "n": 3,
+    "q": "Game 2 Winner",
+    "yes": 0.001
+   },
+   {
+    "title": "Dota 2: Spirit Academy vs ggsel (BO3) - CIS Battle Playoffs",
+    "slug": "dota2-spirit1-ggs-2026-12-27",
+    "end": "2026-12-27T23:00:00Z",
+    "vol24": 22973,
+    "n": 5,
+    "q": "Game Handicap: TS.A (-1.5) vs ggsel (+1.5)",
+    "yes": 0.64
+   },
+   {
+    "title": "Dota 2: Legends Gaming vs V (BO3) - Esports Pro Circuit  Decider Stage B",
+    "slug": "dota2-legend1-v2-2026-12-27",
+    "end": "2026-12-28T00:00:00Z",
+    "vol24": 18054,
+    "n": 4,
+    "q": "Match Winner",
+    "yes": 0.545
+   },
+   {
+    "title": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit  Decider Stage B",
+    "slug": "dota2-pandil-trolld-2026-12-27",
+    "end": "2026-12-27T21:00:00Z",
+    "vol24": 11477,
+    "n": 4,
+    "q": "Match Winner",
+    "yes": 0.315
    }
   ]
  }
