@@ -39559,5 +39559,63 @@
    "jma_gsm": 16.4,
    "ens": 17.64
   }
+ },
+ {
+  "date": "2026-12-30",
+  "city": "moscow",
+  "k": 1,
+  "p": 0.842,
+  "actual": 1,
+  "hit": true,
+  "v": {
+   "ecmwf_ifs025": 0.8,
+   "ecmwf_aifs025_single": 0.4,
+   "icon_seamless": 0.5,
+   "gfs_seamless": 0.6,
+   "ukmo_seamless": 1.1,
+   "meteofrance_seamless": 0.3,
+   "gem_seamless": 1.2,
+   "jma_seamless": 0.9,
+   "cma_grapes_global": 0.0,
+   "ecmwf_ifs": 0.9,
+   "icon_global": 0.3,
+   "gfs_global": 0.6,
+   "gem_global": 1.2,
+   "ukmo_global_deterministic_10km": 1.1,
+   "meteofrance_arpege_world": 0.4,
+   "jma_gsm": 0.9,
+   "ens": 0.76
+  }
+ },
+ {
+  "date": "2026-12-30",
+  "city": "warsaw",
+  "k": 6,
+  "p": 0.786,
+  "actual": 7,
+  "hit": true,
+  "v": {
+   "ecmwf_ifs025": 7.0,
+   "ecmwf_aifs025_single": 6.6,
+   "icon_seamless": 6.3,
+   "gfs_seamless": 6.7,
+   "ukmo_seamless": 6.5,
+   "meteofrance_seamless": 5.1,
+   "gem_seamless": 6.3,
+   "jma_seamless": 6.2,
+   "cma_grapes_global": 1.5,
+   "ecmwf_ifs": 6.3,
+   "icon_global": 6.3,
+   "gfs_global": 6.7,
+   "gem_global": 5.6,
+   "ukmo_global_deterministic_10km": 6.5,
+   "meteofrance_arpege_world": 5.2,
+   "jma_gsm": 6.2,
+   "knmi_harmonie_arome_europe": 6.2,
+   "icon_eu": 6.3,
+   "meteofrance_arpege_europe": 5.1,
+   "dmi_harmonie_arome_europe": 6.2,
+   "ens": 6.6
+  }
  }
 ]

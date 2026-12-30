@@ -34839,7 +34839,7 @@
   "sd": 0.33,
   "n": 17,
   "first": "2026-12-28T20:44+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "1°C",
   "labels": [
@@ -34855,7 +34855,9 @@
   "edge": -0.081,
   "level": "light",
   "key": "moscow|2026-12-30",
-  "tier": "test"
+  "tier": "test",
+  "win": "1°C",
+  "hit": true
  },
  {
   "city": "madrid",
@@ -34893,7 +34895,7 @@
   "sd": 0.61,
   "n": 20,
   "first": "2026-12-28T20:44+00:00",
-  "status": "open",
+  "status": "done",
   "kind": "corr",
   "label": "7°C",
   "labels": [
@@ -34909,7 +34911,9 @@
   "edge": -0.08,
   "level": "light",
   "key": "warsaw|2026-12-30",
-  "tier": "test"
+  "tier": "test",
+  "win": "7°C",
+  "hit": true
  },
  {
   "city": "busan",
@@ -35981,6 +35985,32 @@
   "edge": -0.116,
   "level": "light",
   "key": "chengdu|2027-01-01",
+  "tier": "test"
+ },
+ {
+  "city": "moscow",
+  "date": "2027-01-01",
+  "mu": 1.38,
+  "sigma": 0.74,
+  "sd": 0.46,
+  "n": 17,
+  "first": "2026-12-30T22:25+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "1°C",
+  "labels": [
+   "0°C",
+   "1°C",
+   "2°C"
+  ],
+  "lo": -0.5,
+  "hi": 2.5,
+  "price": 1.035,
+  "pm": 0.952,
+  "pm_model": 0.927,
+  "edge": -0.083,
+  "level": "light",
+  "key": "moscow|2027-01-01",
   "tier": "test"
  }
 ]
