@@ -1,24 +1,5 @@
 {
  "sent": {
-  "chongqing|2026-12-09": {
-   "city": "chongqing",
-   "date": "2026-12-09",
-   "label": "11°C",
-   "pm": 0.788,
-   "price": 0.782,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "10°C",
-    "11°C",
-    "12°C"
-   ],
-   "alerts": {},
-   "done": true,
-   "hit": false
-  },
   "telaviv|2026-12-10": {
    "city": "telaviv",
    "date": "2026-12-10",
@@ -55,23 +36,6 @@
    ],
    "done": true,
    "hit": false
-  },
-  "dallas|2026-12-09": {
-   "city": "dallas",
-   "date": "2026-12-09",
-   "label": "62–63°F",
-   "pm": 0.796,
-   "price": 0.763,
-   "to": [],
-   "kind": "corr",
-   "labels": [
-    "60–61°F",
-    "62–63°F",
-    "64–65°F"
-   ],
-   "alerts": {},
-   "done": true,
-   "hit": true
   },
   "munich|2026-12-10": {
    "city": "munich",
@@ -524,23 +488,12 @@
     "6°C",
     "7°C",
     "8°C"
-   ]
+   ],
+   "alerts": {}
   }
  },
  "free_week": {},
  "log": [
-  {
-   "date": "2026-12-09",
-   "week": "2026-W50",
-   "hit": false,
-   "price": 0.782
-  },
-  {
-   "date": "2026-12-09",
-   "week": "2026-W50",
-   "hit": true,
-   "price": 0.763
-  },
   {
    "date": "2026-12-10",
    "week": "2026-W50",
