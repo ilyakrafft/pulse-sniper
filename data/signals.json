@@ -6325,7 +6325,7 @@
    }
   ],
   "first": "2026-12-30T16:28+00:00",
-  "status": "open",
+  "status": "done",
   "until": "2026-12-31T15:00+00:00",
   "kind": "corr",
   "label": "7°C",
@@ -6361,17 +6361,19 @@
   "key": "warsaw|2026-12-31",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-december-31-2026",
   "live": {
-   "t": "2026-12-31T10:36+00:00",
-   "pm": 0.919,
-   "val": 0.976,
+   "t": "2026-12-31T18:08+00:00",
+   "pm": 0.747,
+   "val": 1.002,
    "state": "sell",
    "temp": 7,
-   "max": 7,
-   "hour": 11.6
+   "max": 8,
+   "hour": 19.1
   },
   "alerts": {
    "sell": "2026-12-31T10:36+00:00"
-  }
+  },
+  "win": "8°C",
+  "hit": true
  },
  {
   "city": "warsaw",
@@ -6476,5 +6478,109 @@
   "level": "light",
   "key": "warsaw|2027-01-02",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-january-2-2027"
+ },
+ {
+  "city": "helsinki",
+  "date": "2027-01-01",
+  "mu": 4.81,
+  "sigma": 0.71,
+  "sd": 0.37,
+  "n": 21,
+  "st": "EFHK",
+  "liq": 41606.56,
+  "v24": 4524.14,
+  "dist": [
+   {
+    "l": "-1°C и ниже",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "0°C",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "1°C",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "2°C",
+    "m": 0.001,
+    "p": 0.001
+   },
+   {
+    "l": "3°C",
+    "m": 0.032,
+    "p": 0.001
+   },
+   {
+    "l": "4°C",
+    "m": 0.297,
+    "p": 0.02
+   },
+   {
+    "l": "5°C",
+    "m": 0.503,
+    "p": 0.76
+   },
+   {
+    "l": "6°C",
+    "m": 0.159,
+    "p": 0.23
+   },
+   {
+    "l": "7°C",
+    "m": 0.009,
+    "p": 0.004
+   },
+   {
+    "l": "8°C",
+    "m": 0.0,
+    "p": 0.001
+   },
+   {
+    "l": "9°C и выше",
+    "m": 0.0,
+    "p": 0.001
+   }
+  ],
+  "first": "2026-12-31T18:08+00:00",
+  "status": "open",
+  "until": "2027-01-01T14:00+00:00",
+  "kind": "corr",
+  "label": "4°C",
+  "labels": [
+   "3°C",
+   "4°C",
+   "5°C"
+  ],
+  "lo": 2.5,
+  "hi": 5.5,
+  "legs": [
+   {
+    "l": "3°C",
+    "price": 0.001,
+    "pm": 0.032
+   },
+   {
+    "l": "4°C",
+    "price": 0.033,
+    "pm": 0.297
+   },
+   {
+    "l": "5°C",
+    "price": 0.77,
+    "pm": 0.503
+   }
+  ],
+  "price": 0.804,
+  "pm": 0.812,
+  "pm_model": 0.832,
+  "edge": 0.008,
+  "level": "light",
+  "key": "helsinki|2027-01-01",
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-helsinki-on-january-1-2027"
  }
 ]

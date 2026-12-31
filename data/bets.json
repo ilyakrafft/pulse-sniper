@@ -2130,5 +2130,22 @@
    "8°C",
    "9°C"
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "city": "warsaw",
+  "label": "7°C",
+  "win": "8°C",
+  "hit": true,
+  "price": 0.834,
+  "pm": 0.855,
+  "edge": 0.021,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "6°C",
+   "7°C",
+   "8°C"
+  ]
  }
 ]

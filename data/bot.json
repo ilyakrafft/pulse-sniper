@@ -491,7 +491,9 @@
    ],
    "alerts": {
     "sell": "2026-12-31T10:36+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
   },
   "warsaw|2027-01-02": {
    "city": "warsaw",
@@ -507,6 +509,22 @@
     "5°C",
     "6°C",
     "7°C"
+   ]
+  },
+  "helsinki|2027-01-01": {
+   "city": "helsinki",
+   "date": "2027-01-01",
+   "label": "4°C",
+   "pm": 0.812,
+   "price": 0.804,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "3°C",
+    "4°C",
+    "5°C"
    ]
   }
  },
@@ -655,6 +673,12 @@
    "week": "2026-W52",
    "hit": true,
    "price": 0.759
+  },
+  {
+   "date": "2026-12-31",
+   "week": "2026-W53",
+   "hit": true,
+   "price": 0.834
   }
  ],
  "last_summary": "2026-W52",
