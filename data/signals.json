@@ -6581,6 +6581,18 @@
   "edge": 0.008,
   "level": "light",
   "key": "helsinki|2027-01-01",
-  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-helsinki-on-january-1-2027"
+  "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-helsinki-on-january-1-2027",
+  "live": {
+   "t": "2026-12-31T23:51+00:00",
+   "pm": 0.819,
+   "val": 0.887,
+   "state": "sell",
+   "temp": 4,
+   "max": 4,
+   "hour": 1.9
+  },
+  "alerts": {
+   "sell": "2026-12-31T23:51+00:00"
+  }
  }
 ]

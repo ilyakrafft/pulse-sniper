@@ -1,61 +1,5 @@
 {
  "sent": {
-  "telaviv|2026-12-10": {
-   "city": "telaviv",
-   "date": "2026-12-10",
-   "label": "16°C",
-   "pm": 0.803,
-   "price": 0.765,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "15°C",
-    "16°C",
-    "17°C"
-   ],
-   "alerts": {},
-   "done": true,
-   "hit": true
-  },
-  "sf|2026-12-10": {
-   "city": "sf",
-   "date": "2026-12-10",
-   "label": "60–61°F",
-   "pm": 0.824,
-   "price": 0.76,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "58–59°F",
-    "60–61°F",
-    "62–63°F"
-   ],
-   "done": true,
-   "hit": false
-  },
-  "munich|2026-12-10": {
-   "city": "munich",
-   "date": "2026-12-10",
-   "label": "6°C",
-   "pm": 0.774,
-   "price": 0.753,
-   "to": [
-    "12b3338af259"
-   ],
-   "kind": "corr",
-   "labels": [
-    "5°C",
-    "6°C",
-    "7°C"
-   ],
-   "alerts": {},
-   "done": true,
-   "hit": false
-  },
   "telaviv|2026-12-12": {
    "city": "telaviv",
    "date": "2026-12-12",
@@ -525,29 +469,14 @@
     "3°C",
     "4°C",
     "5°C"
-   ]
+   ],
+   "alerts": {
+    "sell": "2026-12-31T23:51+00:00"
+   }
   }
  },
  "free_week": {},
  "log": [
-  {
-   "date": "2026-12-10",
-   "week": "2026-W50",
-   "hit": true,
-   "price": 0.765
-  },
-  {
-   "date": "2026-12-10",
-   "week": "2026-W50",
-   "hit": false,
-   "price": 0.753
-  },
-  {
-   "date": "2026-12-10",
-   "week": "2026-W50",
-   "hit": false,
-   "price": 0.76
-  },
   {
    "date": "2026-12-11",
    "week": "2026-W50",

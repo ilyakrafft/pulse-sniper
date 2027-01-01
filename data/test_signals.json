@@ -35680,5 +35680,31 @@
   "level": "light",
   "key": "moscow|2027-01-02",
   "tier": "test"
+ },
+ {
+  "city": "lucknow",
+  "date": "2027-01-02",
+  "mu": 20.55,
+  "sigma": 1.59,
+  "sd": 1.7,
+  "n": 17,
+  "first": "2026-12-31T23:51+00:00",
+  "status": "open",
+  "kind": "corr",
+  "label": "20°C",
+  "labels": [
+   "19°C",
+   "20°C",
+   "21°C"
+  ],
+  "lo": 18.5,
+  "hi": 21.5,
+  "price": 0.83,
+  "pm": 0.692,
+  "pm_model": 0.626,
+  "edge": -0.138,
+  "level": "light",
+  "key": "lucknow|2027-01-02",
+  "tier": "test"
  }
 ]
