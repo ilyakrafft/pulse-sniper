@@ -472,7 +472,25 @@
    ],
    "alerts": {
     "sell": "2026-12-31T23:51+00:00"
-   }
+   },
+   "done": true,
+   "hit": true
+  },
+  "amsterdam|2027-01-02": {
+   "city": "amsterdam",
+   "date": "2027-01-02",
+   "label": "7°C",
+   "pm": 0.808,
+   "price": 0.786,
+   "to": [
+    "12b3338af259"
+   ],
+   "kind": "corr",
+   "labels": [
+    "6°C",
+    "7°C",
+    "8°C"
+   ]
   }
  },
  "free_week": {},
@@ -608,6 +626,12 @@
    "week": "2026-W53",
    "hit": true,
    "price": 0.834
+  },
+  {
+   "date": "2027-01-01",
+   "week": "2026-W53",
+   "hit": true,
+   "price": 0.804
   }
  ],
  "last_summary": "2026-W52",

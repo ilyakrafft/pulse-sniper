@@ -2147,5 +2147,22 @@
    "7°C",
    "8°C"
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "city": "helsinki",
+  "label": "4°C",
+  "win": "5°C",
+  "hit": true,
+  "price": 0.804,
+  "pm": 0.812,
+  "edge": 0.008,
+  "level": "light",
+  "kind": "corr",
+  "labels": [
+   "3°C",
+   "4°C",
+   "5°C"
+  ]
  }
 ]
