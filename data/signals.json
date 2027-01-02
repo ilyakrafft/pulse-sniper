@@ -5558,15 +5558,17 @@
   "key": "warsaw|2027-01-02",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-warsaw-on-january-2-2027",
   "live": {
-   "t": "2027-01-02T02:37+00:00",
-   "pm": 0.738,
-   "val": 0.833,
-   "state": "hold",
-   "temp": 3,
-   "max": 3,
-   "hour": 3.6
+   "t": "2027-01-02T10:10+00:00",
+   "pm": 0.742,
+   "val": 0.931,
+   "state": "sell",
+   "temp": 6,
+   "max": 6,
+   "hour": 11.2
   },
-  "alerts": {}
+  "alerts": {
+   "sell": "2027-01-02T10:10+00:00"
+  }
  },
  {
   "city": "helsinki",
@@ -5790,14 +5792,16 @@
   "key": "amsterdam|2027-01-02",
   "url": "https://pulsemarket.trade/ru/event/highest-temperature-in-amsterdam-on-january-2-2027",
   "live": {
-   "t": "2027-01-02T02:37+00:00",
-   "pm": 0.9,
-   "val": 0.82,
-   "state": "hold",
+   "t": "2027-01-02T10:10+00:00",
+   "pm": 0.855,
+   "val": 0.896,
+   "state": "sell",
    "temp": 3,
    "max": 4,
-   "hour": 3.6
+   "hour": 11.2
   },
-  "alerts": {}
+  "alerts": {
+   "sell": "2027-01-02T10:10+00:00"
+  }
  }
 ]
